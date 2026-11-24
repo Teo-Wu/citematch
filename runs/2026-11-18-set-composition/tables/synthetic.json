@@ -1,0 +1,253 @@
+{
+  "absent_other_fields": {
+    "distinct_donor_works": 905,
+    "donor_differs_from_seed": 994,
+    "donor_in_pool_same_class_not_a_target": 994,
+    "with_arxiv_id": 202,
+    "with_doi": 837,
+    "with_first_page": 573,
+    "with_venue": 666,
+    "with_volume": 527,
+    "with_year": 994
+  },
+  "absent_titles": {
+    "by_bin_and_path": {
+      "B0/fallback": 118,
+      "B0/first_prompt": 317,
+      "B0/second_prompt": 62,
+      "B1/fallback": 110,
+      "B1/first_prompt": 277,
+      "B1/second_prompt": 110
+    },
+    "by_path": {
+      "fallback": 228,
+      "first_prompt": 594,
+      "second_prompt": 172
+    },
+    "language_model": 766,
+    "slots": 994,
+    "word_substitution": 228
+  },
+  "excluded_targets": {
+    "by_bin": {
+      "B0": 3022,
+      "B1": 3815,
+      "B2": 727,
+      "B3": 390
+    },
+    "by_type_and_bin": {
+      "arXiv preprint": {
+        "B0": 260,
+        "B1": 326,
+        "B2": 45,
+        "B3": 30
+      },
+      "book chapter": {
+        "B0": 99,
+        "B1": 297,
+        "B2": 168,
+        "B3": 45
+      },
+      "conference paper": {
+        "B0": 278,
+        "B1": 370,
+        "B2": 51,
+        "B3": 27
+      },
+      "journal article": {
+        "B0": 1795,
+        "B1": 1979,
+        "B2": 238,
+        "B3": 155
+      },
+      "report": {
+        "B0": 166,
+        "B1": 293,
+        "B2": 98,
+        "B3": 53
+      },
+      "software/data/web": {
+        "B0": 193,
+        "B1": 248,
+        "B2": 65,
+        "B3": 65
+      },
+      "thesis": {
+        "B0": 231,
+        "B1": 302,
+        "B2": 62,
+        "B3": 15
+      }
+    },
+    "excluded_closeness_at_least_0_8": 1117,
+    "highest_selected_closeness": 0.7895,
+    "pool_works": 7957,
+    "pool_works_with_title_words": 7954,
+    "without_title_words": 3
+  },
+  "noise": {
+    "applied_title": {
+      "case_changed": 570,
+      "formula": 45,
+      "missing": 508,
+      "subtitle_dropped": 5,
+      "truncated": 10,
+      "verbatim": 821,
+      "word_edits": 41
+    },
+    "applied_venue": {
+      "abbreviated": 618,
+      "dropped": 211,
+      "full": 339,
+      "macro_lost": 175,
+      "no_gold": 657
+    },
+    "authors_cut_short": 255,
+    "distinct_donors": 1508,
+    "donor_discipline": {
+      "Computer Science": 544,
+      "Economics": 3,
+      "Electrical Engineering and Systems Science": 11,
+      "Mathematics": 69,
+      "Physics": 1342,
+      "Quantitative Biology": 8,
+      "Statistics": 23
+    },
+    "donor_era": {
+      "<=2022": 1092,
+      ">=2023": 908
+    },
+    "donors_dropped_by_d1_since": 19,
+    "donors_in_silver_dev_now": 1489,
+    "donors_used_at_most": 10,
+    "et_al": 179,
+    "identifier_written_and_masked": 879,
+    "pages_missing": 893,
+    "profiles_by_form": {
+      "titled": 7268,
+      "titleless_journal": 3025
+    },
+    "profiles_not_in_silver_dev_now": 89,
+    "profiles_total": 10293,
+    "strings": 2000,
+    "styles": {
+      "acm": 207,
+      "apa": 116,
+      "aps": 451,
+      "harvard": 124,
+      "ieee": 594,
+      "titleless": 270,
+      "titleless_year_first": 238
+    },
+    "volume_missing": 950,
+    "year_missing": 201
+  },
+  "targets": {
+    "absent": 994,
+    "by_bin": {
+      "B0": {
+        "absent": 497,
+        "present": 503
+      },
+      "B1": {
+        "absent": 497,
+        "present": 503
+      }
+    },
+    "by_type": {
+      "arXiv preprint": {
+        "absent": 88,
+        "present": 90
+      },
+      "book chapter": {
+        "absent": 74,
+        "present": 76
+      },
+      "conference paper": {
+        "absent": 90,
+        "present": 90
+      },
+      "journal article": {
+        "absent": 520,
+        "present": 522
+      },
+      "report": {
+        "absent": 74,
+        "present": 76
+      },
+      "software/data/web": {
+        "absent": 74,
+        "present": 76
+      },
+      "thesis": {
+        "absent": 74,
+        "present": 76
+      }
+    },
+    "present": 1006,
+    "total": 2000
+  },
+  "twins": {
+    "built": 300,
+    "by_type": {
+      "arXiv preprint": 27,
+      "book chapter": 23,
+      "conference paper": 27,
+      "journal article": 156,
+      "report": 23,
+      "software/data/web": 22,
+      "thesis": 22
+    },
+    "distinct_donors": 286,
+    "distinct_sources": 300,
+    "donor_equals_source": 0,
+    "scored_with_a_real_label": 296,
+    "sources_in_silver_dev_now": 296,
+    "sources_with_a_dev_profile": 300
+  },
+  "without_title": {
+    "by_presence": {
+      "absent": 248,
+      "present": 260
+    },
+    "by_type": {
+      "arXiv preprint": {
+        "missing": 10,
+        "of": 178,
+        "share": 0.0562
+      },
+      "book chapter": {
+        "missing": 9,
+        "of": 150,
+        "share": 0.06
+      },
+      "conference paper": {
+        "missing": 9,
+        "of": 180,
+        "share": 0.05
+      },
+      "journal article": {
+        "missing": 451,
+        "of": 1042,
+        "share": 0.4328
+      },
+      "report": {
+        "missing": 22,
+        "of": 150,
+        "share": 0.1467
+      },
+      "software/data/web": {
+        "missing": 2,
+        "of": 150,
+        "share": 0.0133
+      },
+      "thesis": {
+        "missing": 5,
+        "of": 150,
+        "share": 0.0333
+      }
+    },
+    "count": 508,
+    "share": 0.254
+  }
+}

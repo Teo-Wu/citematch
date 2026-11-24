@@ -1,0 +1,1513 @@
+{
+  "seed": 42,
+  "per_stratum": 1000000,
+  "by_target": true,
+  "by_era": true,
+  "commit": "a43b8af8cf4a677ab66452023f129e1b3f590efc",
+  "inputs": {
+    "runs/2026-11-08-f5b-silver/split/dev/2000/hpc.jsonl": "5b79ca778e9edc193f87a06bf0513e00b14fc139bd76ba394a684899b331d730",
+    "runs/2026-11-08-f5b-silver/split/dev/2001/hpc.jsonl": "dfc38d741305e2848da6c697801cf3cbc5f79d7e6d6af8239721f2073b1add9f",
+    "runs/2026-11-08-f5b-silver/split/dev/2002/hpc.jsonl": "298f4543d68f04efd83f30a379998626959017d1ae94cf6f12916a6acd72d118",
+    "runs/2026-11-08-f5b-silver/split/dev/2003/hpc.jsonl": "6af5c0dde1a4e1cefbff0f3b3e994ca416197c2b412913b90f341bcff8ef9cf7",
+    "runs/2026-11-08-f5b-silver/split/dev/2004/hpc.jsonl": "72acef16ecdc9b968adc21ec8d74e4c2b871c2415dbc080d1c9e66560aee8a91",
+    "runs/2026-11-08-f5b-silver/split/dev/2005/hpc.jsonl": "0a5fc3c0991154042c3089b0f32b612743186bc4d8eb784e870470b6b94e9195",
+    "runs/2026-11-08-f5b-silver/split/dev/2006/hpc.jsonl": "5671de4b8d61d162103e469e97da3a5353ddcb1fa1cd48e2cd8f37ef11ec19d1",
+    "runs/2026-11-08-f5b-silver/split/dev/2007/hpc.jsonl": "71a7a08f86c6828252d7eb2aa5d88775cc570e7fc4da28ef33b9d11d1775796b",
+    "runs/2026-11-08-f5b-silver/split/dev/2008/hpc.jsonl": "890395175bbfd67874ac87ea6cd02fbb5f435f41684bc70404ebb5b4f0398c8a",
+    "runs/2026-11-08-f5b-silver/split/dev/2009/hpc.jsonl": "2c0722820dc3382546c256792f1bd8ec5ab81ab4f758069076c9b06dbdfbc088",
+    "runs/2026-11-08-f5b-silver/split/dev/2010/hpc.jsonl": "1897a748a0073409bc9a05bed5eb1e96b31500a5aa774d2e48ad44e3db3570c9",
+    "runs/2026-11-08-f5b-silver/split/dev/2011/hpc.jsonl": "051041f24e498877ea8c03754f4c5bf0004a9e3bce8b1af8e8f6f7f2eeb3a466",
+    "runs/2026-11-08-f5b-silver/split/dev/2012/hpc.jsonl": "753cbf753430b53fd7931bdef7145b800ecb336885ddb64799074103716b9356",
+    "runs/2026-11-08-f5b-silver/split/dev/2013/hpc.jsonl": "8fd12c1e58a51770f57257e13050f19ebf35e4b1dd7751665568980b9ef8a152",
+    "runs/2026-11-08-f5b-silver/split/dev/2014/hpc.jsonl": "c0f53b91feb454bdb02083bd013dd038c7d3d7a6f619e37e515628e28a9cc8fe",
+    "runs/2026-11-08-f5b-silver/split/dev/2015/hpc.jsonl": "be8c913d4d61a087340816d33c6fa6dd908fe8328c2019126bc8d7254cb06471",
+    "runs/2026-11-08-f5b-silver/split/dev/2016/hpc.jsonl": "78e31662c2918888f0cfedcae98b5b6cb4debcb876c0f07360acc49b7c8f3456",
+    "runs/2026-11-08-f5b-silver/split/dev/2017/hpc.jsonl": "f631d2b313e9a416fcc20bc07147eb4579d30a88b3656f110ca09b115f5e4c8b",
+    "runs/2026-11-08-f5b-silver/split/dev/2018/hpc.jsonl": "bb825157d937b4629b81a8e08c126c25b5cbe5d9e83616f63a19597cc8726b15",
+    "runs/2026-11-08-f5b-silver/split/dev/2019/hpc.jsonl": "629006aab1c64dcf1c4f7c65c416cac652a034fea2679d1a550f7dac490c99f6",
+    "runs/2026-11-08-f5b-silver/split/dev/2020/hpc.jsonl": "f33e800d52781027136a31b8e82e4e5d5e3e11e1db5464e8ad61a4c1fd48c5a5",
+    "runs/2026-11-08-f5b-silver/split/dev/2021/hpc.jsonl": "3a342a9ed79bf7df29967fdd4a711b65ea17da00c58cb3815b81721ce4e694bd",
+    "runs/2026-11-08-f5b-silver/split/dev/2022/hpc.jsonl": "bfcdaf95b1a18b93778bfc3efe1eab2e447c81f53a65ba216665fedb10902562",
+    "runs/2026-11-08-f5b-silver/split/dev/2023/hpc.jsonl": "e682447235305e0b5c33aa22e2547424dcf9134734a715ec3238746e5d7e26a1",
+    "runs/2026-11-08-f5b-silver/split/dev/2024/hpc.jsonl": "0a4bdc20bc8f3160a1a7f21d18500866cd10e161f36eb73d594f51727a13f020",
+    "runs/2026-11-08-f5b-silver/split/test/1998/hpc.jsonl": "a00e412cb9690e0a9c297d8c8aee28d15122fde1c27033d2fb8ddc763053a2b1",
+    "runs/2026-11-08-f5b-silver/split/test/2000/hpc.jsonl": "ffc6eb83c50e04eb58c212c6261f4ac4bf3c5b03826e30357162038b658de77f",
+    "runs/2026-11-08-f5b-silver/split/test/2001/hpc.jsonl": "33eec94613a3217f0295a115a647c17b25a458e16d867bf1ec86d55ecc0ee528",
+    "runs/2026-11-08-f5b-silver/split/test/2002/hpc.jsonl": "35858b31b78bdd31106795ff7d8a2e87531ea8345ad789ae9cf9622932e988cf",
+    "runs/2026-11-08-f5b-silver/split/test/2003/hpc.jsonl": "5bf0950a0f54f79619d6c83b8b89e678d0856d8f59d061519979d708ad122ce6",
+    "runs/2026-11-08-f5b-silver/split/test/2004/hpc.jsonl": "9cbe8a6c97f269d111e9882c8ef90190372040eaa919dbb0e590198dc673c588",
+    "runs/2026-11-08-f5b-silver/split/test/2005/hpc.jsonl": "8f657b9f4e52996dfc5f6877fcf14db1273fe457ef26104ace9853c7544d05dc",
+    "runs/2026-11-08-f5b-silver/split/test/2006/hpc.jsonl": "35f895f87eba07457df0b127919295a565ec91d8fc0d57d7b02c96adaa0773a0",
+    "runs/2026-11-08-f5b-silver/split/test/2007/hpc.jsonl": "b7897c75f4a2533ac8298296402483d13a981d72cea64d4b022ce4f3afabbce3",
+    "runs/2026-11-08-f5b-silver/split/test/2008/hpc.jsonl": "3dad7a29f86a5224f9ee3ca4913d4748d1b9f8348b17d759aff1283de7d4364f",
+    "runs/2026-11-08-f5b-silver/split/test/2009/hpc.jsonl": "a3d94c9e915200d155b7a716c12ff6b9d106416e30bf72cecdd248a77bfd4ecb",
+    "runs/2026-11-08-f5b-silver/split/test/2010/hpc.jsonl": "fecf65732a7e76bc46ff0a34029991fcadc6205f34acd6f0d81cf51aa3fee74d",
+    "runs/2026-11-08-f5b-silver/split/test/2011/hpc.jsonl": "107f939cd7a743fd59865657db50b8a7d73c867453bd3324dcb232bc8656c635",
+    "runs/2026-11-08-f5b-silver/split/test/2012/hpc.jsonl": "2b50b30e620e953712048f3ac238a87bc12bc315a9ab7a6d01f69aa975826d1f",
+    "runs/2026-11-08-f5b-silver/split/test/2013/hpc.jsonl": "72815c7bb48ee691d6854758ef660e94bc9d995bfe977305c617a3f3f38d1436",
+    "runs/2026-11-08-f5b-silver/split/test/2014/hpc.jsonl": "c2c318cbfb1c8274df2e482da226f65152eefc9159a72dc39ab88f4b41f09a34",
+    "runs/2026-11-08-f5b-silver/split/test/2015/hpc.jsonl": "e4ee477fde99a17bd86178a46d417a152bfc1d8e4b58d37a867314126b83dde5",
+    "runs/2026-11-08-f5b-silver/split/test/2016/hpc.jsonl": "03dfdb2de8bbd5f547ffca466e7cc9af2835c720fab7a0eb6860f9cc339cb403",
+    "runs/2026-11-08-f5b-silver/split/test/2017/hpc.jsonl": "12b9cb9847f5465c516e24d75c149434dd506f10c6fda59120c16338fb463179",
+    "runs/2026-11-08-f5b-silver/split/test/2018/hpc.jsonl": "3f4e1917f7ce08089ac4d2bf6960da6aa9e517016486c815df303af40b07b65c",
+    "runs/2026-11-08-f5b-silver/split/test/2019/hpc.jsonl": "a9196c7c3ab519857196213218d671f6adb27226e257f1ae241403798d951f8d",
+    "runs/2026-11-08-f5b-silver/split/test/2020/hpc.jsonl": "2a2c3880dd3b0f90fa6f813b55a167453e2b11d063a6b12ad7e0907f6e2d2172",
+    "runs/2026-11-08-f5b-silver/split/test/2021/hpc.jsonl": "9d1e72820b8f5c7659ee45fd4a9d830e6438b48008dcb198af44eae077e6367b",
+    "runs/2026-11-08-f5b-silver/split/test/2022/hpc.jsonl": "70d4d0b4b2ba758460879a2097af30097ac62d608839d038aa571cfe343c7b94",
+    "runs/2026-11-08-f5b-silver/split/test/2023/hpc.jsonl": "e11460ca76b6bd0a95af5eb841a02b2b61b45655fdde1b89e2084a79ec78e2c5",
+    "runs/2026-11-08-f5b-silver/split/test/2024/hpc.jsonl": "a6c06b3d3d5fef16644def96431585e9d3af0003f7e30e0f7913d4075fbf9144",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2000/hpc/resolved.jsonl": "a8a53926b406c43b45aba643a8da52907900cb5be76d206d8e3932a4bdc51bda",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2001/hpc/resolved.jsonl": "a0b3fbae477f4ac01315264181aa153b3f6a9d59f8e647e5c9f4fec1607a1b8f",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2002/hpc/resolved.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2003/hpc/resolved.jsonl": "8e93f47401c496e68529147944d93ffa1a1b749571bb60426362326b93e653c1",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2004/hpc/resolved.jsonl": "0b52b58d66364c229e3ad1e2f59466c00825565b0b7405c85865679a80a2f1cb",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2005/hpc/resolved.jsonl": "2e9230624554c43e1a3a8e2a784f501a318716e89bc80f4cc3eca9da487057c3",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2006/hpc/resolved.jsonl": "e8046afe1bce5e6b624ee7fa8305be2e7275353c69796c26bc124b028b8c9e79",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2007/hpc/resolved.jsonl": "1986d6c3aaca81761f3d7ead198814739aef3de4f126a6d6b0f4e5a14663ddd7",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2008/hpc/resolved.jsonl": "426b3854ecda34735da6901080f15053431ad6ff5a928f4f18f1bb771c9210c8",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2009/hpc/resolved.jsonl": "84eef40b80f78bedf845f70fbf9201bc7b8b081d1727779dc8e0f34a32837d37",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2010/hpc/resolved.jsonl": "e7cf280f4885ff2cba266d29d2b5ad07539751ebd5c64706834199a3c049e8c0",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2011/hpc/resolved.jsonl": "bd711b6bc128d40fc4ea9021eabeba6adb45a835376d9c6b8f4c02ca55d6474b",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2012/hpc/resolved.jsonl": "e4b425b47a0040c9cda18935e992a83c0c6a876a6d147dec3fcdf7dfe5aafc2e",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2013/hpc/resolved.jsonl": "a8517a534d40d48248de20102cbf6e0d3b461a9854d0a29e486e5f499c74b929",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2014/hpc/resolved.jsonl": "173a56591f9a558700765aefc448b21f99d5e179563a52b1d334b7a8543ba4d6",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2015/hpc/resolved.jsonl": "309262dbf27a425b014d0bfc6804bc61d31e6b487201792abd4896b3c13d46fa",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2016/hpc/resolved.jsonl": "07de86a9cf7a1f3139c43a9b54de726a1db829637ce8224ff247e209bc2e45ee",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2017/hpc/resolved.jsonl": "f5889fe8866905bfd1404894ab9279aded22dca8b0446b6d42ef0a463f54fc8c",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2018/hpc/resolved.jsonl": "6127d9bbac5720c33c0ef442561ed0f6ee3ab9836b2783b364defe245b8206cc",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2019/hpc/resolved.jsonl": "4f9e4bb8d129439ea789950ad619ae04f8156ff6e551f26339924e25e2edda01",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2020/hpc/resolved.jsonl": "29f4f8ccb930bc783e307e68f7ed01e69a9154c94d061689d043b9387c46068e",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2021/hpc/resolved.jsonl": "99339924303e887a0648507acc33a7c111a59db7e56d325c4f6bef84bc1ba76e",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2022/hpc/resolved.jsonl": "345f7b1e25448dba609c1d8f8bed188f15c0344526de36c860940b6c395dcc47",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2023/hpc/resolved.jsonl": "2dae049ac581b05c8b457c4db46d03f729aab9b14c673c4a3415662c37757dbd",
+    "runs/2026-11-04-silver-hpc/resolve_ids/dev/2024/hpc/resolved.jsonl": "7572091db36295d066c2334c2b5b7b3a02b2fd987858a16629c1e325ca97859b",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/1998/hpc/resolved.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2000/hpc/resolved.jsonl": "de302eb47b5ffe2881579e7ebebe8d7125f26ad9aa4685661cc2e4fdb6b7d002",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2001/hpc/resolved.jsonl": "edfc3e4e5603bc889274d6e40350d098ffa81e04a8b78031d28794f0b3f702be",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2002/hpc/resolved.jsonl": "cc1f648d892d5e5c33cb8988060f8b5ad5a0874163e3e43f270191433439f242",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2003/hpc/resolved.jsonl": "2cfb6b00fbccf4e08e94fbabf896cbc505a5934c557c7edf21374db9743b0bba",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2004/hpc/resolved.jsonl": "65a0c1229c236a92efd344e1fc896ada96da1790a3406226e62956634a776256",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2005/hpc/resolved.jsonl": "c0cbb7192c0992bf76853ee5b2f5360901ecb7a9973577812efda655d0f760d3",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2006/hpc/resolved.jsonl": "8d30ab7bc01a09f827f93f79d91ac2844186235b7eb8cb5005a92391cf317f1c",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2007/hpc/resolved.jsonl": "5584362ef3686c03259b8c48268e9807728a544aba41eb1fd5a372760021b10b",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2008/hpc/resolved.jsonl": "ef073476413eb912f1a15ef537401b4389354e7e6b8bffa55c5a071fd3d30e35",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2009/hpc/resolved.jsonl": "252874845ad18d311e5f2e8b5ddf90dc663409fbd503f457a21d410e06bd3ce6",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2010/hpc/resolved.jsonl": "8e9b9acc011e07fcc7fcead1e7b9e1f272341c77caea561c1996525788418961",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2011/hpc/resolved.jsonl": "8c231068c9452956bac63240541cc410e088febe685c451c51ffc529cbea58ed",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2012/hpc/resolved.jsonl": "4ff1b018fcf96b5d3a79e0b69988ad1816f071a7e26fd300aadfc13d4b95ad4e",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2013/hpc/resolved.jsonl": "8849c70bc45d405932137d9a5aa40d061e6042e3d9644a096ab5d98ff0238109",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2014/hpc/resolved.jsonl": "318472f8a6e1d55e3f30c5b7e5f6f68b4a0ae5a5a48a6be1894b917252a85fcc",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2015/hpc/resolved.jsonl": "045e9350dbad16cc68b96872520fd49c1e118bc0f8bb8b22f80e576dc691fd38",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2016/hpc/resolved.jsonl": "fb31dbd329e7353f10e138f5897bf8677e4fd7c436c0435a8323aac4cbb80e3c",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2017/hpc/resolved.jsonl": "6bd41a970ef68c3ed302d58a22b0a862f6f7e18307334c732cfdaf5730f8803f",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2018/hpc/resolved.jsonl": "baec5fac59c15b70e6c6d5f98f6bbd1b5d62e4bc868aaac1fcae3fe4a1b1e67d",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2019/hpc/resolved.jsonl": "a0b8a1f360cef4f8ab6c3ee2773c4ed8d97e396152a66836aa712c576e205a02",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2020/hpc/resolved.jsonl": "3c628352c88654cdb2b08fd652432ee398e28ac11ceafd776295cbd8af174575",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2021/hpc/resolved.jsonl": "7ae87d95f0fbb409cb115a0640397ec2a2d4d1092a93a13dbafa5e70fde0d3b7",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2022/hpc/resolved.jsonl": "cd7f00b228b00bb62286bd7e5247f93ac2beb57d4dc636934b17f69beaf698e7",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2023/hpc/resolved.jsonl": "7b9fd2fd4edbccaf26ca07f8801c2a7d59f78ec32b49f9922b38c969d095def8",
+    "runs/2026-11-04-silver-hpc/resolve_ids/test/2024/hpc/resolved.jsonl": "eda3c675ee503cb52f1123ce86f6cb151d28e25013f769e7a16d7393fe668073"
+  },
+  "entries": 143976,
+  "labelled_kept": 39126,
+  "unlabelled_without_cue": 103779,
+  "rejected": {
+    "ids_different_works": 462,
+    "ids_unresolved": 99,
+    "residue": 9
+  },
+  "selected": {
+    "dev": 10694,
+    "test": 28432
+  },
+  "selected_by_class_era": {
+    "dev": {
+      "arxiv_preprint|<=2022": 2027,
+      "arxiv_preprint|>=2023": 1074,
+      "book_chapter|<=2022": 135,
+      "book_chapter|>=2023": 44,
+      "conference|<=2022": 496,
+      "conference|>=2023": 377,
+      "journal|<=2022": 4288,
+      "journal|>=2023": 1758,
+      "no_venue|<=2022": 198,
+      "no_venue|>=2023": 76,
+      "report|<=2022": 25,
+      "report|>=2023": 19,
+      "software_data_web|<=2022": 78,
+      "software_data_web|>=2023": 29,
+      "thesis|<=2022": 31,
+      "thesis|>=2023": 29,
+      "unpublished|<=2022": 9,
+      "unpublished|>=2023": 1
+    },
+    "test": {
+      "arxiv_preprint|<=2022": 6369,
+      "arxiv_preprint|>=2023": 2660,
+      "book_chapter|<=2022": 165,
+      "book_chapter|>=2023": 91,
+      "conference|<=2022": 803,
+      "conference|>=2023": 641,
+      "journal|<=2022": 12155,
+      "journal|>=2023": 4203,
+      "no_venue|<=2022": 493,
+      "no_venue|>=2023": 249,
+      "report|<=2022": 85,
+      "report|>=2023": 47,
+      "software_data_web|<=2022": 179,
+      "software_data_web|>=2023": 163,
+      "thesis|<=2022": 67,
+      "thesis|>=2023": 54,
+      "unpublished|<=2022": 8
+    }
+  },
+  "strata": {
+    "dev": {
+      "author_or_venue_only|Computer Science|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "author_or_venue_only|Computer Science|no_venue|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "author_or_venue_only|Computer Science|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "author_or_venue_only|Physics|book_chapter|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "author_or_venue_only|Physics|no_venue|<=2022": {
+        "available": 29,
+        "selected": 29
+      },
+      "author_or_venue_only|Physics|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Computer Science|arxiv_preprint|<=2022": {
+        "available": 10,
+        "selected": 10
+      },
+      "id_only|Computer Science|arxiv_preprint|>=2023": {
+        "available": 38,
+        "selected": 38
+      },
+      "id_only|Computer Science|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Computer Science|book_chapter|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Computer Science|conference|>=2023": {
+        "available": 9,
+        "selected": 9
+      },
+      "id_only|Computer Science|report|>=2023": {
+        "available": 4,
+        "selected": 4
+      },
+      "id_only|Computer Science|software_data_web|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Electrical Engineering and Systems Science|report|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Mathematics|arxiv_preprint|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Mathematics|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|arxiv_preprint|<=2022": {
+        "available": 255,
+        "selected": 255
+      },
+      "id_only|Physics|arxiv_preprint|>=2023": {
+        "available": 54,
+        "selected": 54
+      },
+      "id_only|Physics|book_chapter|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "id_only|Physics|book_chapter|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|journal|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|no_venue|<=2022": {
+        "available": 9,
+        "selected": 9
+      },
+      "id_only|Physics|no_venue|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Physics|report|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Physics|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|thesis|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Physics|unpublished|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Computer Science|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Mathematics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Mathematics|journal|>=2023": {
+        "available": 16,
+        "selected": 16
+      },
+      "multi_reference|Mathematics|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Physics|arxiv_preprint|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Physics|conference|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|journal|<=2022": {
+        "available": 23,
+        "selected": 23
+      },
+      "multi_reference|Physics|unpublished|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Computer Science|arxiv_preprint|<=2022": {
+        "available": 522,
+        "selected": 522
+      },
+      "titled|Computer Science|arxiv_preprint|>=2023": {
+        "available": 754,
+        "selected": 754
+      },
+      "titled|Computer Science|book_chapter|<=2022": {
+        "available": 26,
+        "selected": 26
+      },
+      "titled|Computer Science|book_chapter|>=2023": {
+        "available": 22,
+        "selected": 22
+      },
+      "titled|Computer Science|conference|<=2022": {
+        "available": 368,
+        "selected": 368
+      },
+      "titled|Computer Science|conference|>=2023": {
+        "available": 320,
+        "selected": 320
+      },
+      "titled|Computer Science|journal|<=2022": {
+        "available": 292,
+        "selected": 292
+      },
+      "titled|Computer Science|journal|>=2023": {
+        "available": 158,
+        "selected": 158
+      },
+      "titled|Computer Science|no_venue|<=2022": {
+        "available": 33,
+        "selected": 33
+      },
+      "titled|Computer Science|no_venue|>=2023": {
+        "available": 46,
+        "selected": 46
+      },
+      "titled|Computer Science|report|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Computer Science|report|>=2023": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Computer Science|software_data_web|<=2022": {
+        "available": 48,
+        "selected": 48
+      },
+      "titled|Computer Science|software_data_web|>=2023": {
+        "available": 16,
+        "selected": 16
+      },
+      "titled|Computer Science|thesis|<=2022": {
+        "available": 10,
+        "selected": 10
+      },
+      "titled|Computer Science|thesis|>=2023": {
+        "available": 10,
+        "selected": 10
+      },
+      "titled|Economics|arxiv_preprint|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Economics|arxiv_preprint|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Economics|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Economics|journal|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Electrical Engineering and Systems Science|arxiv_preprint|<=2022": {
+        "available": 35,
+        "selected": 35
+      },
+      "titled|Electrical Engineering and Systems Science|arxiv_preprint|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Electrical Engineering and Systems Science|journal|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Electrical Engineering and Systems Science|journal|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Electrical Engineering and Systems Science|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Electrical Engineering and Systems Science|software_data_web|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Electrical Engineering and Systems Science|thesis|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Electrical Engineering and Systems Science|unpublished|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Mathematics|arxiv_preprint|<=2022": {
+        "available": 215,
+        "selected": 215
+      },
+      "titled|Mathematics|arxiv_preprint|>=2023": {
+        "available": 69,
+        "selected": 69
+      },
+      "titled|Mathematics|book_chapter|<=2022": {
+        "available": 12,
+        "selected": 12
+      },
+      "titled|Mathematics|book_chapter|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Mathematics|conference|<=2022": {
+        "available": 14,
+        "selected": 14
+      },
+      "titled|Mathematics|conference|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Mathematics|journal|<=2022": {
+        "available": 60,
+        "selected": 60
+      },
+      "titled|Mathematics|journal|>=2023": {
+        "available": 35,
+        "selected": 35
+      },
+      "titled|Mathematics|no_venue|<=2022": {
+        "available": 15,
+        "selected": 15
+      },
+      "titled|Mathematics|software_data_web|<=2022": {
+        "available": 6,
+        "selected": 6
+      },
+      "titled|Mathematics|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Mathematics|thesis|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Physics|arxiv_preprint|<=2022": {
+        "available": 845,
+        "selected": 845
+      },
+      "titled|Physics|arxiv_preprint|>=2023": {
+        "available": 109,
+        "selected": 109
+      },
+      "titled|Physics|book_chapter|<=2022": {
+        "available": 78,
+        "selected": 78
+      },
+      "titled|Physics|book_chapter|>=2023": {
+        "available": 14,
+        "selected": 14
+      },
+      "titled|Physics|conference|<=2022": {
+        "available": 94,
+        "selected": 94
+      },
+      "titled|Physics|conference|>=2023": {
+        "available": 38,
+        "selected": 38
+      },
+      "titled|Physics|journal|<=2022": {
+        "available": 1694,
+        "selected": 1694
+      },
+      "titled|Physics|journal|>=2023": {
+        "available": 902,
+        "selected": 902
+      },
+      "titled|Physics|no_venue|<=2022": {
+        "available": 81,
+        "selected": 81
+      },
+      "titled|Physics|no_venue|>=2023": {
+        "available": 11,
+        "selected": 11
+      },
+      "titled|Physics|report|<=2022": {
+        "available": 17,
+        "selected": 17
+      },
+      "titled|Physics|report|>=2023": {
+        "available": 8,
+        "selected": 8
+      },
+      "titled|Physics|software_data_web|<=2022": {
+        "available": 19,
+        "selected": 19
+      },
+      "titled|Physics|software_data_web|>=2023": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Physics|thesis|<=2022": {
+        "available": 17,
+        "selected": 17
+      },
+      "titled|Physics|thesis|>=2023": {
+        "available": 16,
+        "selected": 16
+      },
+      "titled|Physics|unpublished|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Physics|unpublished|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Biology|arxiv_preprint|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Biology|arxiv_preprint|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Quantitative Biology|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Biology|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Biology|journal|<=2022": {
+        "available": 36,
+        "selected": 36
+      },
+      "titled|Quantitative Biology|no_venue|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Quantitative Biology|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Finance|no_venue|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Statistics|arxiv_preprint|<=2022": {
+        "available": 20,
+        "selected": 20
+      },
+      "titled|Statistics|arxiv_preprint|>=2023": {
+        "available": 33,
+        "selected": 33
+      },
+      "titled|Statistics|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Statistics|journal|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Statistics|journal|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Statistics|no_venue|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Statistics|thesis|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titleless_journal|Computer Science|conference|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titleless_journal|Computer Science|journal|<=2022": {
+        "available": 5,
+        "selected": 5
+      },
+      "titleless_journal|Computer Science|journal|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Computer Science|no_venue|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Computer Science|software_data_web|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Economics|journal|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|journal|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Mathematics|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Physics|arxiv_preprint|<=2022": {
+        "available": 113,
+        "selected": 113
+      },
+      "titleless_journal|Physics|arxiv_preprint|>=2023": {
+        "available": 6,
+        "selected": 6
+      },
+      "titleless_journal|Physics|book_chapter|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "titleless_journal|Physics|conference|<=2022": {
+        "available": 11,
+        "selected": 11
+      },
+      "titleless_journal|Physics|conference|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Physics|journal|<=2022": {
+        "available": 2160,
+        "selected": 2160
+      },
+      "titleless_journal|Physics|journal|>=2023": {
+        "available": 637,
+        "selected": 637
+      },
+      "titleless_journal|Physics|no_venue|<=2022": {
+        "available": 22,
+        "selected": 22
+      },
+      "titleless_journal|Physics|no_venue|>=2023": {
+        "available": 12,
+        "selected": 12
+      },
+      "titleless_journal|Physics|report|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Physics|report|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Physics|unpublished|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Quantitative Biology|journal|<=2022": {
+        "available": 2,
+        "selected": 2
+      }
+    },
+    "test": {
+      "author_or_venue_only|Computer Science|report|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "author_or_venue_only|Mathematics|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "author_or_venue_only|Physics|book_chapter|<=2022": {
+        "available": 6,
+        "selected": 6
+      },
+      "author_or_venue_only|Physics|book_chapter|>=2023": {
+        "available": 4,
+        "selected": 4
+      },
+      "author_or_venue_only|Physics|conference|<=2022": {
+        "available": 6,
+        "selected": 6
+      },
+      "author_or_venue_only|Physics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "author_or_venue_only|Physics|no_venue|<=2022": {
+        "available": 43,
+        "selected": 43
+      },
+      "author_or_venue_only|Physics|no_venue|>=2023": {
+        "available": 10,
+        "selected": 10
+      },
+      "id_only|Computer Science|arxiv_preprint|<=2022": {
+        "available": 13,
+        "selected": 13
+      },
+      "id_only|Computer Science|arxiv_preprint|>=2023": {
+        "available": 17,
+        "selected": 17
+      },
+      "id_only|Computer Science|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Computer Science|book_chapter|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Computer Science|conference|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "id_only|Computer Science|no_venue|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Computer Science|no_venue|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Computer Science|report|>=2023": {
+        "available": 14,
+        "selected": 14
+      },
+      "id_only|Computer Science|software_data_web|<=2022": {
+        "available": 6,
+        "selected": 6
+      },
+      "id_only|Computer Science|software_data_web|>=2023": {
+        "available": 4,
+        "selected": 4
+      },
+      "id_only|Electrical Engineering and Systems Science|arxiv_preprint|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Mathematics|arxiv_preprint|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "id_only|Mathematics|journal|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Mathematics|no_venue|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|arxiv_preprint|<=2022": {
+        "available": 985,
+        "selected": 985
+      },
+      "id_only|Physics|arxiv_preprint|>=2023": {
+        "available": 234,
+        "selected": 234
+      },
+      "id_only|Physics|book_chapter|<=2022": {
+        "available": 16,
+        "selected": 16
+      },
+      "id_only|Physics|book_chapter|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Physics|conference|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "id_only|Physics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|journal|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "id_only|Physics|journal|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|no_venue|<=2022": {
+        "available": 13,
+        "selected": 13
+      },
+      "id_only|Physics|no_venue|>=2023": {
+        "available": 13,
+        "selected": 13
+      },
+      "id_only|Physics|report|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Physics|software_data_web|<=2022": {
+        "available": 11,
+        "selected": 11
+      },
+      "id_only|Physics|software_data_web|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "id_only|Physics|thesis|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Physics|unpublished|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "id_only|Quantitative Biology|arxiv_preprint|<=2022": {
+        "available": 5,
+        "selected": 5
+      },
+      "id_only|Quantitative Finance|arxiv_preprint|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "id_only|Quantitative Finance|book_chapter|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Computer Science|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Computer Science|journal|<=2022": {
+        "available": 26,
+        "selected": 26
+      },
+      "multi_reference|Computer Science|no_venue|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "multi_reference|Mathematics|arxiv_preprint|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "multi_reference|Mathematics|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Mathematics|journal|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "multi_reference|Mathematics|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Physics|arxiv_preprint|<=2022": {
+        "available": 13,
+        "selected": 13
+      },
+      "multi_reference|Physics|arxiv_preprint|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|conference|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "multi_reference|Physics|conference|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Physics|journal|<=2022": {
+        "available": 49,
+        "selected": 49
+      },
+      "multi_reference|Physics|journal|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|no_venue|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|report|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "multi_reference|Physics|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "multi_reference|Physics|thesis|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "multi_reference|Physics|unpublished|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Computer Science|arxiv_preprint|<=2022": {
+        "available": 871,
+        "selected": 871
+      },
+      "titled|Computer Science|arxiv_preprint|>=2023": {
+        "available": 1546,
+        "selected": 1546
+      },
+      "titled|Computer Science|book_chapter|<=2022": {
+        "available": 25,
+        "selected": 25
+      },
+      "titled|Computer Science|book_chapter|>=2023": {
+        "available": 28,
+        "selected": 28
+      },
+      "titled|Computer Science|conference|<=2022": {
+        "available": 438,
+        "selected": 438
+      },
+      "titled|Computer Science|conference|>=2023": {
+        "available": 547,
+        "selected": 547
+      },
+      "titled|Computer Science|journal|<=2022": {
+        "available": 402,
+        "selected": 402
+      },
+      "titled|Computer Science|journal|>=2023": {
+        "available": 304,
+        "selected": 304
+      },
+      "titled|Computer Science|no_venue|<=2022": {
+        "available": 55,
+        "selected": 55
+      },
+      "titled|Computer Science|no_venue|>=2023": {
+        "available": 61,
+        "selected": 61
+      },
+      "titled|Computer Science|report|<=2022": {
+        "available": 9,
+        "selected": 9
+      },
+      "titled|Computer Science|report|>=2023": {
+        "available": 13,
+        "selected": 13
+      },
+      "titled|Computer Science|software_data_web|<=2022": {
+        "available": 91,
+        "selected": 91
+      },
+      "titled|Computer Science|software_data_web|>=2023": {
+        "available": 106,
+        "selected": 106
+      },
+      "titled|Computer Science|thesis|<=2022": {
+        "available": 18,
+        "selected": 18
+      },
+      "titled|Computer Science|thesis|>=2023": {
+        "available": 42,
+        "selected": 42
+      },
+      "titled|Economics|arxiv_preprint|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Economics|journal|<=2022": {
+        "available": 21,
+        "selected": 21
+      },
+      "titled|Economics|no_venue|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Electrical Engineering and Systems Science|arxiv_preprint|<=2022": {
+        "available": 79,
+        "selected": 79
+      },
+      "titled|Electrical Engineering and Systems Science|arxiv_preprint|>=2023": {
+        "available": 52,
+        "selected": 52
+      },
+      "titled|Electrical Engineering and Systems Science|book_chapter|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Electrical Engineering and Systems Science|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Electrical Engineering and Systems Science|conference|>=2023": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Electrical Engineering and Systems Science|journal|<=2022": {
+        "available": 22,
+        "selected": 22
+      },
+      "titled|Electrical Engineering and Systems Science|journal|>=2023": {
+        "available": 49,
+        "selected": 49
+      },
+      "titled|Electrical Engineering and Systems Science|no_venue|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Electrical Engineering and Systems Science|software_data_web|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Electrical Engineering and Systems Science|thesis|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Electrical Engineering and Systems Science|thesis|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Mathematics|arxiv_preprint|<=2022": {
+        "available": 561,
+        "selected": 561
+      },
+      "titled|Mathematics|arxiv_preprint|>=2023": {
+        "available": 108,
+        "selected": 108
+      },
+      "titled|Mathematics|book_chapter|<=2022": {
+        "available": 20,
+        "selected": 20
+      },
+      "titled|Mathematics|book_chapter|>=2023": {
+        "available": 8,
+        "selected": 8
+      },
+      "titled|Mathematics|conference|<=2022": {
+        "available": 21,
+        "selected": 21
+      },
+      "titled|Mathematics|conference|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Mathematics|journal|<=2022": {
+        "available": 181,
+        "selected": 181
+      },
+      "titled|Mathematics|journal|>=2023": {
+        "available": 39,
+        "selected": 39
+      },
+      "titled|Mathematics|no_venue|<=2022": {
+        "available": 43,
+        "selected": 43
+      },
+      "titled|Mathematics|no_venue|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Mathematics|report|<=2022": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Mathematics|software_data_web|<=2022": {
+        "available": 30,
+        "selected": 30
+      },
+      "titled|Mathematics|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Mathematics|thesis|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Mathematics|thesis|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Mathematics|unpublished|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Physics|arxiv_preprint|<=2022": {
+        "available": 3206,
+        "selected": 3206
+      },
+      "titled|Physics|arxiv_preprint|>=2023": {
+        "available": 601,
+        "selected": 601
+      },
+      "titled|Physics|book_chapter|<=2022": {
+        "available": 77,
+        "selected": 77
+      },
+      "titled|Physics|book_chapter|>=2023": {
+        "available": 45,
+        "selected": 45
+      },
+      "titled|Physics|conference|<=2022": {
+        "available": 269,
+        "selected": 269
+      },
+      "titled|Physics|conference|>=2023": {
+        "available": 63,
+        "selected": 63
+      },
+      "titled|Physics|journal|<=2022": {
+        "available": 4283,
+        "selected": 4283
+      },
+      "titled|Physics|journal|>=2023": {
+        "available": 1841,
+        "selected": 1841
+      },
+      "titled|Physics|no_venue|<=2022": {
+        "available": 258,
+        "selected": 258
+      },
+      "titled|Physics|no_venue|>=2023": {
+        "available": 110,
+        "selected": 110
+      },
+      "titled|Physics|report|<=2022": {
+        "available": 52,
+        "selected": 52
+      },
+      "titled|Physics|report|>=2023": {
+        "available": 14,
+        "selected": 14
+      },
+      "titled|Physics|software_data_web|<=2022": {
+        "available": 31,
+        "selected": 31
+      },
+      "titled|Physics|software_data_web|>=2023": {
+        "available": 43,
+        "selected": 43
+      },
+      "titled|Physics|thesis|<=2022": {
+        "available": 38,
+        "selected": 38
+      },
+      "titled|Physics|thesis|>=2023": {
+        "available": 5,
+        "selected": 5
+      },
+      "titled|Physics|unpublished|<=2022": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Quantitative Biology|arxiv_preprint|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Quantitative Biology|journal|<=2022": {
+        "available": 16,
+        "selected": 16
+      },
+      "titled|Quantitative Biology|no_venue|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titled|Quantitative Biology|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Finance|arxiv_preprint|<=2022": {
+        "available": 12,
+        "selected": 12
+      },
+      "titled|Quantitative Finance|arxiv_preprint|>=2023": {
+        "available": 7,
+        "selected": 7
+      },
+      "titled|Quantitative Finance|conference|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Quantitative Finance|journal|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Finance|journal|>=2023": {
+        "available": 6,
+        "selected": 6
+      },
+      "titled|Quantitative Finance|no_venue|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Quantitative Finance|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Statistics|arxiv_preprint|<=2022": {
+        "available": 114,
+        "selected": 114
+      },
+      "titled|Statistics|arxiv_preprint|>=2023": {
+        "available": 25,
+        "selected": 25
+      },
+      "titled|Statistics|book_chapter|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Statistics|conference|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Statistics|conference|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titled|Statistics|journal|<=2022": {
+        "available": 44,
+        "selected": 44
+      },
+      "titled|Statistics|journal|>=2023": {
+        "available": 10,
+        "selected": 10
+      },
+      "titled|Statistics|no_venue|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titled|Statistics|report|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titled|Statistics|software_data_web|<=2022": {
+        "available": 4,
+        "selected": 4
+      },
+      "titleless_journal|Computer Science|arxiv_preprint|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Computer Science|book_chapter|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Computer Science|conference|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Computer Science|conference|>=2023": {
+        "available": 3,
+        "selected": 3
+      },
+      "titleless_journal|Computer Science|journal|<=2022": {
+        "available": 20,
+        "selected": 20
+      },
+      "titleless_journal|Computer Science|journal|>=2023": {
+        "available": 14,
+        "selected": 14
+      },
+      "titleless_journal|Computer Science|report|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Computer Science|software_data_web|<=2022": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Computer Science|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|conference|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|journal|<=2022": {
+        "available": 21,
+        "selected": 21
+      },
+      "titleless_journal|Mathematics|journal|>=2023": {
+        "available": 6,
+        "selected": 6
+      },
+      "titleless_journal|Mathematics|software_data_web|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Mathematics|software_data_web|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Physics|arxiv_preprint|<=2022": {
+        "available": 492,
+        "selected": 492
+      },
+      "titleless_journal|Physics|arxiv_preprint|>=2023": {
+        "available": 68,
+        "selected": 68
+      },
+      "titleless_journal|Physics|book_chapter|<=2022": {
+        "available": 15,
+        "selected": 15
+      },
+      "titleless_journal|Physics|book_chapter|>=2023": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Physics|conference|<=2022": {
+        "available": 45,
+        "selected": 45
+      },
+      "titleless_journal|Physics|conference|>=2023": {
+        "available": 10,
+        "selected": 10
+      },
+      "titleless_journal|Physics|journal|<=2022": {
+        "available": 7062,
+        "selected": 7062
+      },
+      "titleless_journal|Physics|journal|>=2023": {
+        "available": 1930,
+        "selected": 1930
+      },
+      "titleless_journal|Physics|no_venue|<=2022": {
+        "available": 64,
+        "selected": 64
+      },
+      "titleless_journal|Physics|no_venue|>=2023": {
+        "available": 50,
+        "selected": 50
+      },
+      "titleless_journal|Physics|report|<=2022": {
+        "available": 11,
+        "selected": 11
+      },
+      "titleless_journal|Physics|report|>=2023": {
+        "available": 2,
+        "selected": 2
+      },
+      "titleless_journal|Physics|thesis|<=2022": {
+        "available": 1,
+        "selected": 1
+      },
+      "titleless_journal|Statistics|journal|>=2023": {
+        "available": 1,
+        "selected": 1
+      }
+    }
+  },
+  "label_sources": {
+    "contained_arxiv": 2979,
+    "contained_doi": 21693,
+    "raw_arxiv": 11080,
+    "raw_doi": 3374
+  },
+  "negatives": {
+    "entries": 501,
+    "cues": {
+      "in_preparation": 431,
+      "private_communication": 71
+    },
+    "absence_from_openalex_verified": false,
+    "verified_by_judges": 0
+  },
+  "version_classes": {
+    "works": 35482,
+    "with_versions": 2190,
+    "from_index": true
+  },
+  "leakage_check": {
+    "entries_checked": 39627,
+    "resolve_ids_with_index": true
+  },
+  "outputs": {
+    "dev/gold/labels.jsonl": "9e58ee392ee170d904acb9c603f514bc6a3deac1dfb1a3608e1e529b6f044f48",
+    "dev/in/2000/dev.jsonl": "951fa195da63aee08bcb638299c6395ac166c1987eb5a3f834d65d24489187ea",
+    "dev/in/2001/dev.jsonl": "cb209ac13fe3b12b724fd846f3d1db79b88ec8492b5fa43f1e0b972ff3fbdfc4",
+    "dev/in/2003/dev.jsonl": "cd2f82a977f2a1e41272650e95babe7da3b7e48e6e2acff9a49de24d970dcbd9",
+    "dev/in/2004/dev.jsonl": "285bbe0d27bd33f9e7189e4c1884e88718661be83aab7869fe407af03d441015",
+    "dev/in/2005/dev.jsonl": "957972b5953af2443d3e8d90c404a17d8ff2fdef2b745acbdab9ba08282ef0e3",
+    "dev/in/2006/dev.jsonl": "b595df106d7fe06222cc667882d5fdaae12b333a41cee1d7aa95057e90227ebd",
+    "dev/in/2007/dev.jsonl": "3d5b990aa46b1133079c19a0151285e2ba4fd383f6699db3cef741aa951ed31a",
+    "dev/in/2008/dev.jsonl": "0fe4fb32e6e7f10032eb5a5a660998e3e8e1ace78cefe2d4e9fc1f362079be7c",
+    "dev/in/2009/dev.jsonl": "f7ea0cc0d9b787befffd56e7db6e0c725d15c0268d9ef7de4eb5e97e18e61119",
+    "dev/in/2010/dev.jsonl": "f1496ce5fa31da3572e3f3d6259f110213ebe60971df7d4c877cd019113c7d09",
+    "dev/in/2011/dev.jsonl": "84658498cbe1bad082630e0f9cef182bbb6092520c65c6528c83869ad3594d18",
+    "dev/in/2012/dev.jsonl": "a501a59d3e367ef6ff230a95e70e04dab216b6fd0e68658275ce9edac411e382",
+    "dev/in/2013/dev.jsonl": "ec77beb06dd9659864e0f0b33c7f2eb708aee5d721be14dea3fc084adbf1ea61",
+    "dev/in/2014/dev.jsonl": "8e47cf642c4b3ed9dbc59b6641222a54b6e96a29e780b52c3b9279e47cf3552a",
+    "dev/in/2015/dev.jsonl": "334ede1d82611f2da8a0abbabd172d889338714d344c42a561168e72cd29a8c7",
+    "dev/in/2016/dev.jsonl": "97f336be2befcbd98d696aef6f1817683bf2cc8f6eb47105dafca50bd56af2ae",
+    "dev/in/2017/dev.jsonl": "16b06e411084c4f75019008b15935c46bd21793b33de8bc063c11047a17fba93",
+    "dev/in/2018/dev.jsonl": "96c31151a339fd4e36fe636403cd965352b0cf6d9546c8110ea62b70d9905de6",
+    "dev/in/2019/dev.jsonl": "3c79bd95d19b3ec32f6c66f1edc9662bd0e72e92b498f59bd0f955ce636ea59b",
+    "dev/in/2020/dev.jsonl": "49c8042a081be31d96aed4e5fbde4dfebf9bcb8ac104fe67965c701b8456bc76",
+    "dev/in/2021/dev.jsonl": "819e2e23f1c34742d20e68b219577685c76cda898503d11129ca0a96b7b6b660",
+    "dev/in/2022/dev.jsonl": "3b9cdb67cbd77a704dd6d056e775712c0d9001f0dfb996f2fa9e9f8fcfd44834",
+    "dev/in/2023/dev.jsonl": "9df9820590978d14621f19c28fc639aa448252901634bf4c3ef0fe5cd9a6073a",
+    "dev/in/2024/dev.jsonl": "4a3df4954f70d625017d648718715d3bdc5b197228ece2fc1cdb9085c87f1d8a",
+    "negatives/cues.jsonl": "68d8e4e39655a6d9a3fff144127cd807a6a03a5e3714b3f66d1c24a67e834768",
+    "negatives/in/2000/dev.jsonl": "f5c24bf660a235806c7d7436fb440e78ecd452e37bc4cb4e79a729bd63231400",
+    "negatives/in/2000/test.jsonl": "2af2d344fb7e8f060cb7d813f156ccee41bb9d735424e89e549acf073696f36a",
+    "negatives/in/2001/dev.jsonl": "c5c26e3147711752dc9d51be4e51415abe315db781254583e69a2ba089148efa",
+    "negatives/in/2001/test.jsonl": "1505517c4ccf6b17873e58b7431ddbe3ca3dea81d38cd4ef4d39cd1f14400169",
+    "negatives/in/2002/test.jsonl": "e97e65ac91159ebcab70602a5e778bbe163a55dec6cc2b4df024b8ff858bd40d",
+    "negatives/in/2003/test.jsonl": "b7a9f8ff0a3df776424cf1233902e23763e197ca0af680a535eb2d4587582c83",
+    "negatives/in/2004/dev.jsonl": "2486403632c779e4e4a6c53def871f8fbd5118b57c67153f60c37a7f98181d28",
+    "negatives/in/2004/test.jsonl": "de79268c0b33c587b7ebf50d7dd06a5da1a5fe9b8e2ecc9cf39bf8aab0ba7482",
+    "negatives/in/2005/dev.jsonl": "b87f7566f5c08574849c8c553228cc4938b91d0cdf75da48bf6f299082b22236",
+    "negatives/in/2005/test.jsonl": "3831a7f09380fdf7f539af623fbe9e543784d4429fbcef4db35ce55a71351ab3",
+    "negatives/in/2006/dev.jsonl": "d5f1d024650308cee685b11b1c25bd24b31aa4a36dbcc4140c6379abc9990496",
+    "negatives/in/2006/test.jsonl": "c50b34978fdc462b08e868d30dae5378e22fc7b18b86777f8a481bba4d8b661c",
+    "negatives/in/2007/test.jsonl": "5f861fc67a601a923474b0f3c20c4e1b02448c7b5891d813b7942572885adc9d",
+    "negatives/in/2008/dev.jsonl": "07b8ae287131dcabcddb5da8a6e98eba2b33c5295f9fa271972ac0cadf6abd7c",
+    "negatives/in/2008/test.jsonl": "5c5fd8b12f408198bdfaf69c1005f1523b3008cfb7ec91b570552d17090a891b",
+    "negatives/in/2009/dev.jsonl": "b48e87ad69609368cfb9451b16592cc6e2f759bd872ab14525cf9cfc770a0de1",
+    "negatives/in/2009/test.jsonl": "f5365d56b0add9f2a5c8a7aaed4ce619282971a69a3f6da9425e04dba1fece85",
+    "negatives/in/2010/dev.jsonl": "25b4ff4b99fee98ba1e7fb594d714e49ae415e2ad2e184dc3798b05ba9da788d",
+    "negatives/in/2010/test.jsonl": "2a600740a83da8ccfa8402746ccb9c7ae45a1767989271fbbd2531f60cd23ac4",
+    "negatives/in/2011/dev.jsonl": "13f19f7303b9c904e1b3eab92682ec74e3395d4c05a474cbf26b18be0ddfcb44",
+    "negatives/in/2011/test.jsonl": "7bab174e0f7352f414609b3575c03396fe3b469664a6c0b270792ddec35520a1",
+    "negatives/in/2012/test.jsonl": "0cc527f25714e931b4197a191a9a51eeecd0f08049091a5d19f2dbbd149f1cfd",
+    "negatives/in/2013/dev.jsonl": "5932e2c7e9a1fc4a0cfe0062d9f9310d07dd60fa5043f501af8131309a1307a6",
+    "negatives/in/2013/test.jsonl": "66e54580821aac82309e8266b5c94b6967a5df61d44b3aa6f9987cd083bbe149",
+    "negatives/in/2014/dev.jsonl": "6c7e83f28d1f3dba0f5978cff63af25fdc4a51c6cb1019308d8e95c9ccecdb9f",
+    "negatives/in/2014/test.jsonl": "82e8c6b9fd290a87878f45da734099683d82d95c1df96a17f8b84684a57d7007",
+    "negatives/in/2015/dev.jsonl": "624aa5f47327caad560edcd3d93f1e2ded539862cba08a69e2252a2cbc291491",
+    "negatives/in/2015/test.jsonl": "f8fac4189399a1bc37c0fb3f0dabc3b3af30cc95b04ea4d6b0d8f39702e6daeb",
+    "negatives/in/2016/dev.jsonl": "8272490846aa53b7a59c4255cba15fb4ebf9a5c7fd6d23a90e3eee85190fa8d7",
+    "negatives/in/2016/test.jsonl": "60fac2882d74e8a11a8036d9ce44395c6a02377fe1fe63c1fffd1f3d89cbe2df",
+    "negatives/in/2017/dev.jsonl": "352065b9ae73935656ba575409da1f8db12ff1ee2ef58e842bec05bef8aab4ef",
+    "negatives/in/2017/test.jsonl": "437ad415d1e6f21d19387eaa4ed83ac2ea91c72a26317994fbb0230ca16be1da",
+    "negatives/in/2018/dev.jsonl": "506ccd54675e7bc1a66c3efef24d1d9a12aad2bb4a068af2f35043822c3d6b8e",
+    "negatives/in/2018/test.jsonl": "52145cb9e4f66e00cae5a45ccd645bb520ff4ba1d6210779161ffd5b2d1b5190",
+    "negatives/in/2019/dev.jsonl": "d0fcb91b2f63901821bac4d17d031dc0139339e8be1728850a8dd9a3e8039c3d",
+    "negatives/in/2019/test.jsonl": "453aebb93b8a16cef7a1c98f569f9a55626a815f3102777a568fe59b0000cb8f",
+    "negatives/in/2020/dev.jsonl": "ede7dddb50ec68ee74c182485967c9736dec5312b2c562545a45a359537122a8",
+    "negatives/in/2020/test.jsonl": "027a652fe912bc3165a798a24c8eb0a57264d3593f33bc24e66c4fd315086209",
+    "negatives/in/2021/dev.jsonl": "d34dcf6619fdd97e0de1a0ff9047b1fe12ef4c21446d9681b886740c267aca50",
+    "negatives/in/2021/test.jsonl": "4f7bb76a30e4268d55054ed017fbdf150a99d8d2e34620fbe5515f5350f4ee9e",
+    "negatives/in/2022/dev.jsonl": "2683f504850d4c6e30ee6138478aadc4d32e290965dcb3fcb3c8e681940bc121",
+    "negatives/in/2022/test.jsonl": "2f60cf96b0078bca2e28354841d9fd2375692880878a869bf95aeaa629ef08ed",
+    "negatives/in/2023/dev.jsonl": "080b1dd9372ffba3227357d20f9bce526013e9768316e4978e81186eaac6cd74",
+    "negatives/in/2023/test.jsonl": "a9fa570c6ed97c21509c6344b6ba0a564da0115091242930ffa9fae96dd3e49e",
+    "negatives/in/2024/dev.jsonl": "da773a0da955d3d3cc2f14de15095952e4efd597dfd7b82be581aa8b03e47ea9",
+    "negatives/in/2024/test.jsonl": "b0470910d1bacdd5d5bd4209031c178c2d8b8765af4c64a21c3035d5b8181cd6",
+    "silver_meta.jsonl": "e3b0bf8e3f2fc564bd03c34a3b899eaac9cca32198ad2d4fed084cff3f3ec6ff",
+    "strata.jsonl": "13eb2883d5db6e94e8d77d9b70b0761a81e451e23194323672a9eeb5530e85fc",
+    "test/gold/labels.jsonl": "e699a9e95d3a16e6d1e3792997c42cf864e861ff639c082774e5e090c0ebab39",
+    "test/in/2000/test.jsonl": "940cc6a43aa30f196301c2e60f18df82c11bd2c5a199f48ef2e6fc71f59a37d7",
+    "test/in/2001/test.jsonl": "9f6ec2a36168513d41a3214a632b7e8906bf6dd361bccfe6f8b88e64241cc450",
+    "test/in/2002/test.jsonl": "c41a698194c093df597d2ae8da42a4b8f29e8acf7d86b00009c16a1b9e127d2e",
+    "test/in/2003/test.jsonl": "d29102bf814ed85069582e1363f7e2d46f553ff9e2717841e15e4a50771fbcb2",
+    "test/in/2004/test.jsonl": "cf1915408b7e1e1bdd3bec806b5483c6d87029a7f027fc33c94202f2ed340b6f",
+    "test/in/2005/test.jsonl": "3690e8b8290617342031288c1f5a199bd94a1dc4ddb3835ab7492e4b1b0d5815",
+    "test/in/2006/test.jsonl": "9be06b818f9eefb94e32a3de8fefa247a056193e2ce7542684ab2133342cdbe6",
+    "test/in/2007/test.jsonl": "d4760331cbea1ba68744b1d40f2c3523f919a98426c2c6f47a7382b262fc953c",
+    "test/in/2008/test.jsonl": "6a41965df5042f749992217b302548b6f0a985422bdae78ba8eedfba7cc7017c",
+    "test/in/2009/test.jsonl": "d0fc40a58b25e7cc8ee8d6b5fc840b62595a76fca0f613bad0d88d8a78e2f09b",
+    "test/in/2010/test.jsonl": "50f7eea65a3a1bbfb9f88092cc47a7c0db8aba8007e6b24651ba9b19214ef06f",
+    "test/in/2011/test.jsonl": "f194781e41ab0bac7b0e5579b53b415ae25d833e8f157d44a170b3d9a84dbc5b",
+    "test/in/2012/test.jsonl": "652db9fbe55845837ba0c61c5fa743f3180955b3ab5ec6ffa3cdd6569ed6a73d",
+    "test/in/2013/test.jsonl": "e664c21dbea63a902c4c4596b3c4f16967cccb80d4b5b5b036e76113e938a7e1",
+    "test/in/2014/test.jsonl": "541755c89e5ce5b4c0dfe128675f460790a40a64d7aa3521c19c850ea50d6f44",
+    "test/in/2015/test.jsonl": "97a243b66dcd340ccd6f7e037110fceac2c61b40bd3d2e7b784f09865e0dc934",
+    "test/in/2016/test.jsonl": "b9241ec11738ffda381047f86106ebe6de8a4ac535930c00f872b2ca763be516",
+    "test/in/2017/test.jsonl": "e321355b68c8ff4e92a28a5a472bda7f17b19dd3b6e1a677cf64743d9748125b",
+    "test/in/2018/test.jsonl": "13da4c6bcc8d2115cd0d7add0e291eba10b1caedc0d6e7220b8a4cc50dfe4ff1",
+    "test/in/2019/test.jsonl": "fb377bfec3758257516900c55ecf53130e0e3a1a229a7e0e4f9dd717205485b6",
+    "test/in/2020/test.jsonl": "7763ee999a8d81a9ae1e75ed499e18c47eb0e6a1ff8a03a87513c01a9ee01e50",
+    "test/in/2021/test.jsonl": "d49c561594c6f0a351cfcb74020ab55553a2d89e7dac365c04ed64560cfcf89e",
+    "test/in/2022/test.jsonl": "bca42d99806ffc9fc827800376e3a0b6a23ebc79896c01bdcd62a17c403ad49a",
+    "test/in/2023/test.jsonl": "8e1c2014abb2439887fae008ffd6d4ab361cec7364fb182247f49c4004cdac43",
+    "test/in/2024/test.jsonl": "5dd2de9cc3fec96df1f0372a5716cda068d1dee0cbd02124d591f0c9d8c40064",
+    "version_classes.jsonl": "1ecfb8a8e9db28afbca4cbda12b1aada38a6c43aedc279777fad94c03ab5810b"
+  }
+}

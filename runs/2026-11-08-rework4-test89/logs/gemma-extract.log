@@ -1,0 +1,21 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 16:56:58
+  Workflow ID: 48f2ac6a-6ca6-4d0c-b8a3-58abf3e82c10
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/extract/2005/test89/extractions.jsonl results/extract/2012/test89/extractions.jsonl results/extract/2018/test89/extractions.jsonl results/extract/2022/test89/extractions.jsonl -d <openalex-root>/run-rw4test-v88Ljw/gemma --configfile runs/2026-11-08-rework4-test89/config/gemma-title_bm25.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-rw4test-v88Ljw/gemma
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-rework4-test89/config/gemma-title_bm25.yaml')]
+  Config MD5: 8ef20c0b4cf3b79a5457c89fb8d75d30
+
+Building DAG of jobs...
+Nothing to be done (all requested files are present and up to date).

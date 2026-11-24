@@ -1,0 +1,99 @@
+{
+  "slots": 994,
+  "paths": {
+    "first_prompt": 594,
+    "second_prompt": 172,
+    "fallback": 228
+  },
+  "second_requests": 400,
+  "page_lookups_possible": 453,
+  "page_redraws": 2,
+  "pages_shared_with_same_author_other_venue": 140,
+  "identifier_redraws": 40,
+  "by_class_and_bin": {
+    "arxiv_preprint": {
+      "B0": {
+        "first_prompt": 23,
+        "fallback": 13,
+        "second_prompt": 8
+      },
+      "B1": {
+        "first_prompt": 21,
+        "second_prompt": 12,
+        "fallback": 11
+      }
+    },
+    "book_chapter": {
+      "B0": {
+        "first_prompt": 24,
+        "fallback": 10,
+        "second_prompt": 3
+      },
+      "B1": {
+        "second_prompt": 12,
+        "first_prompt": 22,
+        "fallback": 3
+      }
+    },
+    "conference": {
+      "B0": {
+        "fallback": 11,
+        "first_prompt": 27,
+        "second_prompt": 7
+      },
+      "B1": {
+        "second_prompt": 11,
+        "fallback": 10,
+        "first_prompt": 24
+      }
+    },
+    "journal": {
+      "B0": {
+        "fallback": 60,
+        "first_prompt": 170,
+        "second_prompt": 30
+      },
+      "B1": {
+        "second_prompt": 53,
+        "first_prompt": 152,
+        "fallback": 55
+      }
+    },
+    "report": {
+      "B0": {
+        "second_prompt": 5,
+        "fallback": 7,
+        "first_prompt": 25
+      },
+      "B1": {
+        "fallback": 11,
+        "second_prompt": 9,
+        "first_prompt": 17
+      }
+    },
+    "software_data_web": {
+      "B0": {
+        "fallback": 13,
+        "second_prompt": 5,
+        "first_prompt": 19
+      },
+      "B1": {
+        "first_prompt": 19,
+        "fallback": 12,
+        "second_prompt": 6
+      }
+    },
+    "thesis": {
+      "B0": {
+        "first_prompt": 29,
+        "second_prompt": 4,
+        "fallback": 4
+      },
+      "B1": {
+        "first_prompt": 22,
+        "fallback": 8,
+        "second_prompt": 7
+      }
+    }
+  }
+}

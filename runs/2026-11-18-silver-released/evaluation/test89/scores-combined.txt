@@ -1,0 +1,3 @@
+group	requested	joined	system	correct	wrong	unlinked	acc
+all	89	89	released	76	3	10	0.8539
+all	89	89	citematch	75	4	10	0.8427

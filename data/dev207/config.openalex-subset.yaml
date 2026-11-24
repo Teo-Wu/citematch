@@ -1,0 +1,15 @@
+# citematch config for the local dev207 benchmark against the small OpenAlex subset
+# (corpus/works.jsonl, 14,764 works): a portable fixture that runs anywhere.
+# No thesis number comes from it; the full-OpenAlex config is config.yaml.
+# Replace <root> with the absolute path where this folder was unpacked.
+in_dir: <root>/dev207/in
+out_dir: <root>/dev207/out/title_bm25        # override per mode: --config mode=bm25 out_dir=<root>/dev207/out/bm25
+openalex: <root>/dev207/corpus/works.jsonl
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct   # exact string, part of the cache key
+  cache_dir: <root>/dev207/llm-cache          # no endpoint = cache only, no API key needed
+top_k: 50
+use_resolve_ids: false    # identifiers are masked in the benchmark input
+max_error_ratio: 0.0      # any cache miss stops the run instead of paying for requests
+log_level: info

@@ -1,0 +1,28 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">2021. Preview, attend and review: Schema-aware curriculum learning for multi-domain dialog state tracking</title>
+		<author>
+			<persName><forename type="first">Yinpei</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hangyu</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Yongbin</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jian</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Fei</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Luo</forename><surname>Si</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xiaodan</forename><surname>Zhu</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+	<note type="report_type">ArXiv preprint</note>
+</biblStruct>

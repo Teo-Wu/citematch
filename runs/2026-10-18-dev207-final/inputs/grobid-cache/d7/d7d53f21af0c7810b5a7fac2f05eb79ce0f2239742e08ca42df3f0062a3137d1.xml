@@ -1,0 +1,35 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Application-oriented performance benchmarks for quantum computing</title>
+		<author>
+			<persName><forename type="first">Thomas</forename><surname>Lubinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sonika</forename><surname>Johri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Paul</forename><surname>Varosy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jeremiah</forename><surname>Coleman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Luning</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jason</forename><surname>Necaise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Charles</forename><forename type="middle">H</forename><surname>Baldwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Karl</forename><surname>Mayer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Timothy</forename><surname>Proctor</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>

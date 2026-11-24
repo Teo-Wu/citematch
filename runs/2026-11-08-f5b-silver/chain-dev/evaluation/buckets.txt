@@ -1,0 +1,8 @@
+buckets: 62783
+merged groups: 425
+largest group: 3
+merges via DOI: 149
+merges via arXiv: 279
+version groups: 700
+version merges via arXiv: 705
+blocked links: 0

@@ -1,0 +1,16 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Optimal lower bounds for quantum automata and random access codes</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nayak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of 40th IEEE FOCS</title>
+		<meeting>40th IEEE FOCS</meeting>
+		<imprint>
+			<date type="published" when="1999">1999</date>
+			<biblScope unit="page" from="369" to="376" />
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Language models as knowledge bases?\", \"authors\": [\"Fabio Petroni\", \"Tim Rocktäschel\", \"Patrick Lewis\", \"Anton Bakhtin\", \"Yuxiang Wu\", \"Alexander H Miller\", \"Sebastian Riedel\"], \"venue\": \"arXiv preprint\", \"year\": 2019}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

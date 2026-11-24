@@ -1,0 +1,17 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Topos Theory and Consistent history propositions: The Internal Logic of the Set of all Consistent Sets” Int</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Isham</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Jour. Theor. Phys</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page">1</biblScope>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">preprint</note>
+</biblStruct>

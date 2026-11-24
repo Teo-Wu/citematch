@@ -1,0 +1,7 @@
+retriever,layer,n_executed,median_ms,p90_ms,mean_ms,sum_s,cold_s
+title_bm25,retrieve,166,1050.155,2172.166,1079.740,179.237,0.725
+title_bm25,compute_total,166,1050.733,2172.623,1080.156,179.306,0.725
+exact_title,retrieve,166,0.324,0.527,0.341,0.057,0.001
+exact_title,compute_total,166,0.557,0.779,0.551,0.091,0.001
+biblio,retrieve,40,34.306,55.967,36.775,1.471,nan
+biblio,compute_total,40,34.450,56.315,37.047,1.482,nan

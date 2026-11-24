@@ -1,0 +1,36 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.13568483800190734, "entries_in": 33, "ok": 17, "no_match": 16, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 22.144059764999838, "entries_in": 16, "ok": 9, "no_match": 7, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.00026526599685894325, "entries_in": 7, "ok": 0, "no_match": 7, "error": 0}
+{"kind": "entry", "entry_id": "2201.02273#dbd178c7b9833b53e6709cb75a5445d5f618a7c4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2201.02273#eac45896d35c4533b57e9de3dd623e36637f04e7", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2201.05506#2eae235b3679f0f3c0be416c6cbee18c73ff0009", "decided_by": null}
+{"kind": "entry", "entry_id": "2201.05506#fa1f7b8a13c49a6ec1596513167aff41f10cfb33", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2202.02213#c8e11dabac0e29768a2c37ed39bfe0fad9580f40", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2202.02213#f6f2d44a6b78be41b5644269927b2acca7d6c55f", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2202.12334#ee417a6e127aea8e2177e8bb2f5302481cd203f6", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2203.11535#bc03cf8271dceb6859503084f1d4cc2ea63ac093", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2203.12975#e7512a41b8c347d969da777cc40d91e61ffeded1", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2204.13721#a1240e64bb2e465a610ce928e99ecdc3c373cf24", "decided_by": null}
+{"kind": "entry", "entry_id": "2205.12938#66c2edde76fbd3eda919fa4f8cd5b9ac19d2e125", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2205.12938#9481b21c42aae72524a4d651c7d3b902cd9e6bc0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2206.00926#026c28bb7f99478c87a9a8d69b6161a72ea54dac", "decided_by": null}
+{"kind": "entry", "entry_id": "2206.00926#f8df1910440401bca96ae1e412738af69a8dc5f5", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2206.04257#b8ed7d4de5e09adc121c33eab7837c6ec2737e43", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2206.04257#f15f909bdb3ecc4181bec2d0a067c272472ec1d4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2206.13447#b3c3ebf6ffe8c2aef41cb7d1d265c5bda88215f8", "decided_by": null}
+{"kind": "entry", "entry_id": "2207.01364#018beb939272f4dae45537f15ac53d1369917e0a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2207.07619#f023ae509861ec5dd6b54d192dc9cabc0cfad8c7", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2207.12709#4c3945fedc257897fe8da9cfbab95aed5444339b", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2207.12709#ae123bed84417b376088036e671121d960e4d7da", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2207.14100#5bd027e28fbeac9d8511111965251971ca1572bd", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2208.10541#2f93a5502b21fe6e315f4c051415420d61c61e9d", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2208.14262#498c6d28fb678dbf5d4e0f28cd0bd87c3f29188f", "decided_by": null}
+{"kind": "entry", "entry_id": "2210.06279#dd37816469907782eb6e6637a3eac5d37e8a44e7", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2210.10731#126ea863146a6c0e22a00730edcf78ebe5590756", "decided_by": null}
+{"kind": "entry", "entry_id": "2211.04467#339082f4ac3435e46a751650c67c81f9294e2712", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2211.04467#71adbdae07f9235388c4744dd4f8502a6c703283", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2211.04467#7fc5e70e24f54c65c01ba13f792fa0e04d6e56f8", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2211.04467#f04f27a30a3a50b0a84f906464aad92c065cdff5", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2211.04467#f88b6c700c1e232cac979fcf9241e528ab87ae6c", "decided_by": null}
+{"kind": "entry", "entry_id": "2211.09641#0fe80311f2255a16b747151f81d9443d0a90d746", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2211.09641#8423bcf73ef271decb2d85ad6fc624b6f756878a", "decided_by": "exact_title"}

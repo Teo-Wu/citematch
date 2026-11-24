@@ -1,0 +1,17 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Referenceless quality estimation for natural language generation</title>
+		<author>
+			<persName><forename type="first">Ondřej</forename><surname>Dušek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jekaterina</forename><surname>Novikova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Verena</forename><surname>Rieser</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>

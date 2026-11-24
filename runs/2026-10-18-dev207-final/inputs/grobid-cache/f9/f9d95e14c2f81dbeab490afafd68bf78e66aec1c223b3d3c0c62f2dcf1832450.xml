@@ -1,0 +1,33 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Language modeling for code-mixing: The role of linguistic theory based synthetic data</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pratapa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bhat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Choudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sitaram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dandapat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bali</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics</title>
+		<meeting>the 56th Annual Meeting of the Association for Computational Linguistics<address><addrLine>Melbourne, Australia</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="2018-07">Jul 2018</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="1543" to="1553" />
+		</imprint>
+	</monogr>
+</biblStruct>

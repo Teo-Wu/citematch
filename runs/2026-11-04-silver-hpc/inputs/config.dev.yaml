@@ -1,0 +1,21 @@
+# H2: copy of runs/2026-11-03-silver-poc/inputs/config.dev.yaml, in_dir, out_dir, cache_dir changed.
+# citematch config of the dev207 benchmark against the full OpenAlex data.
+# Values equal the dev207 full-OpenAlex reference run
+# (runs/2026-10-17-real-unarxive-fixture/inputs/cfg.yaml) except these comments
+# and the default out_dir: Llama-3.3-70B answers from the cache and no
+# endpoint, so no request is made and no API key is needed. The paths are those
+# of the thesis machine; change them to run elsewhere. The portable fixture
+# with the small OpenAlex subset is config.openalex-subset.yaml.
+in_dir: <repo>/runs/2026-11-04-silver-hpc/split/dev
+out_dir: <tmp>/h2.tDXCfn/dev/out
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct   # exact string, part of the cache key
+  cache_dir: <tmp>/h2.tDXCfn/dev/llm-cache
+top_k: 50
+use_resolve_ids: true     # identifiers on: labels come from resolve_ids
+max_error_ratio: 0.0      # any cache miss stops the run instead of paying for requests
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15

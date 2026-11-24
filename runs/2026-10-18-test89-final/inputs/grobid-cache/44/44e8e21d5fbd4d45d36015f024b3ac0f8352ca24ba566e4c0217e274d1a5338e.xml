@@ -1,0 +1,17 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Fully device-independent conference key agreement</title>
+		<author>
+			<persName><forename type="first">Jérémy</forename><surname>Ribeiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Gláucia</forename><surname>Murta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Stephanie</forename><surname>Wehner</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>

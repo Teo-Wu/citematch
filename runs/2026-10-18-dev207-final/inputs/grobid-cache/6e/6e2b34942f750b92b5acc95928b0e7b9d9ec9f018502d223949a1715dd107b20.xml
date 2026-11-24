@@ -1,0 +1,26 @@
+<biblStruct >
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">W</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Stormer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tsui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pfeiffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Baldwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>West</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>

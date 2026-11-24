@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Squad: 100,000+ questions for machine comprehension of text\",\n  \"authors\": [\n    \"Rajpurkar P\",\n    \"Zhang J\",\n    \"Lopyrev K\"\n  ],\n  \"venue\": \"arXiv pre-print\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

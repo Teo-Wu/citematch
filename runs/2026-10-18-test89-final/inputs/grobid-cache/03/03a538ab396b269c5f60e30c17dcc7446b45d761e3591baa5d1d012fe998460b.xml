@@ -1,0 +1,12 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Inverse Regression for Analysis of Sentiment in Text</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Taddy</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Arxiv preprint</note>
+</biblStruct>

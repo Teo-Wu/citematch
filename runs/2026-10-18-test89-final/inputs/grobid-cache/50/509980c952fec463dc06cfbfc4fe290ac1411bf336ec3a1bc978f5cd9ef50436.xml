@@ -1,0 +1,19 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zohar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Burrello</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. D</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page">54506</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>

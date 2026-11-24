@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><surname>Raussendorf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Harrington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Goyal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">New J. Phys</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">199</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>

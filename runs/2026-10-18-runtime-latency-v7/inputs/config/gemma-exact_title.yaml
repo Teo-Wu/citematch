@@ -1,0 +1,18 @@
+# gemma, steps: exact_title, guardrail true. No endpoint: only stored answers.
+in_dir: <repo>/data/dev207/in
+out_dir: <openalex-root>/run-rerun-fPaVoi/gemma/out/exact_title/run
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: <repo>/runs/2026-10-18-dev207-final/inputs/llm-cache-gemma
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.05
+keep_top_k: true
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15
+steps:
+  - retrieval: exact_title
+    guardrail: true

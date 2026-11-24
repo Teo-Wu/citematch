@@ -1,0 +1,18 @@
+# citematch config of the final test89 evaluation (H4, GROBID).
+# Frozen by the test-set protocol. Values equal the dev207 GROBID run configs
+# (the GROBID dev207 run configs of the first benchmark, removed) except the benchmark paths and
+# the missing endpoint: the extraction files come from
+# tools/ablation/GrobidExtract.py, so no LLM request can be made.
+in_dir: <repo>/data/test89/in
+out_dir: <repo>/data/test89/out/grobid/title_bm25   # override per mode
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct   # exact string, part of the cache key
+  cache_dir: <repo>/data/test89/llm-cache-unused   # never filled: GROBID replaces the extraction
+top_k: 50
+use_resolve_ids: false    # masked text, identifier path off, as on dev207
+max_error_ratio: 0.0      # any failed request stops the run
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15

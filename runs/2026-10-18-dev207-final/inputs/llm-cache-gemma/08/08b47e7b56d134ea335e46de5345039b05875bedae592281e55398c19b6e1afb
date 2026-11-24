@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"A.S. Holevo\",\n    \"M.E. Shirokov\"\n  ],\n  \"venue\": null,\n  \"year\": 2004\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

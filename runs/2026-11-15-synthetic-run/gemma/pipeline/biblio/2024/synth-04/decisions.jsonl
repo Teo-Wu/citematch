@@ -1,0 +1,200 @@
+{"entry_id": "synth-0086#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0086#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3215454356"}, "candidates": [], "candidate_summary": [{"work_id": "W3215454356", "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b6", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2047664900"}, "candidates": [], "candidate_summary": [{"work_id": "W2047664900", "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0087#b8", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4414272536"}, "candidates": [], "candidate_summary": [{"work_id": "W4414272536", "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2047326991"}, "candidates": [], "candidate_summary": [{"work_id": "W2047326991", "score": 1.0}], "error": null}
+{"entry_id": "synth-0088#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0088#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4382938868"}, "candidates": [], "candidate_summary": [{"work_id": "W4382938868", "score": 1.0}], "error": null}
+{"entry_id": "synth-0089#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b7", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2609151119"}, "candidates": [], "candidate_summary": [{"work_id": "W2609151119", "score": 1.0}], "error": null}
+{"entry_id": "synth-0089#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0089#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2726533420"}, "candidates": [], "candidate_summary": [{"work_id": "W2726533420", "score": 1.0}], "error": null}
+{"entry_id": "synth-0090#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4388984282"}, "candidates": [], "candidate_summary": [{"work_id": "W4388984282", "score": 1.0}], "error": null}
+{"entry_id": "synth-0090#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0090#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3081053520"}, "candidates": [], "candidate_summary": [{"work_id": "W3081053520", "score": 1.0}], "error": null}
+{"entry_id": "synth-0091#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b2", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2019620090"}, "candidates": [], "candidate_summary": [{"work_id": "W2019620090", "score": 1.0}], "error": null}
+{"entry_id": "synth-0091#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0091#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1983296510"}, "candidates": [], "candidate_summary": [{"work_id": "W1983296510", "score": 1.0}], "error": null}
+{"entry_id": "synth-0092#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0092#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [{"work_id": "W2084332980", "score": 1.0}, {"work_id": "W3023245819", "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2900723115"}, "candidates": [], "candidate_summary": [{"work_id": "W2900723115", "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4409857173"}, "candidates": [], "candidate_summary": [{"work_id": "W4409857173", "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0093#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0094#b8", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4387404507"}, "candidates": [], "candidate_summary": [{"work_id": "W4387404507", "score": 1.0}], "error": null}
+{"entry_id": "synth-0094#b9", "status": "ok", "work_id": {"scheme": "openalex", "value": "W113550720"}, "candidates": [], "candidate_summary": [{"work_id": "W113550720", "score": 1.0}], "error": null}
+{"entry_id": "synth-0095#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0095#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [{"work_id": "W1993209974", "score": 1.0}, {"work_id": "W7208088725", "score": 1.0}], "error": null}
+{"entry_id": "synth-0096#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b4", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4308484203"}, "candidates": [], "candidate_summary": [{"work_id": "W4308484203", "score": 1.0}], "error": null}
+{"entry_id": "synth-0096#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0096#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4416410649"}, "candidates": [], "candidate_summary": [{"work_id": "W4416410649", "score": 1.0}], "error": null}
+{"entry_id": "synth-0097#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0097#b9", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3215419472"}, "candidates": [], "candidate_summary": [{"work_id": "W3215419472", "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4402043389"}, "candidates": [], "candidate_summary": [{"work_id": "W4402043389", "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b2", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3054824219"}, "candidates": [], "candidate_summary": [{"work_id": "W3054824219", "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0098#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b4", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4385880188"}, "candidates": [], "candidate_summary": [{"work_id": "W4385880188", "score": 1.0}], "error": null}
+{"entry_id": "synth-0099#b5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1982595118"}, "candidates": [], "candidate_summary": [{"work_id": "W1982595118", "score": 1.0}], "error": null}
+{"entry_id": "synth-0099#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0099#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2996193042"}, "candidates": [], "candidate_summary": [{"work_id": "W2996193042", "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b2", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2751472910"}, "candidates": [], "candidate_summary": [{"work_id": "W2751472910", "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2074108789"}, "candidates": [], "candidate_summary": [{"work_id": "W2074108789", "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0100#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b4", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2024524582"}, "candidates": [], "candidate_summary": [{"work_id": "W2024524582", "score": 1.0}], "error": null}
+{"entry_id": "synth-0101#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0101#b8", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2060950315"}, "candidates": [], "candidate_summary": [{"work_id": "W2060950315", "score": 1.0}], "error": null}
+{"entry_id": "synth-0101#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0102#b9", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4400482256"}, "candidates": [], "candidate_summary": [{"work_id": "W4400482256", "score": 1.0}], "error": null}
+{"entry_id": "synth-0103#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1999616908"}, "candidates": [], "candidate_summary": [{"work_id": "W1999616908", "score": 1.0}], "error": null}
+{"entry_id": "synth-0103#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0103#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2023611103"}, "candidates": [], "candidate_summary": [{"work_id": "W2023611103", "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b4", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2791816219"}, "candidates": [], "candidate_summary": [{"work_id": "W2791816219", "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2011486288"}, "candidates": [], "candidate_summary": [{"work_id": "W2011486288", "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0104#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2065071468"}, "candidates": [], "candidate_summary": [{"work_id": "W2065071468", "score": 1.0}], "error": null}
+{"entry_id": "synth-0105#b6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "synth-0105#b9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}

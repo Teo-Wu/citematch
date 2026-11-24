@@ -1,0 +1,23 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">The Magma algebra system. I. The user language</title>
+		<author>
+			<persName><forename type="first">Wieb</forename><surname>Bosma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">John</forename><surname>Cannon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Catherine</forename><surname>Playoust</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Computational algebra and number theory</title>
+		<meeting><address><addrLine>London</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="1993">1997. 1993</date>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="235" to="265" />
+		</imprint>
+	</monogr>
+</biblStruct>

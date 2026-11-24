@@ -1,0 +1,156 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 16:56:16
+  Workflow ID: aaee9947-48a3-4101-a625-1eef21abad79
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 all -d <openalex-root>/run-rw4test-v88Ljw/gemma --configfile runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-rw4test-v88Ljw/gemma
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml')]
+  Config MD5: f0d0d55bb05377e44fb75f29553ae56d
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+retrieve        4
+export          4
+all             1
+total           9
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml, results/prep/2005/test89/entries.jsonl, results/extract/2005/test89/extractions.jsonl, results/resolve_ids/2005/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/exact_title/2005/test89/decisions.jsonl, results/exact_title/2005/test89/steps.jsonl, results/exact_title/2005/test89/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/exact_title/2005/test89.tsv
+    reason: Missing output files: results/exact_title/2005/test89/decisions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml, results/prep/2012/test89/entries.jsonl, results/extract/2012/test89/extractions.jsonl, results/resolve_ids/2012/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/exact_title/2012/test89/decisions.jsonl, results/exact_title/2012/test89/steps.jsonl, results/exact_title/2012/test89/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/exact_title/2012/test89.tsv
+    reason: Missing output files: results/exact_title/2012/test89/decisions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml, results/prep/2018/test89/entries.jsonl, results/extract/2018/test89/extractions.jsonl, results/resolve_ids/2018/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/exact_title/2018/test89/decisions.jsonl, results/exact_title/2018/test89/steps.jsonl, results/exact_title/2018/test89/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/exact_title/2018/test89.tsv
+    reason: Missing output files: results/exact_title/2018/test89/decisions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/gemma-exact_title.yaml, results/prep/2022/test89/entries.jsonl, results/extract/2022/test89/extractions.jsonl, results/resolve_ids/2022/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/exact_title/2022/test89/decisions.jsonl, results/exact_title/2022/test89/steps.jsonl, results/exact_title/2022/test89/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/exact_title/2022/test89.tsv
+    reason: Missing output files: results/exact_title/2022/test89/decisions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 17 (Rule: retrieve)
+1 of 9 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule export:
+    input: <repo>/data/test89/in/2005/test89.jsonl, results/prep/2005/test89/entries.jsonl, results/exact_title/2005/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2005/test89.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/exact_title/2005/test89.tsv
+    reason: Missing output files: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2005/test89.jsonl; Input files updated by another job: results/exact_title/2005/test89/decisions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 12 (Rule: retrieve)
+2 of 9 steps (22%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule export:
+    input: <repo>/data/test89/in/2012/test89.jsonl, results/prep/2012/test89/entries.jsonl, results/exact_title/2012/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2012/test89.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/exact_title/2012/test89.tsv
+    reason: Missing output files: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2012/test89.jsonl; Input files updated by another job: results/exact_title/2012/test89/decisions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 22 (Rule: retrieve)
+3 of 9 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule export:
+    input: <repo>/data/test89/in/2018/test89.jsonl, results/prep/2018/test89/entries.jsonl, results/exact_title/2018/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2018/test89.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/exact_title/2018/test89.tsv
+    reason: Missing output files: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2018/test89.jsonl; Input files updated by another job: results/exact_title/2018/test89/decisions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 3 (Rule: retrieve)
+4 of 9 steps (44%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule export:
+    input: <repo>/data/test89/in/2022/test89.jsonl, results/prep/2022/test89/entries.jsonl, results/exact_title/2022/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2022/test89.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/exact_title/2022/test89.tsv
+    reason: Missing output files: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2022/test89.jsonl; Input files updated by another job: results/exact_title/2022/test89/decisions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 15 (Rule: export)
+5 of 9 steps (56%) done
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 10 (Rule: export)
+6 of 9 steps (67%) done
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 20 (Rule: export)
+7 of 9 steps (78%) done
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 1 (Rule: export)
+8 of 9 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:16 2026]
+localrule all:
+    input: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2022/test89.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2012/test89.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2005/test89.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2018/test89.jsonl, results/exact_title/2022/test89/decisions.jsonl, results/exact_title/2012/test89/decisions.jsonl, results/exact_title/2005/test89/decisions.jsonl, results/exact_title/2018/test89/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2012/test89.jsonl, results/exact_title/2022/test89/decisions.jsonl, results/exact_title/2005/test89/decisions.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2005/test89.jsonl, results/exact_title/2018/test89/decisions.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2018/test89.jsonl, results/exact_title/2012/test89/decisions.jsonl, <openalex-root>/run-rw4test-v88Ljw/gemma/out/exact_title/run/2022/test89.jsonl
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:16 2026]
+Finished jobid: 0 (Rule: all)
+9 of 9 steps (100%) done
+Complete log(s): <openalex-root>/run-rw4test-v88Ljw/gemma/.snakemake/log/2026-11-08T165616.202682.snakemake.log
+Elapsed time: 0:00:00.414522

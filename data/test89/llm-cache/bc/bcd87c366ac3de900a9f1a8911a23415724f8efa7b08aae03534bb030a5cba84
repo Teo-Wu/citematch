@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"On the properties of neural machine translation: Encoder-decoder approaches\",\n  \"authors\": [\n    \"Kyunghyun Cho\",\n    \"Bart Van Merriënboer\",\n    \"Dzmitry Bahdanau\",\n    \"Yoshua Bengio\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2014\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-a2f15034"}

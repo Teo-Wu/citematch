@@ -1,0 +1,20 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fabre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nous</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Milman</surname></persName>
+		</author>
+		<title level="m">Time-frequency as quantum continuous variables</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>

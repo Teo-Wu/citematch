@@ -1,0 +1,15 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Matthias</forename><surname>Leimeister</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Benjamin</forename><forename type="middle">J</forename><surname>Wilson</surname></persName>
+		</author>
+		<title level="m">Skip-gram word embeddings in hyperbolic space</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

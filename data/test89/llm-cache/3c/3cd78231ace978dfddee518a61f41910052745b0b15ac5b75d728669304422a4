@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Quantum algorithms for fixed qubit architectures\",\n  \"authors\": [\n    \"Farhi, E.\",\n    \"Goldstone, J.\",\n    \"Gutmann, S.\",\n    \"Neven, H.\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2017\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-a2f15034"}

@@ -1,0 +1,46 @@
+{
+  "label": "dev207, release 2024, layer unarxive2024_falcon",
+  "scores": {
+    "all": {
+      "n": 207,
+      "released": {
+        "correct": 1,
+        "wrong": 0,
+        "unlinked": 206,
+        "strict_correct": 0,
+        "accuracy": {
+          "value": 0.004830917874396135,
+          "low": 0.0008532852477254535,
+          "high": 0.02685217103856346
+        }
+      },
+      "citematch": {
+        "correct": 164,
+        "wrong": 11,
+        "unlinked": 32,
+        "strict_correct": 147,
+        "accuracy": {
+          "value": 0.7922705314009661,
+          "low": 0.7319281045562942,
+          "high": 0.8419628212454571
+        }
+      },
+      "paired": {
+        "both_correct": 1,
+        "only_citematch": 163,
+        "only_released": 0,
+        "neither": 43
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 207,
+      "joined": 207,
+      "joined_share": 1.0,
+      "status": {
+        "found": 207
+      }
+    }
+  }
+}

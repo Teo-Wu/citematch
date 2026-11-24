@@ -1,0 +1,150 @@
+{"pair_id": "P001", "gold": "openalex:W4285761530", "candidate": "openalex:W3204834701", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P002", "gold": "openalex:W6929813084", "candidate": "openalex:W2962923392", "work_a_is_gold": false, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P003", "gold": "openalex:W6910363668", "candidate": "openalex:W2005144372", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P004", "gold": "openalex:W6929813084", "candidate": "openalex:W2996018287", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P005", "gold": "openalex:W4302012806", "candidate": "openalex:W4389672456", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P006", "gold": "openalex:W4280540152", "candidate": "openalex:W4385573339", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P007", "gold": "openalex:W6929660746", "candidate": "openalex:W1993585592", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P008", "gold": "openalex:W2951091838", "candidate": "openalex:W1654385827", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P009", "gold": "openalex:W2951410016", "candidate": "openalex:W1585033983", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P010", "gold": "openalex:W2951039910", "candidate": "openalex:W1663061478", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P011", "gold": "openalex:W4286901992", "candidate": "openalex:W3207493267", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P012", "gold": "openalex:W4394665209", "candidate": "openalex:W4256071345", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P013", "gold": "openalex:W1653745202", "candidate": "openalex:W2964220684", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P014", "gold": "openalex:W6948265297", "candidate": "openalex:W1965048724", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P015", "gold": "openalex:W6891845159", "candidate": "openalex:W1619206994", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P016", "gold": "openalex:W2950616554", "candidate": "openalex:W1855867616", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P017", "gold": "openalex:W6929713507", "candidate": "openalex:W1973249358", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P018", "gold": "openalex:W2427527485", "candidate": "openalex:W2963748441", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P019", "gold": "openalex:W4394653560", "candidate": "openalex:W1623490284", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P020", "gold": "openalex:W2950181908", "candidate": "openalex:W1839137787", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P021", "gold": "openalex:W6929213282", "candidate": "openalex:W2776628391", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P022", "gold": "openalex:W6929713507", "candidate": "openalex:W3098137474", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P023", "gold": "openalex:W4287705066", "candidate": "openalex:W3045302915", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P024", "gold": "openalex:W6929427864", "candidate": "openalex:W2016743160", "work_a_is_gold": false, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P025", "gold": "openalex:W6929629490", "candidate": "openalex:W3121450020", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P026", "gold": "openalex:W6947704269", "candidate": "openalex:W3103651041", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P027", "gold": "openalex:W1970904244", "candidate": "openalex:W4297612153", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P028", "gold": "openalex:W3121506348", "candidate": "openalex:W2766522683", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P029", "gold": "openalex:W6929492795", "candidate": "openalex:W3102978291", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P030", "gold": "openalex:W6891757978", "candidate": "openalex:W4242253347", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P031", "gold": "openalex:W4226155321", "candidate": "openalex:W4385565879", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P032", "gold": "openalex:W4286909464", "candidate": "openalex:W3202692017", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P033", "gold": "openalex:W2951410016", "candidate": "openalex:W2997925790", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P034", "gold": "openalex:W6966900522", "candidate": "openalex:W2005070806", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P035", "gold": "openalex:W6947716233", "candidate": "openalex:W1835710867", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P036", "gold": "openalex:W6910417828", "candidate": "openalex:W2159351168", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P037", "gold": "openalex:W6929207872", "candidate": "openalex:W3193569414", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P038", "gold": "openalex:W4394671299", "candidate": "openalex:W2117196919", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P039", "gold": "openalex:W6929172801", "candidate": "openalex:W2059823455", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P040", "gold": "openalex:W4286903249", "candidate": "openalex:W3207553988", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P041", "gold": "openalex:W4378077874", "candidate": "openalex:W3202731290", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P042", "gold": "openalex:W6891902974", "candidate": "openalex:W2004937076", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P043", "gold": "openalex:W6891750267", "candidate": "openalex:W2917678690", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P044", "gold": "openalex:W2304113845", "candidate": "openalex:W2964165364", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P045", "gold": "openalex:W6891950266", "candidate": "openalex:W2084137398", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P046", "gold": "openalex:W6891679039", "candidate": "openalex:W2091977156", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P047", "gold": "openalex:W2963981733", "candidate": "openalex:W3201409833", "work_a_is_gold": true, "old_verdict": "different_work", "old_verdicts": ["different_work"]}
+{"pair_id": "P048", "gold": "openalex:W6966808017", "candidate": "openalex:W2039030220", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P049", "gold": "openalex:W6891851967", "candidate": "openalex:W2113621917", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P050", "gold": "openalex:W4285761530", "candidate": "openalex:W4292636030", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P051", "gold": "openalex:W6929413633", "candidate": "openalex:W2781890679", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P052", "gold": "openalex:W6891845159", "candidate": "openalex:W2963203184", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P053", "gold": "openalex:W4302305776", "candidate": "openalex:W4386696852", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P054", "gold": "openalex:W2950738719", "candidate": "openalex:W2413794162", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P055", "gold": "openalex:W6910884282", "candidate": "openalex:W2125303188", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P056", "gold": "openalex:W2019528784", "candidate": "openalex:W2569307457", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P057", "gold": "openalex:W2346556473", "candidate": "openalex:W2260210625", "work_a_is_gold": true, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P058", "gold": "openalex:W2949300694", "candidate": "openalex:W2120615054", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P059", "gold": "openalex:W4286909464", "candidate": "openalex:W4393752180", "work_a_is_gold": false, "old_verdict": "different_work", "old_verdicts": ["different_work"]}
+{"pair_id": "P060", "gold": "openalex:W3035464238", "candidate": "openalex:W3017454464", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P061", "gold": "openalex:W1664426308", "candidate": "openalex:W2954094435", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P062", "gold": "openalex:W3038019647", "candidate": "openalex:W4243698947", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P063", "gold": "openalex:W2280815675", "candidate": "openalex:W2949178668", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P064", "gold": "openalex:W6947876525", "candidate": "openalex:W2071353337", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P065", "gold": "openalex:W2951410016", "candidate": "openalex:W2136747138", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P066", "gold": "openalex:W6967140085", "candidate": "openalex:W2774166995", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P067", "gold": "openalex:W4299300708", "candidate": "openalex:W4293431713", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P068", "gold": "openalex:W4378077874", "candidate": "openalex:W4385571280", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P069", "gold": "openalex:W6947704269", "candidate": "openalex:W2149938128", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P070", "gold": "openalex:W4302789938", "candidate": "openalex:W2765515845", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P071", "gold": "openalex:W2950326132", "candidate": "openalex:W2930108573", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P072", "gold": "openalex:W6891907256", "candidate": "openalex:W1977027553", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P073", "gold": "openalex:W2606845575", "candidate": "openalex:W2964260444", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P074", "gold": "openalex:W2168216178", "candidate": "openalex:W4302470770", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P075", "gold": "openalex:W2950721988", "candidate": "openalex:W174442789", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P076", "gold": "openalex:W6948311122", "candidate": "openalex:W3103014337", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P077", "gold": "openalex:W6910495482", "candidate": "openalex:W2560164452", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P078", "gold": "openalex:W2953981431", "candidate": "openalex:W3017586084", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P079", "gold": "openalex:W6929427864", "candidate": "openalex:W2171034976", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P080", "gold": "openalex:W6891834707", "candidate": "openalex:W2093419514", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P081", "gold": "openalex:W6891996226", "candidate": "openalex:W2151769317", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P082", "gold": "openalex:W6929285196", "candidate": "openalex:W2792621722", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P083", "gold": "openalex:W6891872383", "candidate": "openalex:W2009981374", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P084", "gold": "openalex:W6910501854", "candidate": "openalex:W2174298480", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P085", "gold": "openalex:W4394672652", "candidate": "openalex:W1839785972", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P086", "gold": "openalex:W6891851967", "candidate": "openalex:W3101380431", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P087", "gold": "openalex:W6929207723", "candidate": "openalex:W2739884744", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P088", "gold": "openalex:W2949620543", "candidate": "openalex:W1533825181", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P089", "gold": "openalex:W4394653560", "candidate": "openalex:W2003227025", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P090", "gold": "openalex:W6891950266", "candidate": "openalex:W3105259056", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P091", "gold": "openalex:W6948311122", "candidate": "openalex:W2138779671", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P092", "gold": "openalex:W6891719716", "candidate": "openalex:W3200714110", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P093", "gold": "openalex:W2949131171", "candidate": "openalex:W4402612479", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P094", "gold": "openalex:W4298157264", "candidate": "openalex:W2990668400", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P095", "gold": "openalex:W2952638691", "candidate": "openalex:W2948384082", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P096", "gold": "openalex:W4302789938", "candidate": "openalex:W3100717873", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P097", "gold": "openalex:W4320869462", "candidate": "openalex:W3190700408", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P098", "gold": "openalex:W2950825470", "candidate": "openalex:W1987830381", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P099", "gold": "openalex:W6966969887", "candidate": "openalex:W2119388976", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P100", "gold": "openalex:W2244912956", "candidate": "openalex:W1659796102", "work_a_is_gold": true, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P101", "gold": "openalex:W6910619024", "candidate": "openalex:W2056295555", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P102", "gold": "openalex:W2302004947", "candidate": "openalex:W2963829622", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P103", "gold": "openalex:W4286909464", "candidate": "openalex:W4393569643", "work_a_is_gold": false, "old_verdict": "different_work", "old_verdicts": ["different_work"]}
+{"pair_id": "P104", "gold": "openalex:W4223635333", "candidate": "openalex:W4406872240", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P105", "gold": "openalex:W6891793840", "candidate": "openalex:W2903365289", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P106", "gold": "openalex:W2079294297", "candidate": "openalex:W155452102", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P107", "gold": "openalex:W6929435281", "candidate": "openalex:W2607750299", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P108", "gold": "openalex:W2950635152", "candidate": "openalex:W2157331557", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P109", "gold": "openalex:W4302341133", "candidate": "openalex:W2010968379", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P110", "gold": "openalex:W2952115932", "candidate": "openalex:W2147909166", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P111", "gold": "openalex:W6948123301", "candidate": "openalex:W2077055670", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P112", "gold": "openalex:W2952495789", "candidate": "openalex:W2103919279", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P113", "gold": "openalex:W2244912956", "candidate": "openalex:W2963698593", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P114", "gold": "openalex:W2963981733", "candidate": "openalex:W2687693326", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P115", "gold": "openalex:W2244912956", "candidate": "openalex:W2121627664", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P116", "gold": "openalex:W2263453110", "candidate": "openalex:W2891062477", "work_a_is_gold": true, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P117", "gold": "openalex:W6929285196", "candidate": "openalex:W3099936220", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P118", "gold": "openalex:W6929492795", "candidate": "openalex:W2054508044", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P119", "gold": "openalex:W2949591539", "candidate": "openalex:W2329539195", "work_a_is_gold": false, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P120", "gold": "openalex:W2509527533", "candidate": "openalex:W2949371576", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P121", "gold": "openalex:W6966782503", "candidate": "openalex:W2152893051", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P122", "gold": "openalex:W2951745349", "candidate": "openalex:W2339754110", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P123", "gold": "openalex:W3214762126", "candidate": "openalex:W4391494289", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P124", "gold": "openalex:W6891679039", "candidate": "openalex:W2604867033", "work_a_is_gold": false, "old_verdict": "unsure", "old_verdicts": ["unsure"]}
+{"pair_id": "P125", "gold": "openalex:W2606845575", "candidate": "openalex:W2522893818", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P126", "gold": "openalex:W6891938198", "candidate": "openalex:W2017089489", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P127", "gold": "openalex:W6891845159", "candidate": "openalex:W3121773674", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P128", "gold": "openalex:W1657054845", "candidate": "openalex:W2962747631", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P129", "gold": "openalex:W4287668998", "candidate": "openalex:W4362653471", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P130", "gold": "openalex:W6910670146", "candidate": "openalex:W1964618210", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P131", "gold": "openalex:W4221150345", "candidate": "openalex:W4226023695", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P132", "gold": "openalex:W6910362950", "candidate": "openalex:W2067038417", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P133", "gold": "openalex:W2971869958", "candidate": "openalex:W2970476646", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P134", "gold": "openalex:W6967130058", "candidate": "openalex:W2094932512", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P135", "gold": "openalex:W6929629490", "candidate": "openalex:W4295682181", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P136", "gold": "openalex:W4224920855", "candidate": "openalex:W4315563234", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P137", "gold": "openalex:W4221142594", "candidate": "openalex:W4313523840", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P138", "gold": "openalex:W2806098878", "candidate": "openalex:W2964082993", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P139", "gold": "openalex:W2119604976", "candidate": "openalex:W2964278426", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P140", "gold": "openalex:W2135987303", "candidate": "openalex:W2996302392", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P141", "gold": "openalex:W6910362950", "candidate": "openalex:W3099080047", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P142", "gold": "openalex:W2758471268", "candidate": "openalex:W2993538439", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P143", "gold": "openalex:W6948107799", "candidate": "openalex:W2740539374", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P144", "gold": "openalex:W2949591539", "candidate": "openalex:W1993292204", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P145", "gold": "openalex:W2950721988", "candidate": "openalex:W2008103631", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P146", "gold": "openalex:W4221166833", "candidate": "openalex:W4385572953", "work_a_is_gold": false, "old_verdict": "same_work", "old_verdicts": ["same_work", "same_work"]}
+{"pair_id": "P147", "gold": "openalex:W4284967003", "candidate": "openalex:W2992324155", "work_a_is_gold": false, "old_verdict": "different_work", "old_verdicts": ["different_work"]}
+{"pair_id": "P148", "gold": "openalex:W4287668998", "candidate": "openalex:W3026598168", "work_a_is_gold": true, "old_verdict": "different_work", "old_verdicts": ["different_work"]}
+{"pair_id": "P149", "gold": "openalex:W2108378370", "candidate": "openalex:W98921327", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}
+{"pair_id": "P150", "gold": "openalex:W2949604985", "candidate": "openalex:W2888536529", "work_a_is_gold": true, "old_verdict": "same_work", "old_verdicts": ["same_work"]}

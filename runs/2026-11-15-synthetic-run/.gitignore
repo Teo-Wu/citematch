@@ -1,0 +1,6 @@
+# Regenerable: the union corpus of the evaluation (run.sh evaluate) and the
+# unpacked GROBID replies (grobid-cache.tar.gz holds them).
+evaluation/works-extended.jsonl.gz
+grobid/grobid-cache/
+*.sqlite-shm
+*.sqlite-wal

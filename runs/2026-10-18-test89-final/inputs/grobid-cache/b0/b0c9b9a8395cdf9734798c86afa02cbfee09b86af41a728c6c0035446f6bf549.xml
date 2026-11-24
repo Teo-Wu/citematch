@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Quantum computation by adiabatic evolution</title>
+		<author>
+			<persName><forename type="first">Edward</forename><surname>Farhi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jeffrey</forename><surname>Goldstone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sam</forename><surname>Gutmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Michael</forename><surname>Sipser</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

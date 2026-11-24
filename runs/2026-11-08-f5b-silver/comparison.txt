@@ -1,0 +1,50 @@
+== test: RW4-M (2 eras) | baseline (3 bins) | F5b
+headline version   71.30 |  70.27 |  70.44 [ 68.35,  72.34]
+headline strict    70.93 |  69.69 |  69.93 [ 67.86,  71.81]
+cell_overall_version      70.94 ->  71.15
+cell_overall_strict       70.57 ->  70.83
+overall_version           68.46 ->  68.58
+overall_strict            68.12 ->  68.27
+era bins (cell version / strict, n): baseline -> F5b
+  2000-2014 share 0.272   55.45 /  54.19 (n 1725) ->  56.05 /  55.00 (n 1634)
+  2015-2022 share 0.517   74.92 /  74.54 (n 18971) ->  74.94 /  74.57 (n 18690)
+  2023+     share 0.210   78.06 /  77.88 (n 8161) ->  78.04 /  77.88 (n 8108)
+per class (version / strict, n): baseline -> F5b
+  arxiv_preprint      71.82 /  71.11 (n 9190) ->  71.88 /  71.21 (n 9029)
+  book_chapter        66.16 /  66.16 (n 263) ->  65.62 /  65.62 (n 256)
+  conference          81.66 /  81.39 (n 1478) ->  81.86 /  81.65 (n 1444)
+  journal             64.48 /  64.17 (n 16573) ->  64.64 /  64.37 (n 16358)
+  no_venue            72.10 /  71.70 (n 742) ->  72.10 /  71.70 (n 742)
+  report              77.21 /  76.47 (n 136) ->  78.03 /  77.27 (n 132)
+  software_data_web   89.24 /  89.24 (n 344) ->  89.18 /  89.18 (n 342)
+  thesis              83.61 /  81.97 (n 122) ->  84.30 /  82.64 (n 121)
+  unpublished         44.44 /  44.44 (n 9) ->  50.00 /  50.00 (n 8)
+N2 linked 234/339 -> 234/339
+plain accuracy n 28857 -> 28432; version  68.34 ->  68.45; strict  67.90 ->  68.05
+dropped by D1, RW4-M decision: {'gold': 178, 'other': 76, 'none': 171}
+
+== dev: RW4-M (2 eras) | baseline (3 bins) | F5b
+headline version   70.83 |  65.81 |  65.68 [ 62.47,  74.44]
+headline strict    70.35 |  65.47 |  65.38 [ 62.13,  74.02]
+cell_overall_version      70.88 ->  70.90
+cell_overall_strict       70.41 ->  70.48
+overall_version           71.92 ->  71.92
+overall_strict            71.63 ->  71.67
+era bins (cell version / strict, n): baseline -> F5b
+  2000-2014 share 0.272   35.20 /  35.11 (n 643) ->  35.13 /  35.04 (n 626)
+  2015-2022 share 0.517   76.34 /  75.76 (n 6761) ->  76.17 /  75.66 (n 6661)
+  2023+     share 0.210   79.60 /  79.52 (n 3425) ->  79.48 /  79.40 (n 3407)
+per class (version / strict, n): baseline -> F5b
+  arxiv_preprint      75.04 /  74.31 (n 3133) ->  75.17 /  74.43 (n 3101)
+  book_chapter        71.57 /  70.56 (n 197) ->  69.83 /  68.72 (n 179)
+  conference          89.21 /  88.76 (n 890) ->  89.35 /  89.00 (n 873)
+  journal             67.98 /  67.80 (n 6105) ->  68.19 /  68.08 (n 6046)
+  no_venue            68.68 /  68.68 (n 281) ->  67.88 /  67.88 (n 274)
+  report              86.67 /  86.67 (n 45) ->  86.36 /  86.36 (n 44)
+  software_data_web   91.59 /  91.59 (n 107) ->  91.59 /  91.59 (n 107)
+  thesis              86.89 /  86.89 (n 61) ->  86.67 /  86.67 (n 60)
+  unpublished         60.00 /  60.00 (n 10) ->  60.00 /  60.00 (n 10)
+N2 linked 112/162 -> 112/162
+plain accuracy n 10829 -> 10694; version  72.26 ->  72.37; strict  71.89 ->  72.04
+dropped by D1, RW4-M decision: {'gold': 66, 'other': 21, 'none': 48}
+

@@ -1,0 +1,253 @@
+{
+ "resolution": {
+  "M|bin|1998": {
+   "entries": 32,
+   "id_bearing": 0,
+   "resolved": 0,
+   "resolved_not_bearing": 0,
+   "rate": null
+  },
+  "M|bin|2000-2004": {
+   "entries": 2450,
+   "id_bearing": 232,
+   "resolved": 228,
+   "resolved_not_bearing": 0,
+   "rate": 0.9828
+  },
+  "M|bin|2005-2009": {
+   "entries": 3704,
+   "id_bearing": 657,
+   "resolved": 631,
+   "resolved_not_bearing": 0,
+   "rate": 0.9604
+  },
+  "M|bin|2010-2014": {
+   "entries": 7576,
+   "id_bearing": 1556,
+   "resolved": 1513,
+   "resolved_not_bearing": 0,
+   "rate": 0.9724
+  },
+  "M|bin|2015-2019": {
+   "entries": 12246,
+   "id_bearing": 2207,
+   "resolved": 2157,
+   "resolved_not_bearing": 0,
+   "rate": 0.9773
+  },
+  "M|bin|2020-2024": {
+   "entries": 23293,
+   "id_bearing": 8954,
+   "resolved": 8774,
+   "resolved_not_bearing": 0,
+   "rate": 0.9799
+  },
+  "M|era|<=2022": {
+   "entries": 38814,
+   "id_bearing": 9963,
+   "resolved": 9731,
+   "resolved_not_bearing": 0,
+   "rate": 0.9767
+  },
+  "M|era|>=2023": {
+   "entries": 10487,
+   "id_bearing": 3643,
+   "resolved": 3572,
+   "resolved_not_bearing": 0,
+   "rate": 0.9805
+  },
+  "M|total|all": {
+   "entries": 49301,
+   "id_bearing": 13606,
+   "resolved": 13303,
+   "resolved_not_bearing": 0,
+   "rate": 0.9777
+  },
+  "all|bin|1998": {
+   "entries": 32,
+   "id_bearing": 0,
+   "resolved": 0,
+   "resolved_not_bearing": 0,
+   "rate": null
+  },
+  "all|bin|2000-2004": {
+   "entries": 2450,
+   "id_bearing": 232,
+   "resolved": 228,
+   "resolved_not_bearing": 0,
+   "rate": 0.9828
+  },
+  "all|bin|2005-2009": {
+   "entries": 3704,
+   "id_bearing": 657,
+   "resolved": 631,
+   "resolved_not_bearing": 0,
+   "rate": 0.9604
+  },
+  "all|bin|2010-2014": {
+   "entries": 7576,
+   "id_bearing": 1556,
+   "resolved": 1513,
+   "resolved_not_bearing": 0,
+   "rate": 0.9724
+  },
+  "all|bin|2015-2019": {
+   "entries": 55767,
+   "id_bearing": 11598,
+   "resolved": 11311,
+   "resolved_not_bearing": 0,
+   "rate": 0.9753
+  },
+  "all|bin|2020-2024": {
+   "entries": 74447,
+   "id_bearing": 26622,
+   "resolved": 26013,
+   "resolved_not_bearing": 0,
+   "rate": 0.9771
+  },
+  "all|era|<=2022": {
+   "entries": 112592,
+   "id_bearing": 28840,
+   "resolved": 28109,
+   "resolved_not_bearing": 0,
+   "rate": 0.9747
+  },
+  "all|era|>=2023": {
+   "entries": 31384,
+   "id_bearing": 11825,
+   "resolved": 11587,
+   "resolved_not_bearing": 0,
+   "rate": 0.9799
+  },
+  "all|total|all": {
+   "entries": 143976,
+   "id_bearing": 40665,
+   "resolved": 39696,
+   "resolved_not_bearing": 0,
+   "rate": 0.9762
+  }
+ },
+ "silver_selected": {
+  "dev": 10829,
+  "test": 28857
+ },
+ "silver_by_class_era": {
+  "dev": {
+   "arxiv_preprint|<=2022": 2058,
+   "arxiv_preprint|>=2023": 1075,
+   "book_chapter|<=2022": 151,
+   "book_chapter|>=2023": 46,
+   "conference|<=2022": 511,
+   "conference|>=2023": 379,
+   "journal|<=2022": 4336,
+   "journal|>=2023": 1769,
+   "no_venue|<=2022": 204,
+   "no_venue|>=2023": 77,
+   "report|<=2022": 25,
+   "report|>=2023": 20,
+   "software_data_web|<=2022": 78,
+   "software_data_web|>=2023": 29,
+   "thesis|<=2022": 32,
+   "thesis|>=2023": 29,
+   "unpublished|<=2022": 9,
+   "unpublished|>=2023": 1
+  },
+  "test": {
+   "arxiv_preprint|<=2022": 6513,
+   "arxiv_preprint|>=2023": 2677,
+   "book_chapter|<=2022": 169,
+   "book_chapter|>=2023": 94,
+   "conference|<=2022": 833,
+   "conference|>=2023": 645,
+   "journal|<=2022": 12341,
+   "journal|>=2023": 4232,
+   "no_venue|<=2022": 493,
+   "no_venue|>=2023": 249,
+   "report|<=2022": 89,
+   "report|>=2023": 47,
+   "software_data_web|<=2022": 181,
+   "software_data_web|>=2023": 163,
+   "thesis|<=2022": 68,
+   "thesis|>=2023": 54,
+   "unpublished|<=2022": 9
+  }
+ },
+ "silver_rejected": {
+  "residue": 10
+ },
+ "silver_negatives": {
+  "entries": 501,
+  "cues": {
+   "in_preparation": 431,
+   "private_communication": 71
+  },
+  "absence_from_openalex_verified": false,
+  "verified_by_judges": 0
+ },
+ "leakage_check": {
+  "entries_checked": 40187,
+  "resolve_ids_with_index": true
+ },
+ "hand_items": 288,
+ "hand_by_flag_bin": {
+  "bins": {
+   "2000-2009": [
+    2000,
+    2009
+   ],
+   "2010-2022": [
+    2010,
+    2022
+   ],
+   "2023-2024": [
+    2023,
+    2024
+   ]
+  },
+  "quotas": {
+   "negative_cue|2000-2009": 20,
+   "negative_cue|2010-2022": 20,
+   "negative_cue|2023-2024": 20,
+   "thesis|2000-2009": 10,
+   "thesis|2010-2022": 10,
+   "thesis|2023-2024": 10,
+   "report|2000-2009": 10,
+   "report|2010-2022": 10,
+   "report|2023-2024": 10,
+   "book_chapter|2000-2009": 17,
+   "book_chapter|2010-2022": 17,
+   "book_chapter|2023-2024": 16,
+   "web|2000-2009": 10,
+   "web|2010-2022": 10,
+   "web|2023-2024": 10,
+   "old_style|2000-2009": 34,
+   "old_style|2010-2022": 33,
+   "old_style|2023-2024": 33
+  },
+  "counts": {
+   "negative_cue|2000-2009": 20,
+   "negative_cue|2010-2022": 20,
+   "negative_cue|2023-2024": 19,
+   "thesis|2000-2009": 10,
+   "thesis|2010-2022": 10,
+   "thesis|2023-2024": 10,
+   "report|2000-2009": 9,
+   "report|2010-2022": 10,
+   "report|2023-2024": 10,
+   "book_chapter|2000-2009": 17,
+   "book_chapter|2010-2022": 17,
+   "book_chapter|2023-2024": 16,
+   "web|2000-2009": 0,
+   "web|2010-2022": 10,
+   "web|2023-2024": 10,
+   "old_style|2000-2009": 34,
+   "old_style|2010-2022": 33,
+   "old_style|2023-2024": 33
+  },
+  "shortfalls": {
+   "negative_cue|2023-2024": 1,
+   "report|2000-2009": 1,
+   "web|2000-2009": 10
+  }
+ }
+}

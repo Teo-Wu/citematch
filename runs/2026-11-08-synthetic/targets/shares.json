@@ -1,0 +1,455 @@
+{
+  "absent": 994,
+  "bins": [
+    "B0",
+    "B1"
+  ],
+  "fill": {
+    "arxiv_preprint": {
+      "B0": {
+        "available": 260,
+        "drawn": 89,
+        "quota": 89
+      },
+      "B1": {
+        "available": 326,
+        "drawn": 89,
+        "quota": 89
+      }
+    },
+    "book_chapter": {
+      "B0": {
+        "available": 99,
+        "drawn": 75,
+        "quota": 75
+      },
+      "B1": {
+        "available": 297,
+        "drawn": 75,
+        "quota": 75
+      }
+    },
+    "conference": {
+      "B0": {
+        "available": 278,
+        "drawn": 90,
+        "quota": 90
+      },
+      "B1": {
+        "available": 370,
+        "drawn": 90,
+        "quota": 90
+      }
+    },
+    "journal": {
+      "B0": {
+        "available": 1795,
+        "drawn": 521,
+        "quota": 521
+      },
+      "B1": {
+        "available": 1979,
+        "drawn": 521,
+        "quota": 521
+      }
+    },
+    "report": {
+      "B0": {
+        "available": 166,
+        "drawn": 75,
+        "quota": 75
+      },
+      "B1": {
+        "available": 293,
+        "drawn": 75,
+        "quota": 75
+      }
+    },
+    "software_data_web": {
+      "B0": {
+        "available": 193,
+        "drawn": 75,
+        "quota": 75
+      },
+      "B1": {
+        "available": 248,
+        "drawn": 75,
+        "quota": 75
+      }
+    },
+    "thesis": {
+      "B0": {
+        "available": 231,
+        "drawn": 75,
+        "quota": 75
+      },
+      "B1": {
+        "available": 302,
+        "drawn": 75,
+        "quota": 75
+      }
+    }
+  },
+  "pool": {
+    "arxiv_preprint": {
+      "B0": {
+        "count": 260,
+        "share": 0.3933
+      },
+      "B1": {
+        "count": 326,
+        "share": 0.4932
+      },
+      "B2": {
+        "count": 45,
+        "share": 0.0681
+      },
+      "B3": {
+        "count": 30,
+        "share": 0.0454
+      }
+    },
+    "book_chapter": {
+      "B0": {
+        "count": 99,
+        "share": 0.1626
+      },
+      "B1": {
+        "count": 297,
+        "share": 0.4877
+      },
+      "B2": {
+        "count": 168,
+        "share": 0.2759
+      },
+      "B3": {
+        "count": 45,
+        "share": 0.0739
+      }
+    },
+    "conference": {
+      "B0": {
+        "count": 278,
+        "share": 0.3829
+      },
+      "B1": {
+        "count": 370,
+        "share": 0.5096
+      },
+      "B2": {
+        "count": 51,
+        "share": 0.0702
+      },
+      "B3": {
+        "count": 27,
+        "share": 0.0372
+      }
+    },
+    "journal": {
+      "B0": {
+        "count": 1795,
+        "share": 0.4308
+      },
+      "B1": {
+        "count": 1979,
+        "share": 0.4749
+      },
+      "B2": {
+        "count": 238,
+        "share": 0.0571
+      },
+      "B3": {
+        "count": 155,
+        "share": 0.0372
+      }
+    },
+    "report": {
+      "B0": {
+        "count": 166,
+        "share": 0.2721
+      },
+      "B1": {
+        "count": 293,
+        "share": 0.4803
+      },
+      "B2": {
+        "count": 98,
+        "share": 0.1607
+      },
+      "B3": {
+        "count": 53,
+        "share": 0.0869
+      }
+    },
+    "software_data_web": {
+      "B0": {
+        "count": 193,
+        "share": 0.338
+      },
+      "B1": {
+        "count": 248,
+        "share": 0.4343
+      },
+      "B2": {
+        "count": 65,
+        "share": 0.1138
+      },
+      "B3": {
+        "count": 65,
+        "share": 0.1138
+      }
+    },
+    "thesis": {
+      "B0": {
+        "count": 231,
+        "share": 0.3787
+      },
+      "B1": {
+        "count": 302,
+        "share": 0.4951
+      },
+      "B2": {
+        "count": 62,
+        "share": 0.1016
+      },
+      "B3": {
+        "count": 15,
+        "share": 0.0246
+      }
+    }
+  },
+  "pool_without_title_words": 3,
+  "pool_works": 7957,
+  "quotas": {
+    "arxiv_preprint": {
+      "B0": 89,
+      "B1": 89
+    },
+    "book_chapter": {
+      "B0": 75,
+      "B1": 75
+    },
+    "conference": {
+      "B0": 90,
+      "B1": 90
+    },
+    "journal": {
+      "B0": 521,
+      "B1": 521
+    },
+    "report": {
+      "B0": 75,
+      "B1": 75
+    },
+    "software_data_web": {
+      "B0": 75,
+      "B1": 75
+    },
+    "thesis": {
+      "B0": 75,
+      "B1": 75
+    }
+  },
+  "seed": 42,
+  "selected": {
+    "arxiv_preprint": {
+      "B0": {
+        "count": 89,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 89,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "book_chapter": {
+      "B0": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "conference": {
+      "B0": {
+        "count": 90,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 90,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "journal": {
+      "B0": {
+        "count": 521,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 521,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "report": {
+      "B0": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "software_data_web": {
+      "B0": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "thesis": {
+      "B0": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B1": {
+        "count": 75,
+        "share": 0.5
+      },
+      "B2": {
+        "count": 0,
+        "share": 0.0
+      },
+      "B3": {
+        "count": 0,
+        "share": 0.0
+      }
+    }
+  },
+  "selected_presence": {
+    "arxiv_preprint": {
+      "B0": {
+        "absent": 44,
+        "present": 45
+      },
+      "B1": {
+        "absent": 44,
+        "present": 45
+      }
+    },
+    "book_chapter": {
+      "B0": {
+        "absent": 37,
+        "present": 38
+      },
+      "B1": {
+        "absent": 37,
+        "present": 38
+      }
+    },
+    "conference": {
+      "B0": {
+        "absent": 45,
+        "present": 45
+      },
+      "B1": {
+        "absent": 45,
+        "present": 45
+      }
+    },
+    "journal": {
+      "B0": {
+        "absent": 260,
+        "present": 261
+      },
+      "B1": {
+        "absent": 260,
+        "present": 261
+      }
+    },
+    "report": {
+      "B0": {
+        "absent": 37,
+        "present": 38
+      },
+      "B1": {
+        "absent": 37,
+        "present": 38
+      }
+    },
+    "software_data_web": {
+      "B0": {
+        "absent": 37,
+        "present": 38
+      },
+      "B1": {
+        "absent": 37,
+        "present": 38
+      }
+    },
+    "thesis": {
+      "B0": {
+        "absent": 37,
+        "present": 38
+      },
+      "B1": {
+        "absent": 37,
+        "present": 38
+      }
+    }
+  },
+  "targets": 2000
+}

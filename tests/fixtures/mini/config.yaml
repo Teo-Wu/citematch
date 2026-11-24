@@ -1,0 +1,7 @@
+# Base settings of the pipeline golden tests. The test harness adds the extract
+# section (it names the cache directory below the test's temporary directory)
+# and the retrieval variant, and overrides use_resolve_ids and log_level.
+top_k: 3
+use_resolve_ids: true
+max_error_ratio: 0.25
+log_level: warning

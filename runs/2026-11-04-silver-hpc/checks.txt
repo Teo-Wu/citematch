@@ -1,0 +1,19 @@
+PASS  paper count equals manifest (3721)
+PASS  paper ids unique
+PASS  written counts per (year, role) equal manifest (44 strata; diff {})
+PASS  bib entry count equals manifest (143976)
+PASS  no bib entry carries ids (0)
+PASS  no excluded id present (631 listed; hits [])
+PASS  parse, source and weights present on every paper (missing [])
+PASS  weights keys equal roles
+PASS  year field equals id year (bad [])
+PASS  year from month equals id year (bad [])
+PASS  manifest year_mismatch_id_vs_month is 0
+INFO  M written 2000-2024: 1299; pool written: 2423; 1998 papers: 1
+PASS  M is 1300 (1299 in 2000-2024 plus one 1998) and pool is 2423
+INFO  2018 months present: [1801, 1802, 1803, 1804, 1805, 1806, 1807, 1808, 1809, 1810]
+INFO  frame minus staging-eligible per year: {2000: 20, 2001: 29, 2002: 42, 2003: 38, 2004: 53, 2005: 53, 2006: 67, 2007: 74, 2008: 100, 2009: 81, 2010: 100, 2011: 126, 2012: 139, 2013: 123, 2014: 147, 2015: 733, 2016: 200, 2017: 207, 2018: 30860, 2019: 260, 2020: 568, 2021: 1143, 2022: 1360, 2023: 0, 2024: 0}
+PASS  paper weights equal manifest frame weights ([])
+INFO  Kish design effect M 2000-2024 (staging design weights): n=1299, deff=1.001, effective n=1297.9
+INFO  Kish design effect M 2000-2024 (frame weights): deff=1.004
+INFO  papers per parse: {'unarxive2022': 2969, 'unarxive2024_reparse': 752}; per source: {'staging': 3721}

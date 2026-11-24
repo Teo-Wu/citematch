@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Dicke quantum phase transition with a superfluid gas in an optical cavity</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Baumann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Guerlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Brennecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Esslinger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">464</biblScope>
+			<biblScope unit="page" from="1301" to="1306" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>

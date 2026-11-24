@@ -1,0 +1,5 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.04606241900182795, "entries_in": 2, "ok": 2, "no_match": 0, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 4.058001650264487e-06, "entries_in": 0, "ok": 0, "no_match": 0, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 2.0129991753492504e-06, "entries_in": 0, "ok": 0, "no_match": 0, "error": 0}
+{"kind": "entry", "entry_id": "math/0510640#5256f4b43873ad51af1251ee7f469efa8f3b806a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "physics/0504036#d81e5127d47efe575efcd8edc9e72dcbe1c0ead6", "decided_by": "exact_title"}

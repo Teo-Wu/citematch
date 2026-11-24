@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"A model-driven parser generator, from abstract syntax trees to abstract syntax graphs\", \"authors\": [\"Luis Quesada\", \"Fernando Berzal\", \"Juan-Carlos Cubero\"], \"venue\": \"ArXiv e-prints\", \"year\": 2012}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

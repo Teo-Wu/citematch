@@ -1,0 +1,19 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.22664517699740827, "entries_in": 16, "ok": 8, "no_match": 8, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 9.134542129002512, "entries_in": 8, "ok": 3, "no_match": 5, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.0006635520003328566, "entries_in": 5, "ok": 0, "no_match": 5, "error": 0}
+{"kind": "entry", "entry_id": "1701.04021#fe6da7476aebb8112e3f3877a1d0ed1e1db2c192", "decided_by": null}
+{"kind": "entry", "entry_id": "1704.00226#6d995965b526d6c61f1a9b367048c5443cb1f8e2", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1705.01999#9826d5794408b98ce6806f8ee67711ed1d1cbd82", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1706.05990#d127048dc55f56fb8bc7c9da5581fc44f92429ff", "decided_by": null}
+{"kind": "entry", "entry_id": "1706.09022#f80a8a54ae5f1f2a3c2c288272ffa700cf5466ce", "decided_by": null}
+{"kind": "entry", "entry_id": "1707.00799#cc6558176224a402a65991bfe5572a335b32d5c0", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1707.01214#70d2f63c5115de4bbfe5a59fe1567b3fe24c3b6f", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1707.03324#0c2a6611dd1fea9becea9854e7d852a78c754aa0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1707.03324#2a2d454ffa37cda3a68fa6c66c86aa1ef389c964", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1707.03324#bd8b5d0d4b145856c5f694960ee9980ac0f6a4b6", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1708.08277#1ffbbeb3774bc813e0d34a123684f4199d222a98", "decided_by": null}
+{"kind": "entry", "entry_id": "1710.03896#46e754644b3bc329faed14438b78e74709972ab9", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1710.03896#d95128f785c088eeb08527fbffecdb66e4b4ad6d", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1710.04434#ae5c19f302413585faaa8e04d57a4ffdb56921b0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1710.10118#82d6467d34faf3c2ddf6361bd8b37670a441ed17", "decided_by": null}
+{"kind": "entry", "entry_id": "1711.10477#3b76f85ed1f3868202fe573e94e9d3de9dc25a21", "decided_by": "exact_title"}

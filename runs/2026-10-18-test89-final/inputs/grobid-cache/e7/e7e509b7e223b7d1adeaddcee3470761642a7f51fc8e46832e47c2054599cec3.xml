@@ -1,0 +1,26 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Second-order coding rates for pure-loss bosonic channels</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Joseph</forename><forename type="middle">M</forename><surname>Wilde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Saikat</forename><surname>Renes</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Guha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Quantum Information Processing</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1289" to="1308" />
+			<date type="published" when="2016-03">March 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>

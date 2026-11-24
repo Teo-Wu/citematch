@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Photon Blockade in the Ultrastrong Coupling Regime</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ridolfo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leib</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Savasta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Hartmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. Lett</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page">193602</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>

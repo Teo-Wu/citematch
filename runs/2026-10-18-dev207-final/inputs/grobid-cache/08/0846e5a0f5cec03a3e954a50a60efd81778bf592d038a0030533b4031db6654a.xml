@@ -1,0 +1,15 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">One vector is not enough: Entity-augmented distributional semantics for discourse relations</title>
+		<author>
+			<persName><forename type="first">Yangfeng</forename><surname>Ji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jacob</forename><surname>Eisenstein</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

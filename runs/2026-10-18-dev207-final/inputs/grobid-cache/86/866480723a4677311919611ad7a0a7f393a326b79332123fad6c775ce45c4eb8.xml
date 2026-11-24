@@ -1,0 +1,16 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">The Algebraic structure of the generalized uncertainty principle</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maggiore</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Lett. B</title>
+		<imprint>
+			<biblScope unit="volume">319</biblScope>
+			<biblScope unit="page" from="83" to="86" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>

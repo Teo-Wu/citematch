@@ -1,0 +1,37 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Anfossi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Giorda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Montorsi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Traversa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. Lett</title>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Anfossi</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">C</forename><forename type="middle">D E</forename><surname>Boschi</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Montorsi</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">F</forename><surname>Ortolani</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page">56402</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>

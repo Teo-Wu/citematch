@@ -1,0 +1,44 @@
+data set silver-dev
+
+group present: 584 BM25 links, 385 correct, 199 wrong
+rule                    param  c.kept  c.lost  w.kept w.removed
+R1_score                    0     385       0     199         0
+R1_score                    5     385       0     199         0
+R1_score                   10     385       0     199         0
+R1_score                   15     385       0     199         0
+R1_score                   20     385       0     199         0
+R1_score                   25     384       1     194         5
+R1_score                   30     379       6     182        17
+R1_score                   35     368      17     157        42
+R1_score                   40     353      32     125        74
+R1_score                   45     323      62     103        96
+R1_score                   50     283     102      82       117
+R1_score                   55     255     130      60       139
+R1_score                   60     206     179      44       155
+R1_score                   65     152     233      34       165
+R1_score                   70     119     266      24       175
+R1_score                   75      77     308      17       182
+R1_score                   80      48     337      12       187
+R1_score                   85      30     355       9       190
+R1_score                   90      17     368       5       194
+R1_score                   95      11     374       1       198
+R1_score                  100       3     382       0       199
+R1_score                  105       2     383       0       199
+R1_score                  110       1     384       0       199
+R1_score                  115       1     384       0       199
+R1_score                  120       0     385       0       199
+R2_title_similarity         0     385       0     199         0
+R2_title_similarity       0.1     385       0     199         0
+R2_title_similarity       0.2     384       1     198         1
+R2_title_similarity       0.3     378       7     187        12
+R2_title_similarity       0.4     369      16     162        37
+R2_title_similarity       0.5     354      31     132        67
+R2_title_similarity       0.6     314      71     101        98
+R2_title_similarity       0.7     247     138      71       128
+R2_title_similarity       0.8     175     210      46       153
+R2_title_similarity       0.9      89     296      14       185
+R2_title_similarity         1      58     327       5       194
+R3_author                   -     375      10      80       119
+R4_year                     -     375      10     100        99
+R3_or_R4                    -     385       0     121        78
+R3_and_R4                   -     365      20      59       140

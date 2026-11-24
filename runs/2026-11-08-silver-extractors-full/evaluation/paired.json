@@ -1,0 +1,38 @@
+{
+  "n": 28432,
+  "runs": {
+    "gemma": {
+      "version_correct": 19462,
+      "low": 0.6790841361582848,
+      "high": 0.6898868336367877
+    },
+    "llama": {
+      "version_correct": 18315,
+      "low": 0.638584393626365,
+      "high": 0.6497137392729874
+    },
+    "grobid": {
+      "version_correct": 19313,
+      "low": 0.6738204851796679,
+      "high": 0.6846707525339204
+    }
+  },
+  "version_groups_sha256": "b5b2a746d4ee6f8bd883ddfaa0528e2d3a0271ef6695d87b33f28b01ce97a82e",
+  "compare": [
+    {
+      "first": "gemma",
+      "second": "llama",
+      "only_first": 1262,
+      "only_second": 115,
+      "p": 1.6151235365996208e-244
+    },
+    {
+      "first": "gemma",
+      "second": "grobid",
+      "only_first": 468,
+      "only_second": 319,
+      "p": 1.2177295532441588e-07
+    }
+  ],
+  "contrast": []
+}

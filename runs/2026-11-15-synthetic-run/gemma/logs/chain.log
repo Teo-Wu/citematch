@@ -1,0 +1,496 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-15 23:43:29
+  Workflow ID: 5ddee17b-3072-40aa-a43b-c521e47db3f9
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 2 all -d <workroot>/run-synth-gemma-chain-s7z5Pd --configfile <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <workroot>/run-synth-gemma-chain-s7z5Pd
+  Config file(s): [PosixPath('<workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml')]
+  Config MD5: d470d40db1d4c7b39a6f5c4a1be3b807
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+retrieve       15
+export         15
+all             1
+total          31
+
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov 15 23:43:29 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-03/entries.jsonl, results/extract/2024/synth-03/extractions.jsonl, results/resolve_ids/2024/synth-03/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-03/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-03/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-03.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl
+    wildcards: year=2024, chunk=synth-03
+    resources: tmpdir=/tmp
+[Sun Nov 15 23:43:29 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-04/entries.jsonl, results/extract/2024/synth-04/extractions.jsonl, results/resolve_ids/2024/synth-04/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-04/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-04/retrievals.jsonl
+    jobid: 47
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-04.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl
+    wildcards: year=2024, chunk=synth-04
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:47:46 2026]
+Finished jobid: 47 (Rule: retrieve)
+1 of 31 steps (3%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:47:46 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-09/entries.jsonl, results/extract/2024/synth-09/extractions.jsonl, results/resolve_ids/2024/synth-09/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-09/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-09/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-09.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl
+    wildcards: year=2024, chunk=synth-09
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:48:25 2026]
+Finished jobid: 22 (Rule: retrieve)
+2 of 31 steps (6%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:48:25 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-04.jsonl, results/prep/2024/synth-04/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-04.jsonl
+    jobid: 45
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-04.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-04.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl
+    wildcards: year=2024, chunk=synth-04
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:48:29 2026]
+Finished jobid: 45 (Rule: export)
+3 of 31 steps (10%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:48:29 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-03.jsonl, results/prep/2024/synth-03/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-03.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-03.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-03.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl
+    wildcards: year=2024, chunk=synth-03
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:48:31 2026]
+Finished jobid: 20 (Rule: export)
+4 of 31 steps (13%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:48:31 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2023/twins-00/entries.jsonl, results/extract/2023/twins-00/extractions.jsonl, results/resolve_ids/2023/twins-00/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/twins-00/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2023/twins-00/retrievals.jsonl
+    jobid: 72
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2023/twins-00.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl
+    wildcards: year=2023, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:48:38 2026]
+Finished jobid: 72 (Rule: retrieve)
+5 of 31 steps (16%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:48:38 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2023/synth-00/entries.jsonl, results/extract/2023/synth-00/extractions.jsonl, results/resolve_ids/2023/synth-00/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/synth-00/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2023/synth-00/retrievals.jsonl
+    jobid: 77
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2023/synth-00.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl
+    wildcards: year=2023, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:50:08 2026]
+Finished jobid: 12 (Rule: retrieve)
+6 of 31 steps (19%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:50:08 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-00/entries.jsonl, results/extract/2024/synth-00/extractions.jsonl, results/resolve_ids/2024/synth-00/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-00/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-00/retrievals.jsonl
+    jobid: 67
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-00.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl
+    wildcards: year=2024, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:50:40 2026]
+Finished jobid: 77 (Rule: retrieve)
+7 of 31 steps (23%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:50:40 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-05/entries.jsonl, results/extract/2024/synth-05/extractions.jsonl, results/resolve_ids/2024/synth-05/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-05/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-05/retrievals.jsonl
+    jobid: 27
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-05.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl
+    wildcards: year=2024, chunk=synth-05
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:52:48 2026]
+Finished jobid: 67 (Rule: retrieve)
+8 of 31 steps (26%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:52:48 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-00.jsonl, results/prep/2024/synth-00/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-00.jsonl
+    jobid: 65
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-00.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-00.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl
+    wildcards: year=2024, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:52:49 2026]
+Finished jobid: 65 (Rule: export)
+9 of 31 steps (29%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:52:49 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2023/twins-00.jsonl, results/prep/2023/twins-00/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/twins-00.jsonl
+    jobid: 70
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2023/twins-00.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/twins-00.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl
+    wildcards: year=2023, chunk=twins-00
+    resources: tmpdir=/tmp
+[Sun Nov 15 23:52:49 2026]
+Finished jobid: 70 (Rule: export)
+10 of 31 steps (32%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov 15 23:52:49 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-06/entries.jsonl, results/extract/2024/synth-06/extractions.jsonl, results/resolve_ids/2024/synth-06/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-06/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-06/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-06.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl
+    wildcards: year=2024, chunk=synth-06
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '33' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '51' have more than 1000 works; only 1000 are returned
+[Sun Nov 15 23:53:55 2026]
+Finished jobid: 27 (Rule: retrieve)
+11 of 31 steps (35%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:53:55 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-08/entries.jsonl, results/extract/2024/synth-08/extractions.jsonl, results/resolve_ids/2024/synth-08/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-08/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-08/retrievals.jsonl
+    jobid: 37
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-08.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl
+    wildcards: year=2024, chunk=synth-08
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:54:38 2026]
+Finished jobid: 17 (Rule: retrieve)
+12 of 31 steps (39%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:54:38 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-06.jsonl, results/prep/2024/synth-06/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-06.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-06.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-06.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl
+    wildcards: year=2024, chunk=synth-06
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:54:39 2026]
+Finished jobid: 15 (Rule: export)
+13 of 31 steps (42%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:54:39 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2022/synth-00/entries.jsonl, results/extract/2022/synth-00/extractions.jsonl, results/resolve_ids/2022/synth-00/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/synth-00/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2022/synth-00/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2022/synth-00.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl
+    wildcards: year=2022, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:54:41 2026]
+Finished jobid: 3 (Rule: retrieve)
+14 of 31 steps (45%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:54:41 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-01/entries.jsonl, results/extract/2024/synth-01/extractions.jsonl, results/resolve_ids/2024/synth-01/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-01/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-01/retrievals.jsonl
+    jobid: 62
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-01.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl
+    wildcards: year=2024, chunk=synth-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '1' and page '40' have more than 1000 works; only 1000 are returned
+[Sun Nov 15 23:57:46 2026]
+Finished jobid: 37 (Rule: retrieve)
+15 of 31 steps (48%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:57:46 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-08.jsonl, results/prep/2024/synth-08/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-08.jsonl
+    jobid: 35
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-08.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-08.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl
+    wildcards: year=2024, chunk=synth-08
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:57:50 2026]
+Finished jobid: 35 (Rule: export)
+16 of 31 steps (52%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:57:50 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-09.jsonl, results/prep/2024/synth-09/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-09.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-09.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-09.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl
+    wildcards: year=2024, chunk=synth-09
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:57:52 2026]
+Finished jobid: 10 (Rule: export)
+17 of 31 steps (55%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:57:52 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/twins-00/entries.jsonl, results/extract/2024/twins-00/extractions.jsonl, results/resolve_ids/2024/twins-00/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-00/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-00/retrievals.jsonl
+    jobid: 57
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/twins-00.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl
+    wildcards: year=2024, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov 15 23:58:38 2026]
+Finished jobid: 57 (Rule: retrieve)
+18 of 31 steps (58%) done
+Execute 1 jobs...
+
+[Sun Nov 15 23:58:38 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-02/entries.jsonl, results/extract/2024/synth-02/extractions.jsonl, results/resolve_ids/2024/synth-02/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-02/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-02/retrievals.jsonl
+    jobid: 42
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-02.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl
+    wildcards: year=2024, chunk=synth-02
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:00:00 2026]
+Finished jobid: 62 (Rule: retrieve)
+19 of 31 steps (61%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:00:00 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-01.jsonl, results/prep/2024/synth-01/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-01.jsonl
+    jobid: 60
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-01.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-01.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl
+    wildcards: year=2024, chunk=synth-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:00:03 2026]
+Finished jobid: 60 (Rule: export)
+20 of 31 steps (65%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:00:03 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/synth-07/entries.jsonl, results/extract/2024/synth-07/extractions.jsonl, results/resolve_ids/2024/synth-07/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-07/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-07/retrievals.jsonl
+    jobid: 52
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/synth-07.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl
+    wildcards: year=2024, chunk=synth-07
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:37 2026]
+Finished jobid: 42 (Rule: retrieve)
+21 of 31 steps (68%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:37 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-02.jsonl, results/prep/2024/synth-02/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-02.jsonl
+    jobid: 40
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-02.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-02.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl
+    wildcards: year=2024, chunk=synth-02
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:39 2026]
+Finished jobid: 40 (Rule: export)
+22 of 31 steps (71%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:39 2026]
+localrule retrieve:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/config.yaml, results/prep/2024/twins-01/entries.jsonl, results/extract/2024/twins-01/extractions.jsonl, results/resolve_ids/2024/twins-01/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-01/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-01/retrievals.jsonl
+    jobid: 32
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/twins-01.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl
+    wildcards: year=2024, chunk=twins-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:47 2026]
+Finished jobid: 32 (Rule: retrieve)
+23 of 31 steps (74%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:47 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/twins-01.jsonl, results/prep/2024/twins-01/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-01.jsonl
+    jobid: 30
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/twins-01.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-01.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl
+    wildcards: year=2024, chunk=twins-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:48 2026]
+Finished jobid: 30 (Rule: export)
+24 of 31 steps (77%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:48 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2022/synth-00.jsonl, results/prep/2022/synth-00/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2022/synth-00.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2022/synth-00.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2022/synth-00.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl
+    wildcards: year=2022, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:48 2026]
+Finished jobid: 1 (Rule: export)
+25 of 31 steps (81%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:48 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-05.jsonl, results/prep/2024/synth-05/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-05.jsonl
+    jobid: 25
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-05.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-05.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl
+    wildcards: year=2024, chunk=synth-05
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:50 2026]
+Finished jobid: 25 (Rule: export)
+26 of 31 steps (84%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:50 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2023/synth-00.jsonl, results/prep/2023/synth-00/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/synth-00.jsonl
+    jobid: 75
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2023/synth-00.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/synth-00.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl
+    wildcards: year=2023, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 00:03:51 2026]
+Finished jobid: 75 (Rule: export)
+27 of 31 steps (87%) done
+Execute 1 jobs...
+
+[Mon Nov 16 00:03:51 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/twins-00.jsonl, results/prep/2024/twins-00/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-00.jsonl
+    jobid: 55
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/twins-00.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-00.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl
+    wildcards: year=2024, chunk=twins-00
+    resources: tmpdir=/tmp
+[Mon Nov 16 00:03:53 2026]
+Finished jobid: 55 (Rule: export)
+28 of 31 steps (90%) done
+[Mon Nov 16 00:04:21 2026]
+Finished jobid: 52 (Rule: retrieve)
+29 of 31 steps (94%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 00:04:21 2026]
+localrule export:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/in/2024/synth-07.jsonl, results/prep/2024/synth-07/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-07.jsonl
+    jobid: 50
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/synth-07.tsv
+    reason: Missing output files: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-07.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl
+    wildcards: year=2024, chunk=synth-07
+    resources: tmpdir=/tmp
+[Mon Nov 16 00:04:23 2026]
+Finished jobid: 50 (Rule: export)
+30 of 31 steps (97%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 00:04:23 2026]
+localrule all:
+    input: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2022/synth-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-09.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-06.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-03.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-05.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-01.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-08.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-02.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-04.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-07.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-01.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/twins-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/synth-00.jsonl, results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/twins-00.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-00/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-06.jsonl, results/chain_exact_title+title_bm25+biblio/2023/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-09/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-02.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-03.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-01.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-05.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-09.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-04.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-06/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-04/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-07.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-07/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2023/synth-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2022/synth-00.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-00.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-01/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-08/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-03/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/twins-01.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-02/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/twins-00/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/synth-05/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/twins-01/decisions.jsonl, <workroot>/run-synth-gemma-chain-s7z5Pd/out/chain_exact_title+title_bm25+biblio/run/2024/synth-08.jsonl
+    resources: tmpdir=/tmp
+[Mon Nov 16 00:04:23 2026]
+Finished jobid: 0 (Rule: all)
+31 of 31 steps (100%) done
+Complete log(s): <workroot>/run-synth-gemma-chain-s7z5Pd/.snakemake/log/2026-11-15T234329.641463.snakemake.log
+Elapsed time: 0:20:53.640290

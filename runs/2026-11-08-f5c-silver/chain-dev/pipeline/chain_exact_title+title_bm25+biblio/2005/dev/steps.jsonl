@@ -1,0 +1,9 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.14791451799828792, "entries_in": 6, "ok": 5, "no_match": 1, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 4.52394534600171, "entries_in": 1, "ok": 1, "no_match": 0, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 5.199999577598646e-06, "entries_in": 0, "ok": 0, "no_match": 0, "error": 0}
+{"kind": "entry", "entry_id": "physics/0504036#0272805049d55b80889407b93d604737a5d16c52", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "physics/0504036#3d9343e95a4758f98e738b89175f216cdfd4bac2", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "physics/0504036#3f8cc04d65b1b9bceff465aa393833bf0c2d3ec4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "physics/0504036#4c100dc2a3a8fe998ce13eca5810d7b496372f01", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "physics/0504036#8209767cd5134c6d5479fc0eaf8b7bc828a0e593", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "physics/0504036#ffb6e6b3dceb1e4e521bc933e36660e15fba5324", "decided_by": "exact_title"}

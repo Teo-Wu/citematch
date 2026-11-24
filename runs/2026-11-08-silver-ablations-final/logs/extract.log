@@ -1,0 +1,2180 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 19:34:56
+  Workflow ID: 77d616be-1850-4de5-9791-d1905407bbed
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/extract/2000/n2/extractions.jsonl results/extract/2000/test/extractions.jsonl results/extract/2001/n2/extractions.jsonl results/extract/2001/test/extractions.jsonl results/extract/2002/n2/extractions.jsonl results/extract/2002/test/extractions.jsonl results/extract/2003/n2/extractions.jsonl results/extract/2003/test/extractions.jsonl results/extract/2004/n2/extractions.jsonl results/extract/2004/test/extractions.jsonl results/extract/2005/n2/extractions.jsonl results/extract/2005/test/extractions.jsonl results/extract/2006/n2/extractions.jsonl results/extract/2006/test/extractions.jsonl results/extract/2007/n2/extractions.jsonl results/extract/2007/test/extractions.jsonl results/extract/2008/n2/extractions.jsonl results/extract/2008/test/extractions.jsonl results/extract/2009/n2/extractions.jsonl results/extract/2009/test/extractions.jsonl results/extract/2010/n2/extractions.jsonl results/extract/2010/test/extractions.jsonl results/extract/2011/n2/extractions.jsonl results/extract/2011/test/extractions.jsonl results/extract/2012/n2/extractions.jsonl results/extract/2012/test/extractions.jsonl results/extract/2013/n2/extractions.jsonl results/extract/2013/test/extractions.jsonl results/extract/2014/n2/extractions.jsonl results/extract/2014/test/extractions.jsonl results/extract/2015/n2/extractions.jsonl results/extract/2015/test/extractions.jsonl results/extract/2016/n2/extractions.jsonl results/extract/2016/test/extractions.jsonl results/extract/2017/n2/extractions.jsonl results/extract/2017/test/extractions.jsonl results/extract/2018/n2/extractions.jsonl results/extract/2018/test/extractions.jsonl results/extract/2019/n2/extractions.jsonl results/extract/2019/test/extractions.jsonl results/extract/2020/n2/extractions.jsonl results/extract/2020/test/extractions.jsonl results/extract/2021/n2/extractions.jsonl results/extract/2021/test/extractions.jsonl results/extract/2022/n2/extractions.jsonl results/extract/2022/test/extractions.jsonl results/extract/2023/n2/extractions.jsonl results/extract/2023/test/extractions.jsonl results/extract/2024/n2/extractions.jsonl results/extract/2024/test/extractions.jsonl -d <openalex-root>/run-silverabl-final-JoS43X --configfile runs/2026-11-08-silver-ablations-final/config/exact_title.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-silverabl-final-JoS43X
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml')]
+  Config MD5: 451579ad22de7e3db001b08f6d7fa7de
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+prep              50
+resolve_ids       50
+extract           50
+total            150
+
+Select jobs to execute...
+Execute 15 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2005/test.jsonl
+    output: results/prep/2005/test/entries.jsonl
+    jobid: 50
+    benchmark: results/benchmarks/prep/2005/test.tsv
+    reason: Missing output files: results/prep/2005/test/entries.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2012/test.jsonl
+    output: results/prep/2012/test/entries.jsonl
+    jobid: 149
+    benchmark: results/benchmarks/prep/2012/test.tsv
+    reason: Missing output files: results/prep/2012/test/entries.jsonl
+    wildcards: year=2012, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2010/n2.jsonl
+    output: results/prep/2010/n2/entries.jsonl
+    jobid: 71
+    benchmark: results/benchmarks/prep/2010/n2.tsv
+    reason: Missing output files: results/prep/2010/n2/entries.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2003/test.jsonl
+    output: results/prep/2003/test/entries.jsonl
+    jobid: 59
+    benchmark: results/benchmarks/prep/2003/test.tsv
+    reason: Missing output files: results/prep/2003/test/entries.jsonl
+    wildcards: year=2003, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2006/n2.jsonl
+    output: results/prep/2006/n2/entries.jsonl
+    jobid: 110
+    benchmark: results/benchmarks/prep/2006/n2.tsv
+    reason: Missing output files: results/prep/2006/n2/entries.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2001/n2.jsonl
+    output: results/prep/2001/n2/entries.jsonl
+    jobid: 86
+    benchmark: results/benchmarks/prep/2001/n2.tsv
+    reason: Missing output files: results/prep/2001/n2/entries.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2000/n2.jsonl
+    output: results/prep/2000/n2/entries.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/prep/2000/n2.tsv
+    reason: Missing output files: results/prep/2000/n2/entries.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2017/test.jsonl
+    output: results/prep/2017/test/entries.jsonl
+    jobid: 89
+    benchmark: results/benchmarks/prep/2017/test.tsv
+    reason: Missing output files: results/prep/2017/test/entries.jsonl
+    wildcards: year=2017, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2018/test.jsonl
+    output: results/prep/2018/test/entries.jsonl
+    jobid: 38
+    benchmark: results/benchmarks/prep/2018/test.tsv
+    reason: Missing output files: results/prep/2018/test/entries.jsonl
+    wildcards: year=2018, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2020/n2.jsonl
+    output: results/prep/2020/n2/entries.jsonl
+    jobid: 131
+    benchmark: results/benchmarks/prep/2020/n2.tsv
+    reason: Missing output files: results/prep/2020/n2/entries.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2012/n2.jsonl
+    output: results/prep/2012/n2/entries.jsonl
+    jobid: 146
+    benchmark: results/benchmarks/prep/2012/n2.tsv
+    reason: Missing output files: results/prep/2012/n2/entries.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2016/n2.jsonl
+    output: results/prep/2016/n2/entries.jsonl
+    jobid: 56
+    benchmark: results/benchmarks/prep/2016/n2.tsv
+    reason: Missing output files: results/prep/2016/n2/entries.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2004/n2.jsonl
+    output: results/prep/2004/n2/entries.jsonl
+    jobid: 107
+    benchmark: results/benchmarks/prep/2004/n2.tsv
+    reason: Missing output files: results/prep/2004/n2/entries.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2011/n2.jsonl
+    output: results/prep/2011/n2/entries.jsonl
+    jobid: 125
+    benchmark: results/benchmarks/prep/2011/n2.tsv
+    reason: Missing output files: results/prep/2011/n2/entries.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2009/test.jsonl
+    output: results/prep/2009/test/entries.jsonl
+    jobid: 23
+    benchmark: results/benchmarks/prep/2009/test.tsv
+    reason: Missing output files: results/prep/2009/test/entries.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728002)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 50 (Rule: prep)
+1 of 150 steps (1%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2024/n2.jsonl
+    output: results/prep/2024/n2/entries.jsonl
+    jobid: 62
+    benchmark: results/benchmarks/prep/2024/n2.tsv
+    reason: Missing output files: results/prep/2024/n2/entries.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728038)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 38 (Rule: prep)
+2 of 150 steps (1%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728053)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2021/n2.jsonl
+    output: results/prep/2021/n2/entries.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/prep/2021/n2.tsv
+    reason: Missing output files: results/prep/2021/n2/entries.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 146 (Rule: prep)
+3 of 150 steps (2%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728045)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728056)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2022/n2.jsonl
+    output: results/prep/2022/n2/entries.jsonl
+    jobid: 113
+    benchmark: results/benchmarks/prep/2022/n2.tsv
+    reason: Missing output files: results/prep/2022/n2/entries.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 131 (Rule: prep)
+4 of 150 steps (3%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 56 (Rule: prep)
+5 of 150 steps (3%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728004)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728006)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728069)
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2009/n2.jsonl
+    output: results/prep/2009/n2/entries.jsonl
+    jobid: 68
+    benchmark: results/benchmarks/prep/2009/n2.tsv
+    reason: Missing output files: results/prep/2009/n2/entries.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728008)
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2023/n2.jsonl
+    output: results/prep/2023/n2/entries.jsonl
+    jobid: 104
+    benchmark: results/benchmarks/prep/2023/n2.tsv
+    reason: Missing output files: results/prep/2023/n2/entries.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 149 (Rule: prep)
+6 of 150 steps (4%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 71 (Rule: prep)
+7 of 150 steps (5%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 125 (Rule: prep)
+8 of 150 steps (5%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728019)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 59 (Rule: prep)
+9 of 150 steps (6%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728025)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728014)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728031)
+Execute 4 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2014/n2.jsonl
+    output: results/prep/2014/n2/entries.jsonl
+    jobid: 14
+    benchmark: results/benchmarks/prep/2014/n2.tsv
+    reason: Missing output files: results/prep/2014/n2/entries.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728063)
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2019/test.jsonl
+    output: results/prep/2019/test/entries.jsonl
+    jobid: 41
+    benchmark: results/benchmarks/prep/2019/test.tsv
+    reason: Missing output files: results/prep/2019/test/entries.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2015/n2.jsonl
+    output: results/prep/2015/n2/entries.jsonl
+    jobid: 35
+    benchmark: results/benchmarks/prep/2015/n2.tsv
+    reason: Missing output files: results/prep/2015/n2/entries.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2002/n2.jsonl
+    output: results/prep/2002/n2/entries.jsonl
+    jobid: 143
+    benchmark: results/benchmarks/prep/2002/n2.tsv
+    reason: Missing output files: results/prep/2002/n2/entries.jsonl
+    wildcards: year=2002, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 86 (Rule: prep)
+10 of 150 steps (7%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 17 (Rule: prep)
+11 of 150 steps (7%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 110 (Rule: prep)
+12 of 150 steps (8%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 89 (Rule: prep)
+13 of 150 steps (9%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 107 (Rule: prep)
+14 of 150 steps (9%) done
+Select jobs to execute...
+Execute 5 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2012/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2012/n2/resolved.jsonl
+    jobid: 147
+    benchmark: results/benchmarks/resolve_ids/2012/n2.tsv
+    reason: Missing output files: results/resolve_ids/2012/n2/resolved.jsonl; Input files updated by another job: results/prep/2012/n2/entries.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2016/test.jsonl
+    output: results/prep/2016/test/entries.jsonl
+    jobid: 74
+    benchmark: results/benchmarks/prep/2016/test.tsv
+    reason: Missing output files: results/prep/2016/test/entries.jsonl
+    wildcards: year=2016, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2010/test.jsonl
+    output: results/prep/2010/test/entries.jsonl
+    jobid: 128
+    benchmark: results/benchmarks/prep/2010/test.tsv
+    reason: Missing output files: results/prep/2010/test/entries.jsonl
+    wildcards: year=2010, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728074)
+
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2012/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2012/test/resolved.jsonl
+    jobid: 150
+    benchmark: results/benchmarks/resolve_ids/2012/test.tsv
+    reason: Missing output files: results/resolve_ids/2012/test/resolved.jsonl; Input files updated by another job: results/prep/2012/test/entries.jsonl
+    wildcards: year=2012, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2000/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2000/n2/resolved.jsonl
+    jobid: 18
+    benchmark: results/benchmarks/resolve_ids/2000/n2.tsv
+    reason: Missing output files: results/resolve_ids/2000/n2/resolved.jsonl; Input files updated by another job: results/prep/2000/n2/entries.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 23 (Rule: prep)
+15 of 150 steps (10%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2013/test.jsonl
+    output: results/prep/2013/test/entries.jsonl
+    jobid: 95
+    benchmark: results/benchmarks/prep/2013/test.tsv
+    reason: Missing output files: results/prep/2013/test/entries.jsonl
+    wildcards: year=2013, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728082)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 62 (Rule: prep)
+16 of 150 steps (11%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2011/test.jsonl
+    output: results/prep/2011/test/entries.jsonl
+    jobid: 11
+    benchmark: results/benchmarks/prep/2011/test.tsv
+    reason: Missing output files: results/prep/2011/test/entries.jsonl
+    wildcards: year=2011, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728104)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 20 (Rule: prep)
+17 of 150 steps (11%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728112)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2023/test.jsonl
+    output: results/prep/2023/test/entries.jsonl
+    jobid: 152
+    benchmark: results/benchmarks/prep/2023/test.tsv
+    reason: Missing output files: results/prep/2023/test/entries.jsonl
+    wildcards: year=2023, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 113 (Rule: prep)
+18 of 150 steps (12%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728122)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2009/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2009/test/resolved.jsonl
+    jobid: 24
+    benchmark: results/benchmarks/resolve_ids/2009/test.tsv
+    reason: Missing output files: results/resolve_ids/2009/test/resolved.jsonl; Input files updated by another job: results/prep/2009/test/entries.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 68 (Rule: prep)
+19 of 150 steps (13%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728123)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2024/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/n2/resolved.jsonl
+    jobid: 63
+    benchmark: results/benchmarks/resolve_ids/2024/n2.tsv
+    reason: Missing output files: results/resolve_ids/2024/n2/resolved.jsonl; Input files updated by another job: results/prep/2024/n2/entries.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728137)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 104 (Rule: prep)
+20 of 150 steps (13%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728140)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728139)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2002/test.jsonl
+    output: results/prep/2002/test/entries.jsonl
+    jobid: 65
+    benchmark: results/benchmarks/prep/2002/test.tsv
+    reason: Missing output files: results/prep/2002/test/entries.jsonl
+    wildcards: year=2002, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 14 (Rule: prep)
+21 of 150 steps (14%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 143 (Rule: prep)
+22 of 150 steps (15%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 35 (Rule: prep)
+23 of 150 steps (15%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728138)
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2009/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2009/n2/resolved.jsonl
+    jobid: 69
+    benchmark: results/benchmarks/resolve_ids/2009/n2.tsv
+    reason: Missing output files: results/resolve_ids/2009/n2/resolved.jsonl; Input files updated by another job: results/prep/2009/n2/entries.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2014/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2014/n2/resolved.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/resolve_ids/2014/n2.tsv
+    reason: Missing output files: results/resolve_ids/2014/n2/resolved.jsonl; Input files updated by another job: results/prep/2014/n2/entries.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2017/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2017/test/resolved.jsonl
+    jobid: 90
+    benchmark: results/benchmarks/resolve_ids/2017/test.tsv
+    reason: Missing output files: results/resolve_ids/2017/test/resolved.jsonl; Input files updated by another job: results/prep/2017/test/entries.jsonl
+    wildcards: year=2017, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728157)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728158)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728155)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 41 (Rule: prep)
+24 of 150 steps (16%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728168)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728163)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:56 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2007/test.jsonl
+    output: results/prep/2007/test/entries.jsonl
+    jobid: 134
+    benchmark: results/benchmarks/prep/2007/test.tsv
+    reason: Missing output files: results/prep/2007/test/entries.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 74 (Rule: prep)
+25 of 150 steps (17%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 128 (Rule: prep)
+26 of 150 steps (17%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728178)
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 147 (Rule: resolve_ids)
+27 of 150 steps (18%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 18 (Rule: resolve_ids)
+28 of 150 steps (19%) done
+[Sun Nov  8 19:34:56 2026]
+Finished jobid: 150 (Rule: resolve_ids)
+29 of 150 steps (19%) done
+Select jobs to execute...
+Execute 5 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2016/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2016/n2/resolved.jsonl
+    jobid: 57
+    benchmark: results/benchmarks/resolve_ids/2016/n2.tsv
+    reason: Missing output files: results/resolve_ids/2016/n2/resolved.jsonl; Input files updated by another job: results/prep/2016/n2/entries.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2022/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2022/n2/resolved.jsonl
+    jobid: 114
+    benchmark: results/benchmarks/resolve_ids/2022/n2.tsv
+    reason: Missing output files: results/resolve_ids/2022/n2/resolved.jsonl; Input files updated by another job: results/prep/2022/n2/entries.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2021/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2021/n2/resolved.jsonl
+    jobid: 21
+    benchmark: results/benchmarks/resolve_ids/2021/n2.tsv
+    reason: Missing output files: results/resolve_ids/2021/n2/resolved.jsonl; Input files updated by another job: results/prep/2021/n2/entries.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2019/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2019/test/resolved.jsonl
+    jobid: 42
+    benchmark: results/benchmarks/resolve_ids/2019/test.tsv
+    reason: Missing output files: results/resolve_ids/2019/test/resolved.jsonl; Input files updated by another job: results/prep/2019/test/entries.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2006/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2006/n2/resolved.jsonl
+    jobid: 111
+    benchmark: results/benchmarks/resolve_ids/2006/n2.tsv
+    reason: Missing output files: results/resolve_ids/2006/n2/resolved.jsonl; Input files updated by another job: results/prep/2006/n2/entries.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728187)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 95 (Rule: prep)
+30 of 150 steps (20%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 11 (Rule: prep)
+31 of 150 steps (21%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2012/n2/entries.jsonl, results/resolve_ids/2012/n2/resolved.jsonl
+    output: results/extract/2012/n2/extractions.jsonl
+    jobid: 145
+    benchmark: results/benchmarks/extract/2012/n2.tsv
+    reason: Missing output files: results/extract/2012/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2012/n2/resolved.jsonl, results/prep/2012/n2/entries.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2014/test.jsonl
+    output: results/prep/2014/test/entries.jsonl
+    jobid: 53
+    benchmark: results/benchmarks/prep/2014/test.tsv
+    reason: Missing output files: results/prep/2014/test/entries.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728201)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 152 (Rule: prep)
+32 of 150 steps (21%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728208)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2005/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2005/test/resolved.jsonl
+    jobid: 51
+    benchmark: results/benchmarks/resolve_ids/2005/test.tsv
+    reason: Missing output files: results/resolve_ids/2005/test/resolved.jsonl; Input files updated by another job: results/prep/2005/test/entries.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 24 (Rule: resolve_ids)
+33 of 150 steps (22%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728215)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2001/test.jsonl
+    output: results/prep/2001/test/entries.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/prep/2001/test.tsv
+    reason: Missing output files: results/prep/2001/test/entries.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 63 (Rule: resolve_ids)
+34 of 150 steps (23%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2012/test/entries.jsonl, results/resolve_ids/2012/test/resolved.jsonl
+    output: results/extract/2012/test/extractions.jsonl
+    jobid: 148
+    benchmark: results/benchmarks/extract/2012/test.tsv
+    reason: Missing output files: results/extract/2012/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2012/test/resolved.jsonl, results/prep/2012/test/entries.jsonl
+    wildcards: year=2012, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728224)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728231)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 65 (Rule: prep)
+35 of 150 steps (23%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728232)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728233)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2000/n2/entries.jsonl, results/resolve_ids/2000/n2/resolved.jsonl
+    output: results/extract/2000/n2/extractions.jsonl
+    jobid: 16
+    benchmark: results/benchmarks/extract/2000/n2.tsv
+    reason: Missing output files: results/extract/2000/n2/extractions.jsonl; Input files updated by another job: results/prep/2000/n2/entries.jsonl, results/resolve_ids/2000/n2/resolved.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 69 (Rule: resolve_ids)
+36 of 150 steps (24%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 15 (Rule: resolve_ids)
+37 of 150 steps (25%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 90 (Rule: resolve_ids)
+38 of 150 steps (25%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728250)
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2013/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2013/test/resolved.jsonl
+    jobid: 96
+    benchmark: results/benchmarks/resolve_ids/2013/test.tsv
+    reason: Missing output files: results/resolve_ids/2013/test/resolved.jsonl; Input files updated by another job: results/prep/2013/test/entries.jsonl
+    wildcards: year=2013, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2023/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2023/test/resolved.jsonl
+    jobid: 153
+    benchmark: results/benchmarks/resolve_ids/2023/test.tsv
+    reason: Missing output files: results/resolve_ids/2023/test/resolved.jsonl; Input files updated by another job: results/prep/2023/test/entries.jsonl
+    wildcards: year=2023, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2003/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2003/test/resolved.jsonl
+    jobid: 60
+    benchmark: results/benchmarks/resolve_ids/2003/test.tsv
+    reason: Missing output files: results/resolve_ids/2003/test/resolved.jsonl; Input files updated by another job: results/prep/2003/test/entries.jsonl
+    wildcards: year=2003, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 134 (Rule: prep)
+39 of 150 steps (26%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2008/n2.jsonl
+    output: results/prep/2008/n2/entries.jsonl
+    jobid: 116
+    benchmark: results/benchmarks/prep/2008/n2.tsv
+    reason: Missing output files: results/prep/2008/n2/entries.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728257)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728258)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 57 (Rule: resolve_ids)
+40 of 150 steps (27%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728259)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728264)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2017/test/entries.jsonl, results/resolve_ids/2017/test/resolved.jsonl
+    output: results/extract/2017/test/extractions.jsonl
+    jobid: 88
+    benchmark: results/benchmarks/extract/2017/test.tsv
+    reason: Missing output files: results/extract/2017/test/extractions.jsonl; Input files updated by another job: results/prep/2017/test/entries.jsonl, results/resolve_ids/2017/test/resolved.jsonl
+    wildcards: year=2017, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 114 (Rule: resolve_ids)
+41 of 150 steps (27%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728271)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 21 (Rule: resolve_ids)
+42 of 150 steps (28%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 42 (Rule: resolve_ids)
+43 of 150 steps (29%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728282)
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2016/n2/entries.jsonl, results/resolve_ids/2016/n2/resolved.jsonl
+    output: results/extract/2016/n2/extractions.jsonl
+    jobid: 55
+    benchmark: results/benchmarks/extract/2016/n2.tsv
+    reason: Missing output files: results/extract/2016/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2016/n2/resolved.jsonl, results/prep/2016/n2/entries.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2007/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2007/test/resolved.jsonl
+    jobid: 135
+    benchmark: results/benchmarks/resolve_ids/2007/test.tsv
+    reason: Missing output files: results/resolve_ids/2007/test/resolved.jsonl; Input files updated by another job: results/prep/2007/test/entries.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2020/test.jsonl
+    output: results/prep/2020/test/entries.jsonl
+    jobid: 47
+    benchmark: results/benchmarks/prep/2020/test.tsv
+    reason: Missing output files: results/prep/2020/test/entries.jsonl
+    wildcards: year=2020, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 111 (Rule: resolve_ids)
+44 of 150 steps (29%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 53 (Rule: prep)
+45 of 150 steps (30%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2011/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2011/test/resolved.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/resolve_ids/2011/test.tsv
+    reason: Missing output files: results/resolve_ids/2011/test/resolved.jsonl; Input files updated by another job: results/prep/2011/test/entries.jsonl
+    wildcards: year=2011, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2010/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2010/n2/resolved.jsonl
+    jobid: 72
+    benchmark: results/benchmarks/resolve_ids/2010/n2.tsv
+    reason: Missing output files: results/resolve_ids/2010/n2/resolved.jsonl; Input files updated by another job: results/prep/2010/n2/entries.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728300)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 51 (Rule: resolve_ids)
+46 of 150 steps (31%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2014/n2/entries.jsonl, results/resolve_ids/2014/n2/resolved.jsonl
+    output: results/extract/2014/n2/extractions.jsonl
+    jobid: 13
+    benchmark: results/benchmarks/extract/2014/n2.tsv
+    reason: Missing output files: results/extract/2014/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2014/n2/resolved.jsonl, results/prep/2014/n2/entries.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728307)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 1 (Rule: prep)
+47 of 150 steps (31%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2019/test/entries.jsonl, results/resolve_ids/2019/test/resolved.jsonl
+    output: results/extract/2019/test/extractions.jsonl
+    jobid: 40
+    benchmark: results/benchmarks/extract/2019/test.tsv
+    reason: Missing output files: results/extract/2019/test/extractions.jsonl; Input files updated by another job: results/prep/2019/test/entries.jsonl, results/resolve_ids/2019/test/resolved.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728330)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 96 (Rule: resolve_ids)
+48 of 150 steps (32%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728333)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728331)
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2004/test.jsonl
+    output: results/prep/2004/test/entries.jsonl
+    jobid: 92
+    benchmark: results/benchmarks/prep/2004/test.tsv
+    reason: Missing output files: results/prep/2004/test/entries.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 60 (Rule: resolve_ids)
+49 of 150 steps (33%) done
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728344)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 153 (Rule: resolve_ids)
+50 of 150 steps (33%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728365)
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2003/test/entries.jsonl, results/resolve_ids/2003/test/resolved.jsonl
+    output: results/extract/2003/test/extractions.jsonl
+    jobid: 58
+    benchmark: results/benchmarks/extract/2003/test.tsv
+    reason: Missing output files: results/extract/2003/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2003/test/resolved.jsonl, results/prep/2003/test/entries.jsonl
+    wildcards: year=2003, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2010/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2010/test/resolved.jsonl
+    jobid: 129
+    benchmark: results/benchmarks/resolve_ids/2010/test.tsv
+    reason: Missing output files: results/resolve_ids/2010/test/resolved.jsonl; Input files updated by another job: results/prep/2010/test/entries.jsonl
+    wildcards: year=2010, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 116 (Rule: prep)
+51 of 150 steps (34%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 135 (Rule: resolve_ids)
+52 of 150 steps (35%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728379)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728369)
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2005/n2.jsonl
+    output: results/prep/2005/n2/entries.jsonl
+    jobid: 77
+    benchmark: results/benchmarks/prep/2005/n2.tsv
+    reason: Missing output files: results/prep/2005/n2/entries.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2015/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2015/n2/resolved.jsonl
+    jobid: 36
+    benchmark: results/benchmarks/resolve_ids/2015/n2.tsv
+    reason: Missing output files: results/resolve_ids/2015/n2/resolved.jsonl; Input files updated by another job: results/prep/2015/n2/entries.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 72 (Rule: resolve_ids)
+53 of 150 steps (35%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 47 (Rule: prep)
+54 of 150 steps (36%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 145 (Rule: extract)
+55 of 150 steps (37%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728378)
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2022/test.jsonl
+    output: results/prep/2022/test/entries.jsonl
+    jobid: 26
+    benchmark: results/benchmarks/prep/2022/test.tsv
+    reason: Missing output files: results/prep/2022/test/entries.jsonl
+    wildcards: year=2022, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2006/n2/entries.jsonl, results/resolve_ids/2006/n2/resolved.jsonl
+    output: results/extract/2006/n2/extractions.jsonl
+    jobid: 109
+    benchmark: results/benchmarks/extract/2006/n2.tsv
+    reason: Missing output files: results/extract/2006/n2/extractions.jsonl; Input files updated by another job: results/prep/2006/n2/entries.jsonl, results/resolve_ids/2006/n2/resolved.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2005/test/entries.jsonl, results/resolve_ids/2005/test/resolved.jsonl
+    output: results/extract/2005/test/extractions.jsonl
+    jobid: 49
+    benchmark: results/benchmarks/extract/2005/test.tsv
+    reason: Missing output files: results/extract/2005/test/extractions.jsonl; Input files updated by another job: results/prep/2005/test/entries.jsonl, results/resolve_ids/2005/test/resolved.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 12 (Rule: resolve_ids)
+56 of 150 steps (37%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2021/n2/entries.jsonl, results/resolve_ids/2021/n2/resolved.jsonl
+    output: results/extract/2021/n2/extractions.jsonl
+    jobid: 19
+    benchmark: results/benchmarks/extract/2021/n2.tsv
+    reason: Missing output files: results/extract/2021/n2/extractions.jsonl; Input files updated by another job: results/prep/2021/n2/entries.jsonl, results/resolve_ids/2021/n2/resolved.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728439)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 77 (Rule: prep)
+57 of 150 steps (38%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2000/test.jsonl
+    output: results/prep/2000/test/entries.jsonl
+    jobid: 98
+    benchmark: results/benchmarks/prep/2000/test.tsv
+    reason: Missing output files: results/prep/2000/test/entries.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728426)
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 36 (Rule: resolve_ids)
+58 of 150 steps (39%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 129 (Rule: resolve_ids)
+59 of 150 steps (39%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 16 (Rule: extract)
+60 of 150 steps (40%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 148 (Rule: extract)
+61 of 150 steps (41%) done
+[Sun Nov  8 19:34:57 2026]
+Finished jobid: 92 (Rule: prep)
+62 of 150 steps (41%) done
+Select jobs to execute...
+Execute 5 jobs...
+
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2004/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2004/test/resolved.jsonl
+    jobid: 93
+    benchmark: results/benchmarks/resolve_ids/2004/test.tsv
+    reason: Missing output files: results/resolve_ids/2004/test/resolved.jsonl; Input files updated by another job: results/prep/2004/test/entries.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2020/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2020/test/resolved.jsonl
+    jobid: 48
+    benchmark: results/benchmarks/resolve_ids/2020/test.tsv
+    reason: Missing output files: results/resolve_ids/2020/test/resolved.jsonl; Input files updated by another job: results/prep/2020/test/entries.jsonl
+    wildcards: year=2020, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2001/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2001/test/resolved.jsonl
+    jobid: 2
+    benchmark: results/benchmarks/resolve_ids/2001/test.tsv
+    reason: Missing output files: results/resolve_ids/2001/test/resolved.jsonl; Input files updated by another job: results/prep/2001/test/entries.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2011/test/entries.jsonl, results/resolve_ids/2011/test/resolved.jsonl
+    output: results/extract/2011/test/extractions.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/extract/2011/test.tsv
+    reason: Missing output files: results/extract/2011/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2011/test/resolved.jsonl, results/prep/2011/test/entries.jsonl
+    wildcards: year=2011, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:57 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2009/n2/entries.jsonl, results/resolve_ids/2009/n2/resolved.jsonl
+    output: results/extract/2009/n2/extractions.jsonl
+    jobid: 67
+    benchmark: results/benchmarks/extract/2009/n2.tsv
+    reason: Missing output files: results/extract/2009/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2009/n2/resolved.jsonl, results/prep/2009/n2/entries.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 26 (Rule: prep)
+63 of 150 steps (42%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2023/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2023/n2/resolved.jsonl
+    jobid: 105
+    benchmark: results/benchmarks/resolve_ids/2023/n2.tsv
+    reason: Missing output files: results/resolve_ids/2023/n2/resolved.jsonl; Input files updated by another job: results/prep/2023/n2/entries.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 55 (Rule: extract)
+64 of 150 steps (43%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2003/n2.jsonl
+    output: results/prep/2003/n2/entries.jsonl
+    jobid: 8
+    benchmark: results/benchmarks/prep/2003/n2.tsv
+    reason: Missing output files: results/prep/2003/n2/entries.jsonl
+    wildcards: year=2003, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 98 (Rule: prep)
+65 of 150 steps (43%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2020/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2020/n2/resolved.jsonl
+    jobid: 132
+    benchmark: results/benchmarks/resolve_ids/2020/n2.tsv
+    reason: Missing output files: results/resolve_ids/2020/n2/resolved.jsonl; Input files updated by another job: results/prep/2020/n2/entries.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 2 (Rule: resolve_ids)
+66 of 150 steps (44%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2015/n2/entries.jsonl, results/resolve_ids/2015/n2/resolved.jsonl
+    output: results/extract/2015/n2/extractions.jsonl
+    jobid: 34
+    benchmark: results/benchmarks/extract/2015/n2.tsv
+    reason: Missing output files: results/extract/2015/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2015/n2/resolved.jsonl, results/prep/2015/n2/entries.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 93 (Rule: resolve_ids)
+67 of 150 steps (45%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 48 (Rule: resolve_ids)
+68 of 150 steps (45%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2001/test/entries.jsonl, results/resolve_ids/2001/test/resolved.jsonl
+    output: results/extract/2001/test/extractions.jsonl
+    jobid: 0
+    benchmark: results/benchmarks/extract/2001/test.tsv
+    reason: Missing output files: results/extract/2001/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2001/test/resolved.jsonl, results/prep/2001/test/entries.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2018/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2018/test/resolved.jsonl
+    jobid: 39
+    benchmark: results/benchmarks/resolve_ids/2018/test.tsv
+    reason: Missing output files: results/resolve_ids/2018/test/resolved.jsonl; Input files updated by another job: results/prep/2018/test/entries.jsonl
+    wildcards: year=2018, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 8 (Rule: prep)
+69 of 150 steps (46%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2017/n2.jsonl
+    output: results/prep/2017/n2/entries.jsonl
+    jobid: 44
+    benchmark: results/benchmarks/prep/2017/n2.tsv
+    reason: Missing output files: results/prep/2017/n2/entries.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 105 (Rule: resolve_ids)
+70 of 150 steps (47%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2004/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2004/n2/resolved.jsonl
+    jobid: 108
+    benchmark: results/benchmarks/resolve_ids/2004/n2.tsv
+    reason: Missing output files: results/resolve_ids/2004/n2/resolved.jsonl; Input files updated by another job: results/prep/2004/n2/entries.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 132 (Rule: resolve_ids)
+71 of 150 steps (47%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2007/test/entries.jsonl, results/resolve_ids/2007/test/resolved.jsonl
+    output: results/extract/2007/test/extractions.jsonl
+    jobid: 133
+    benchmark: results/benchmarks/extract/2007/test.tsv
+    reason: Missing output files: results/extract/2007/test/extractions.jsonl; Input files updated by another job: results/prep/2007/test/entries.jsonl, results/resolve_ids/2007/test/resolved.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 39 (Rule: resolve_ids)
+72 of 150 steps (48%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 13 (Rule: extract)
+73 of 150 steps (49%) done
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2019/n2.jsonl
+    output: results/prep/2019/n2/entries.jsonl
+    jobid: 119
+    benchmark: results/benchmarks/prep/2019/n2.tsv
+    reason: Missing output files: results/prep/2019/n2/entries.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2005/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2005/n2/resolved.jsonl
+    jobid: 78
+    benchmark: results/benchmarks/resolve_ids/2005/n2.tsv
+    reason: Missing output files: results/resolve_ids/2005/n2/resolved.jsonl; Input files updated by another job: results/prep/2005/n2/entries.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 44 (Rule: prep)
+74 of 150 steps (49%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2008/test.jsonl
+    output: results/prep/2008/test/entries.jsonl
+    jobid: 140
+    benchmark: results/benchmarks/prep/2008/test.tsv
+    reason: Missing output files: results/prep/2008/test/entries.jsonl
+    wildcards: year=2008, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 108 (Rule: resolve_ids)
+75 of 150 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2018/n2.jsonl
+    output: results/prep/2018/n2/entries.jsonl
+    jobid: 29
+    benchmark: results/benchmarks/prep/2018/n2.tsv
+    reason: Missing output files: results/prep/2018/n2/entries.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 88 (Rule: extract)
+76 of 150 steps (51%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2021/test.jsonl
+    output: results/prep/2021/test/entries.jsonl
+    jobid: 101
+    benchmark: results/benchmarks/prep/2021/test.tsv
+    reason: Missing output files: results/prep/2021/test/entries.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 78 (Rule: resolve_ids)
+77 of 150 steps (51%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 119 (Rule: prep)
+78 of 150 steps (52%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2022/n2/entries.jsonl, results/resolve_ids/2022/n2/resolved.jsonl
+    output: results/extract/2022/n2/extractions.jsonl
+    jobid: 112
+    benchmark: results/benchmarks/extract/2022/n2.tsv
+    reason: Missing output files: results/extract/2022/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2022/n2/resolved.jsonl, results/prep/2022/n2/entries.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2000/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2000/test/resolved.jsonl
+    jobid: 99
+    benchmark: results/benchmarks/resolve_ids/2000/test.tsv
+    reason: Missing output files: results/resolve_ids/2000/test/resolved.jsonl; Input files updated by another job: results/prep/2000/test/entries.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 140 (Rule: prep)
+79 of 150 steps (53%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 58 (Rule: extract)
+80 of 150 steps (53%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 29 (Rule: prep)
+81 of 150 steps (54%) done
+Select jobs to execute...
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2023/test/entries.jsonl, results/resolve_ids/2023/test/resolved.jsonl
+    output: results/extract/2023/test/extractions.jsonl
+    jobid: 151
+    benchmark: results/benchmarks/extract/2023/test.tsv
+    reason: Missing output files: results/extract/2023/test/extractions.jsonl; Input files updated by another job: results/prep/2023/test/entries.jsonl, results/resolve_ids/2023/test/resolved.jsonl
+    wildcards: year=2023, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2024/n2/entries.jsonl, results/resolve_ids/2024/n2/resolved.jsonl
+    output: results/extract/2024/n2/extractions.jsonl
+    jobid: 61
+    benchmark: results/benchmarks/extract/2024/n2.tsv
+    reason: Missing output files: results/extract/2024/n2/extractions.jsonl; Input files updated by another job: results/prep/2024/n2/entries.jsonl, results/resolve_ids/2024/n2/resolved.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2022/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2022/test/resolved.jsonl
+    jobid: 27
+    benchmark: results/benchmarks/resolve_ids/2022/test.tsv
+    reason: Missing output files: results/resolve_ids/2022/test/resolved.jsonl; Input files updated by another job: results/prep/2022/test/entries.jsonl
+    wildcards: year=2022, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 49 (Rule: extract)
+82 of 150 steps (55%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2005/n2/entries.jsonl, results/resolve_ids/2005/n2/resolved.jsonl
+    output: results/extract/2005/n2/extractions.jsonl
+    jobid: 76
+    benchmark: results/benchmarks/extract/2005/n2.tsv
+    reason: Missing output files: results/extract/2005/n2/extractions.jsonl; Input files updated by another job: results/prep/2005/n2/entries.jsonl, results/resolve_ids/2005/n2/resolved.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 40 (Rule: extract)
+83 of 150 steps (55%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 19 (Rule: extract)
+84 of 150 steps (56%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 109 (Rule: extract)
+85 of 150 steps (57%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 101 (Rule: prep)
+86 of 150 steps (57%) done
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2002/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2002/n2/resolved.jsonl
+    jobid: 144
+    benchmark: results/benchmarks/resolve_ids/2002/n2.tsv
+    reason: Missing output files: results/resolve_ids/2002/n2/resolved.jsonl; Input files updated by another job: results/prep/2002/n2/entries.jsonl
+    wildcards: year=2002, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2006/test.jsonl
+    output: results/prep/2006/test/entries.jsonl
+    jobid: 32
+    benchmark: results/benchmarks/prep/2006/test.tsv
+    reason: Missing output files: results/prep/2006/test/entries.jsonl
+    wildcards: year=2006, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2014/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2014/test/resolved.jsonl
+    jobid: 54
+    benchmark: results/benchmarks/resolve_ids/2014/test.tsv
+    reason: Missing output files: results/resolve_ids/2014/test/resolved.jsonl; Input files updated by another job: results/prep/2014/test/entries.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2020/test/entries.jsonl, results/resolve_ids/2020/test/resolved.jsonl
+    output: results/extract/2020/test/extractions.jsonl
+    jobid: 46
+    benchmark: results/benchmarks/extract/2020/test.tsv
+    reason: Missing output files: results/extract/2020/test/extractions.jsonl; Input files updated by another job: results/prep/2020/test/entries.jsonl, results/resolve_ids/2020/test/resolved.jsonl
+    wildcards: year=2020, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 99 (Rule: resolve_ids)
+87 of 150 steps (58%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2001/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2001/n2/resolved.jsonl
+    jobid: 87
+    benchmark: results/benchmarks/resolve_ids/2001/n2.tsv
+    reason: Missing output files: results/resolve_ids/2001/n2/resolved.jsonl; Input files updated by another job: results/prep/2001/n2/entries.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 67 (Rule: extract)
+88 of 150 steps (59%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 10 (Rule: extract)
+89 of 150 steps (59%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 27 (Rule: resolve_ids)
+90 of 150 steps (60%) done
+Select jobs to execute...
+Execute 3 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2010/n2/entries.jsonl, results/resolve_ids/2010/n2/resolved.jsonl
+    output: results/extract/2010/n2/extractions.jsonl
+    jobid: 70
+    benchmark: results/benchmarks/extract/2010/n2.tsv
+    reason: Missing output files: results/extract/2010/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2010/n2/resolved.jsonl, results/prep/2010/n2/entries.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2010/test/entries.jsonl, results/resolve_ids/2010/test/resolved.jsonl
+    output: results/extract/2010/test/extractions.jsonl
+    jobid: 127
+    benchmark: results/benchmarks/extract/2010/test.tsv
+    reason: Missing output files: results/extract/2010/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2010/test/resolved.jsonl, results/prep/2010/test/entries.jsonl
+    wildcards: year=2010, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2017/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2017/n2/resolved.jsonl
+    jobid: 45
+    benchmark: results/benchmarks/resolve_ids/2017/n2.tsv
+    reason: Missing output files: results/resolve_ids/2017/n2/resolved.jsonl; Input files updated by another job: results/prep/2017/n2/entries.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=728802)
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 32 (Rule: prep)
+91 of 150 steps (61%) done
+[Sun Nov  8 19:34:58 2026]
+Finished jobid: 144 (Rule: resolve_ids)
+92 of 150 steps (61%) done
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2011/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2011/n2/resolved.jsonl
+    jobid: 126
+    benchmark: results/benchmarks/resolve_ids/2011/n2.tsv
+    reason: Missing output files: results/resolve_ids/2011/n2/resolved.jsonl; Input files updated by another job: results/prep/2011/n2/entries.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:58 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2018/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2018/n2/resolved.jsonl
+    jobid: 30
+    benchmark: results/benchmarks/resolve_ids/2018/n2.tsv
+    reason: Missing output files: results/resolve_ids/2018/n2/resolved.jsonl; Input files updated by another job: results/prep/2018/n2/entries.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 54 (Rule: resolve_ids)
+93 of 150 steps (62%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2022/test/entries.jsonl, results/resolve_ids/2022/test/resolved.jsonl
+    output: results/extract/2022/test/extractions.jsonl
+    jobid: 25
+    benchmark: results/benchmarks/extract/2022/test.tsv
+    reason: Missing output files: results/extract/2022/test/extractions.jsonl; Input files updated by another job: results/prep/2022/test/entries.jsonl, results/resolve_ids/2022/test/resolved.jsonl
+    wildcards: year=2022, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 34 (Rule: extract)
+94 of 150 steps (63%) done
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 0 (Rule: extract)
+95 of 150 steps (63%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2019/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2019/n2/resolved.jsonl
+    jobid: 120
+    benchmark: results/benchmarks/resolve_ids/2019/n2.tsv
+    reason: Missing output files: results/resolve_ids/2019/n2/resolved.jsonl; Input files updated by another job: results/prep/2019/n2/entries.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2020/n2/entries.jsonl, results/resolve_ids/2020/n2/resolved.jsonl
+    output: results/extract/2020/n2/extractions.jsonl
+    jobid: 130
+    benchmark: results/benchmarks/extract/2020/n2.tsv
+    reason: Missing output files: results/extract/2020/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2020/n2/resolved.jsonl, results/prep/2020/n2/entries.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 87 (Rule: resolve_ids)
+96 of 150 steps (64%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2013/test/entries.jsonl, results/resolve_ids/2013/test/resolved.jsonl
+    output: results/extract/2013/test/extractions.jsonl
+    jobid: 94
+    benchmark: results/benchmarks/extract/2013/test.tsv
+    reason: Missing output files: results/extract/2013/test/extractions.jsonl; Input files updated by another job: results/prep/2013/test/entries.jsonl, results/resolve_ids/2013/test/resolved.jsonl
+    wildcards: year=2013, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 45 (Rule: resolve_ids)
+97 of 150 steps (65%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2009/test/entries.jsonl, results/resolve_ids/2009/test/resolved.jsonl
+    output: results/extract/2009/test/extractions.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/extract/2009/test.tsv
+    reason: Missing output files: results/extract/2009/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2009/test/resolved.jsonl, results/prep/2009/test/entries.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 30 (Rule: resolve_ids)
+98 of 150 steps (65%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2007/n2.jsonl
+    output: results/prep/2007/n2/entries.jsonl
+    jobid: 80
+    benchmark: results/benchmarks/prep/2007/n2.tsv
+    reason: Missing output files: results/prep/2007/n2/entries.jsonl
+    wildcards: year=2007, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 126 (Rule: resolve_ids)
+99 of 150 steps (66%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2015/test.jsonl
+    output: results/prep/2015/test/entries.jsonl
+    jobid: 137
+    benchmark: results/benchmarks/prep/2015/test.tsv
+    reason: Missing output files: results/prep/2015/test/entries.jsonl
+    wildcards: year=2015, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 133 (Rule: extract)
+100 of 150 steps (67%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2003/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2003/n2/resolved.jsonl
+    jobid: 9
+    benchmark: results/benchmarks/resolve_ids/2003/n2.tsv
+    reason: Missing output files: results/resolve_ids/2003/n2/resolved.jsonl; Input files updated by another job: results/prep/2003/n2/entries.jsonl
+    wildcards: year=2003, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 120 (Rule: resolve_ids)
+101 of 150 steps (67%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2008/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2008/test/resolved.jsonl
+    jobid: 141
+    benchmark: results/benchmarks/resolve_ids/2008/test.tsv
+    reason: Missing output files: results/resolve_ids/2008/test/resolved.jsonl; Input files updated by another job: results/prep/2008/test/entries.jsonl
+    wildcards: year=2008, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 80 (Rule: prep)
+102 of 150 steps (68%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2021/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2021/test/resolved.jsonl
+    jobid: 102
+    benchmark: results/benchmarks/resolve_ids/2021/test.tsv
+    reason: Missing output files: results/resolve_ids/2021/test/resolved.jsonl; Input files updated by another job: results/prep/2021/test/entries.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 137 (Rule: prep)
+103 of 150 steps (69%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2018/test/entries.jsonl, results/resolve_ids/2018/test/resolved.jsonl
+    output: results/extract/2018/test/extractions.jsonl
+    jobid: 37
+    benchmark: results/benchmarks/extract/2018/test.tsv
+    reason: Missing output files: results/extract/2018/test/extractions.jsonl; Input files updated by another job: results/prep/2018/test/entries.jsonl, results/resolve_ids/2018/test/resolved.jsonl
+    wildcards: year=2018, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 9 (Rule: resolve_ids)
+104 of 150 steps (69%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2007/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2007/n2/resolved.jsonl
+    jobid: 81
+    benchmark: results/benchmarks/resolve_ids/2007/n2.tsv
+    reason: Missing output files: results/resolve_ids/2007/n2/resolved.jsonl; Input files updated by another job: results/prep/2007/n2/entries.jsonl
+    wildcards: year=2007, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 141 (Rule: resolve_ids)
+105 of 150 steps (70%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2006/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2006/test/resolved.jsonl
+    jobid: 33
+    benchmark: results/benchmarks/resolve_ids/2006/test.tsv
+    reason: Missing output files: results/resolve_ids/2006/test/resolved.jsonl; Input files updated by another job: results/prep/2006/test/entries.jsonl
+    wildcards: year=2006, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 112 (Rule: extract)
+106 of 150 steps (71%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2004/n2/entries.jsonl, results/resolve_ids/2004/n2/resolved.jsonl
+    output: results/extract/2004/n2/extractions.jsonl
+    jobid: 106
+    benchmark: results/benchmarks/extract/2004/n2.tsv
+    reason: Missing output files: results/extract/2004/n2/extractions.jsonl; Input files updated by another job: results/prep/2004/n2/entries.jsonl, results/resolve_ids/2004/n2/resolved.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 61 (Rule: extract)
+107 of 150 steps (71%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2015/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2015/test/resolved.jsonl
+    jobid: 138
+    benchmark: results/benchmarks/resolve_ids/2015/test.tsv
+    reason: Missing output files: results/resolve_ids/2015/test/resolved.jsonl; Input files updated by another job: results/prep/2015/test/entries.jsonl
+    wildcards: year=2015, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 102 (Rule: resolve_ids)
+108 of 150 steps (72%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2008/test/entries.jsonl, results/resolve_ids/2008/test/resolved.jsonl
+    output: results/extract/2008/test/extractions.jsonl
+    jobid: 139
+    benchmark: results/benchmarks/extract/2008/test.tsv
+    reason: Missing output files: results/extract/2008/test/extractions.jsonl; Input files updated by another job: results/prep/2008/test/entries.jsonl, results/resolve_ids/2008/test/resolved.jsonl
+    wildcards: year=2008, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 76 (Rule: extract)
+109 of 150 steps (73%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2001/n2/entries.jsonl, results/resolve_ids/2001/n2/resolved.jsonl
+    output: results/extract/2001/n2/extractions.jsonl
+    jobid: 85
+    benchmark: results/benchmarks/extract/2001/n2.tsv
+    reason: Missing output files: results/extract/2001/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2001/n2/resolved.jsonl, results/prep/2001/n2/entries.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 81 (Rule: resolve_ids)
+110 of 150 steps (73%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2011/n2/entries.jsonl, results/resolve_ids/2011/n2/resolved.jsonl
+    output: results/extract/2011/n2/extractions.jsonl
+    jobid: 124
+    benchmark: results/benchmarks/extract/2011/n2.tsv
+    reason: Missing output files: results/extract/2011/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2011/n2/resolved.jsonl, results/prep/2011/n2/entries.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 33 (Rule: resolve_ids)
+111 of 150 steps (74%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2018/n2/entries.jsonl, results/resolve_ids/2018/n2/resolved.jsonl
+    output: results/extract/2018/n2/extractions.jsonl
+    jobid: 28
+    benchmark: results/benchmarks/extract/2018/n2.tsv
+    reason: Missing output files: results/extract/2018/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2018/n2/resolved.jsonl, results/prep/2018/n2/entries.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 138 (Rule: resolve_ids)
+112 of 150 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2015/test/entries.jsonl, results/resolve_ids/2015/test/resolved.jsonl
+    output: results/extract/2015/test/extractions.jsonl
+    jobid: 136
+    benchmark: results/benchmarks/extract/2015/test.tsv
+    reason: Missing output files: results/extract/2015/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2015/test/resolved.jsonl, results/prep/2015/test/entries.jsonl
+    wildcards: year=2015, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 70 (Rule: extract)
+113 of 150 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2021/test/entries.jsonl, results/resolve_ids/2021/test/resolved.jsonl
+    output: results/extract/2021/test/extractions.jsonl
+    jobid: 100
+    benchmark: results/benchmarks/extract/2021/test.tsv
+    reason: Missing output files: results/extract/2021/test/extractions.jsonl; Input files updated by another job: results/prep/2021/test/entries.jsonl, results/resolve_ids/2021/test/resolved.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 127 (Rule: extract)
+114 of 150 steps (76%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2014/test/entries.jsonl, results/resolve_ids/2014/test/resolved.jsonl
+    output: results/extract/2014/test/extractions.jsonl
+    jobid: 52
+    benchmark: results/benchmarks/extract/2014/test.tsv
+    reason: Missing output files: results/extract/2014/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2014/test/resolved.jsonl, results/prep/2014/test/entries.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 130 (Rule: extract)
+115 of 150 steps (77%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:34:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2023/n2/entries.jsonl, results/resolve_ids/2023/n2/resolved.jsonl
+    output: results/extract/2023/n2/extractions.jsonl
+    jobid: 103
+    benchmark: results/benchmarks/extract/2023/n2.tsv
+    reason: Missing output files: results/extract/2023/n2/extractions.jsonl; Input files updated by another job: results/prep/2023/n2/entries.jsonl, results/resolve_ids/2023/n2/resolved.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:34:59 2026]
+Finished jobid: 94 (Rule: extract)
+116 of 150 steps (77%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2002/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2002/test/resolved.jsonl
+    jobid: 66
+    benchmark: results/benchmarks/resolve_ids/2002/test.tsv
+    reason: Missing output files: results/resolve_ids/2002/test/resolved.jsonl; Input files updated by another job: results/prep/2002/test/entries.jsonl
+    wildcards: year=2002, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 46 (Rule: extract)
+117 of 150 steps (78%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2017/n2/entries.jsonl, results/resolve_ids/2017/n2/resolved.jsonl
+    output: results/extract/2017/n2/extractions.jsonl
+    jobid: 43
+    benchmark: results/benchmarks/extract/2017/n2.tsv
+    reason: Missing output files: results/extract/2017/n2/extractions.jsonl; Input files updated by another job: results/prep/2017/n2/entries.jsonl, results/resolve_ids/2017/n2/resolved.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 22 (Rule: extract)
+118 of 150 steps (79%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2000/test/entries.jsonl, results/resolve_ids/2000/test/resolved.jsonl
+    output: results/extract/2000/test/extractions.jsonl
+    jobid: 97
+    benchmark: results/benchmarks/extract/2000/test.tsv
+    reason: Missing output files: results/extract/2000/test/extractions.jsonl; Input files updated by another job: results/prep/2000/test/entries.jsonl, results/resolve_ids/2000/test/resolved.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 151 (Rule: extract)
+119 of 150 steps (79%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2016/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2016/test/resolved.jsonl
+    jobid: 75
+    benchmark: results/benchmarks/resolve_ids/2016/test.tsv
+    reason: Missing output files: results/resolve_ids/2016/test/resolved.jsonl; Input files updated by another job: results/prep/2016/test/entries.jsonl
+    wildcards: year=2016, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 66 (Rule: resolve_ids)
+120 of 150 steps (80%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2013/n2.jsonl
+    output: results/prep/2013/n2/entries.jsonl
+    jobid: 83
+    benchmark: results/benchmarks/prep/2013/n2.tsv
+    reason: Missing output files: results/prep/2013/n2/entries.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 106 (Rule: extract)
+121 of 150 steps (81%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2002/test/entries.jsonl, results/resolve_ids/2002/test/resolved.jsonl
+    output: results/extract/2002/test/extractions.jsonl
+    jobid: 64
+    benchmark: results/benchmarks/extract/2002/test.tsv
+    reason: Missing output files: results/extract/2002/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2002/test/resolved.jsonl, results/prep/2002/test/entries.jsonl
+    wildcards: year=2002, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 75 (Rule: resolve_ids)
+122 of 150 steps (81%) done
+Select jobs to execute...
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=729303)
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2016/test/entries.jsonl, results/resolve_ids/2016/test/resolved.jsonl
+    output: results/extract/2016/test/extractions.jsonl
+    jobid: 73
+    benchmark: results/benchmarks/extract/2016/test.tsv
+    reason: Missing output files: results/extract/2016/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2016/test/resolved.jsonl, results/prep/2016/test/entries.jsonl
+    wildcards: year=2016, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 83 (Rule: prep)
+123 of 150 steps (82%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2002/n2/entries.jsonl, results/resolve_ids/2002/n2/resolved.jsonl
+    output: results/extract/2002/n2/extractions.jsonl
+    jobid: 142
+    benchmark: results/benchmarks/extract/2002/n2.tsv
+    reason: Missing output files: results/extract/2002/n2/extractions.jsonl; Input files updated by another job: results/prep/2002/n2/entries.jsonl, results/resolve_ids/2002/n2/resolved.jsonl
+    wildcards: year=2002, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 37 (Rule: extract)
+124 of 150 steps (83%) done
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 139 (Rule: extract)
+125 of 150 steps (83%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2024/test.jsonl
+    output: results/prep/2024/test/entries.jsonl
+    jobid: 122
+    benchmark: results/benchmarks/prep/2024/test.tsv
+    reason: Missing output files: results/prep/2024/test/entries.jsonl
+    wildcards: year=2024, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2013/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2013/n2/resolved.jsonl
+    jobid: 84
+    benchmark: results/benchmarks/resolve_ids/2013/n2.tsv
+    reason: Missing output files: results/resolve_ids/2013/n2/resolved.jsonl; Input files updated by another job: results/prep/2013/n2/entries.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 124 (Rule: extract)
+126 of 150 steps (84%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2004/test/entries.jsonl, results/resolve_ids/2004/test/resolved.jsonl
+    output: results/extract/2004/test/extractions.jsonl
+    jobid: 91
+    benchmark: results/benchmarks/extract/2004/test.tsv
+    reason: Missing output files: results/extract/2004/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2004/test/resolved.jsonl, results/prep/2004/test/entries.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 85 (Rule: extract)
+127 of 150 steps (85%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2019/n2/entries.jsonl, results/resolve_ids/2019/n2/resolved.jsonl
+    output: results/extract/2019/n2/extractions.jsonl
+    jobid: 118
+    benchmark: results/benchmarks/extract/2019/n2.tsv
+    reason: Missing output files: results/extract/2019/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2019/n2/resolved.jsonl, results/prep/2019/n2/entries.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 28 (Rule: extract)
+128 of 150 steps (85%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2007/n2/entries.jsonl, results/resolve_ids/2007/n2/resolved.jsonl
+    output: results/extract/2007/n2/extractions.jsonl
+    jobid: 79
+    benchmark: results/benchmarks/extract/2007/n2.tsv
+    reason: Missing output files: results/extract/2007/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2007/n2/resolved.jsonl, results/prep/2007/n2/entries.jsonl
+    wildcards: year=2007, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 25 (Rule: extract)
+129 of 150 steps (86%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2006/test/entries.jsonl, results/resolve_ids/2006/test/resolved.jsonl
+    output: results/extract/2006/test/extractions.jsonl
+    jobid: 31
+    benchmark: results/benchmarks/extract/2006/test.tsv
+    reason: Missing output files: results/extract/2006/test/extractions.jsonl; Input files updated by another job: results/prep/2006/test/entries.jsonl, results/resolve_ids/2006/test/resolved.jsonl
+    wildcards: year=2006, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 122 (Rule: prep)
+130 of 150 steps (87%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2008/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2008/n2/resolved.jsonl
+    jobid: 117
+    benchmark: results/benchmarks/resolve_ids/2008/n2.tsv
+    reason: Missing output files: results/resolve_ids/2008/n2/resolved.jsonl; Input files updated by another job: results/prep/2008/n2/entries.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 84 (Rule: resolve_ids)
+131 of 150 steps (87%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2024/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/test/resolved.jsonl
+    jobid: 123
+    benchmark: results/benchmarks/resolve_ids/2024/test.tsv
+    reason: Missing output files: results/resolve_ids/2024/test/resolved.jsonl; Input files updated by another job: results/prep/2024/test/entries.jsonl
+    wildcards: year=2024, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 52 (Rule: extract)
+132 of 150 steps (88%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2003/n2/entries.jsonl, results/resolve_ids/2003/n2/resolved.jsonl
+    output: results/extract/2003/n2/extractions.jsonl
+    jobid: 7
+    benchmark: results/benchmarks/extract/2003/n2.tsv
+    reason: Missing output files: results/extract/2003/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2003/n2/resolved.jsonl, results/prep/2003/n2/entries.jsonl
+    wildcards: year=2003, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 103 (Rule: extract)
+133 of 150 steps (89%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2013/n2/entries.jsonl, results/resolve_ids/2013/n2/resolved.jsonl
+    output: results/extract/2013/n2/extractions.jsonl
+    jobid: 82
+    benchmark: results/benchmarks/extract/2013/n2.tsv
+    reason: Missing output files: results/extract/2013/n2/extractions.jsonl; Input files updated by another job: results/prep/2013/n2/entries.jsonl, results/resolve_ids/2013/n2/resolved.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 117 (Rule: resolve_ids)
+134 of 150 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2008/n2/entries.jsonl, results/resolve_ids/2008/n2/resolved.jsonl
+    output: results/extract/2008/n2/extractions.jsonl
+    jobid: 115
+    benchmark: results/benchmarks/extract/2008/n2.tsv
+    reason: Missing output files: results/extract/2008/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2008/n2/resolved.jsonl, results/prep/2008/n2/entries.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 123 (Rule: resolve_ids)
+135 of 150 steps (90%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:35:00 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/exact_title.yaml, results/prep/2024/test/entries.jsonl, results/resolve_ids/2024/test/resolved.jsonl
+    output: results/extract/2024/test/extractions.jsonl
+    jobid: 121
+    benchmark: results/benchmarks/extract/2024/test.tsv
+    reason: Missing output files: results/extract/2024/test/extractions.jsonl; Input files updated by another job: results/prep/2024/test/entries.jsonl, results/resolve_ids/2024/test/resolved.jsonl
+    wildcards: year=2024, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 136 (Rule: extract)
+136 of 150 steps (91%) done
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 43 (Rule: extract)
+137 of 150 steps (91%) done
+[Sun Nov  8 19:35:00 2026]
+Finished jobid: 97 (Rule: extract)
+138 of 150 steps (92%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 100 (Rule: extract)
+139 of 150 steps (93%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 64 (Rule: extract)
+140 of 150 steps (93%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 142 (Rule: extract)
+141 of 150 steps (94%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 79 (Rule: extract)
+142 of 150 steps (95%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 91 (Rule: extract)
+143 of 150 steps (95%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 118 (Rule: extract)
+144 of 150 steps (96%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 31 (Rule: extract)
+145 of 150 steps (97%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 73 (Rule: extract)
+146 of 150 steps (97%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 7 (Rule: extract)
+147 of 150 steps (98%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 115 (Rule: extract)
+148 of 150 steps (99%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 82 (Rule: extract)
+149 of 150 steps (99%) done
+[Sun Nov  8 19:35:01 2026]
+Finished jobid: 121 (Rule: extract)
+150 of 150 steps (100%) done
+Complete log(s): <openalex-root>/run-silverabl-final-JoS43X/.snakemake/log/2026-11-08T193456.185445.snakemake.log
+Elapsed time: 0:00:05.814085

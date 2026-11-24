@@ -1,0 +1,79 @@
+[project]
+name = "citematch"
+version = "1.0.0"
+description = "Match unarXive bibliography entries to OpenAlex works."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Yutong Wu" }]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx2>=2.13.1",
+    "openai>=3.28.0",
+    "orjson>=3.13.0",
+    "pyyaml>=6",
+    "tantivy>=0.26.2",
+    "unidecode>=1.4.0",
+    "xxhash>=3.5",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.10",
+    "pytest>=8",
+    "snakemake>=9.27.0",
+    "types-pyyaml>=6.0.12.20260906",
+]
+# Figures of tools/plots/PlotRun.py; the default suite runs without them.
+plots = [
+    "betterplots @ git+https://github.com/maweigert/betterplots@6ce9223304e7a7435a58be4a5860f486418003f9",
+    "matplotlib>=3.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["module/citematch"]
+
+[tool.mypy]
+strict = true
+files = ["module", "tests", "stages", "tools"]
+mypy_path = "$MYPY_CONFIG_FILE_DIR/module"
+
+[[tool.mypy.overrides]]
+module = ["matplotlib", "matplotlib.*", "betterplots", "seaborn"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "rust: needs the built Rust index builder (tools/index-builder)",
+    "snakemake: starts Snakemake from the project's virtual environment",
+    "slow: runs on the real development set and takes several seconds",
+    "loopback: connects to a closed port on this machine (the network guard allows it)",
+    "plots: draws figures with matplotlib (the optional plots group)",
+]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "N", "B", "UP", "I", "SIM", "PTH", "PERF", "FURB", "RUF",
+    "ARG", "C90", "PLR0913", "PLR2004", "PLW0603",
+]
+# Greek letters in constants are data, not typos.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
+
+[tool.ruff.lint.pylint]
+max-args = 8
+
+[tool.ruff.lint.per-file-ignores]
+# Runnable scripts are named in PascalCase on purpose.
+"stages/[A-Z]*.py" = ["N999"]
+"tools/*/[A-Z]*.py" = ["N999"]
+"tools/**" = ["ARG", "C90", "PLR0913", "PLR2004"]
+"tests/**" = ["ARG", "C90", "PLR0913", "PLR2004"]
+"stages/**" = ["PLR2004"]

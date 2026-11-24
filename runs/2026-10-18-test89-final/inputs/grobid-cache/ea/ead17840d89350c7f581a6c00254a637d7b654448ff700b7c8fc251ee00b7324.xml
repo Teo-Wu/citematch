@@ -1,0 +1,24 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Belin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Myers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Ruan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sárosi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Speranza</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Complexity Equals Anything II</title>
+		<imprint/>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,24 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Quantum attacks on Bitcoin, and how to protect against them</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Aggarwal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Brennen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Santha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tomamichel</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

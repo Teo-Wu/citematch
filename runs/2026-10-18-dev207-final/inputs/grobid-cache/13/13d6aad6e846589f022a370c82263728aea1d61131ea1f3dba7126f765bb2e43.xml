@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Quantum Optics in Phase Space</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sternheimer</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">S. de Groot</orgName>
+			</affiliation>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Schleich</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">S. de Groot</orgName>
+			</affiliation>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">L Suttorp, Foundations of Electrodynamics</title>
+		<imprint>
+			<date type="published" when="1972">2000. 1972</date>
+			<publisher>Wiley</publisher>
+			<pubPlace>North-Holland</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>

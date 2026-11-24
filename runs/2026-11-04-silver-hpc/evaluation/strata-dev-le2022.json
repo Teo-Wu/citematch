@@ -1,0 +1,1001 @@
+{
+  "has_duplicate_classes": true,
+  "cells": {
+    "arxiv_preprint|id_only": {
+      "n": 268,
+      "real_share": 0.01357527790579645,
+      "version_aware": 0.0708955223880597,
+      "duplicate_aware": 0.0708955223880597,
+      "lenient_title": 0.07835820895522388,
+      "strict": 0.0708955223880597
+    },
+    "arxiv_preprint|multi_reference": {
+      "n": 18,
+      "real_share": 0.0007861446425603075,
+      "version_aware": 0.3888888888888889,
+      "duplicate_aware": 0.3888888888888889,
+      "lenient_title": 0.3888888888888889,
+      "strict": 0.3888888888888889
+    },
+    "arxiv_preprint|titled": {
+      "n": 1653,
+      "real_share": 0.07629453593757118,
+      "version_aware": 0.8656987295825771,
+      "duplicate_aware": 0.9231699939503932,
+      "lenient_title": 0.9624924379915305,
+      "strict": 0.8656987295825771
+    },
+    "arxiv_preprint|titleless_journal": {
+      "n": 119,
+      "real_share": 0.008437412855824097,
+      "version_aware": 0.3445378151260504,
+      "duplicate_aware": 0.3445378151260504,
+      "lenient_title": 0.35294117647058826,
+      "strict": 0.3445378151260504
+    },
+    "book_chapter|author_or_venue_only": {
+      "n": 3,
+      "real_share": 0.0070671930592482455,
+      "version_aware": 0.3333333333333333,
+      "duplicate_aware": 0.6666666666666666,
+      "lenient_title": 1.0,
+      "strict": 0.3333333333333333
+    },
+    "book_chapter|id_only": {
+      "n": 6,
+      "real_share": 0.00022706574831410316,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.16666666666666666,
+      "strict": 0.0
+    },
+    "book_chapter|multi_reference": {
+      "n": 1,
+      "real_share": 0.0003760867434243149,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "book_chapter|titled": {
+      "n": 133,
+      "real_share": 0.04641137500068749,
+      "version_aware": 0.7819548872180451,
+      "duplicate_aware": 0.8571428571428571,
+      "lenient_title": 0.8796992481203008,
+      "strict": 0.7819548872180451
+    },
+    "book_chapter|titleless_journal": {
+      "n": 8,
+      "real_share": 0.0019023505978059871,
+      "version_aware": 0.375,
+      "duplicate_aware": 0.375,
+      "lenient_title": 0.375,
+      "strict": 0.375
+    },
+    "conference|author_or_venue_only": {
+      "n": 1,
+      "real_share": 0.0010411908652077292,
+      "version_aware": 1.0,
+      "duplicate_aware": 1.0,
+      "lenient_title": 1.0,
+      "strict": 1.0
+    },
+    "conference|multi_reference": {
+      "n": 5,
+      "real_share": 0.0006872504246922329,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "conference|titled": {
+      "n": 490,
+      "real_share": 0.08110631985534851,
+      "version_aware": 0.8714285714285714,
+      "duplicate_aware": 0.8795918367346939,
+      "lenient_title": 0.8959183673469387,
+      "strict": 0.8714285714285714
+    },
+    "conference|titleless_journal": {
+      "n": 15,
+      "real_share": 0.0030718158832642966,
+      "version_aware": 0.5333333333333333,
+      "duplicate_aware": 0.5333333333333333,
+      "lenient_title": 0.5333333333333333,
+      "strict": 0.5333333333333333
+    },
+    "journal|id_only": {
+      "n": 1,
+      "real_share": 2.546713898151785e-05,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "journal|multi_reference": {
+      "n": 46,
+      "real_share": 0.011090939726487786,
+      "version_aware": 0.2391304347826087,
+      "duplicate_aware": 0.2391304347826087,
+      "lenient_title": 0.2391304347826087,
+      "strict": 0.2391304347826087
+    },
+    "journal|titled": {
+      "n": 2106,
+      "real_share": 0.2945083992114818,
+      "version_aware": 0.946343779677113,
+      "duplicate_aware": 0.959639126305793,
+      "lenient_title": 0.9738841405508072,
+      "strict": 0.946343779677113
+    },
+    "journal|titleless_journal": {
+      "n": 2183,
+      "real_share": 0.3473476712208381,
+      "version_aware": 0.3847915712322492,
+      "duplicate_aware": 0.3870819972514888,
+      "lenient_title": 0.3898305084745763,
+      "strict": 0.3847915712322492
+    },
+    "no_venue|author_or_venue_only": {
+      "n": 31,
+      "real_share": 0.009656900757843938,
+      "version_aware": 0.12903225806451613,
+      "duplicate_aware": 0.12903225806451613,
+      "lenient_title": 0.16129032258064516,
+      "strict": 0.12903225806451613
+    },
+    "no_venue|id_only": {
+      "n": 9,
+      "real_share": 0.0002299976708161011,
+      "version_aware": 0.1111111111111111,
+      "duplicate_aware": 0.1111111111111111,
+      "lenient_title": 0.1111111111111111,
+      "strict": 0.1111111111111111
+    },
+    "no_venue|multi_reference": {
+      "n": 2,
+      "real_share": 0.0005593596072570846,
+      "version_aware": 1.0,
+      "duplicate_aware": 1.0,
+      "lenient_title": 1.0,
+      "strict": 1.0
+    },
+    "no_venue|titled": {
+      "n": 139,
+      "real_share": 0.056410410411361925,
+      "version_aware": 0.9064748201438849,
+      "duplicate_aware": 0.9136690647482014,
+      "lenient_title": 0.9424460431654677,
+      "strict": 0.9064748201438849
+    },
+    "no_venue|titleless_journal": {
+      "n": 23,
+      "real_share": 0.004813390771045296,
+      "version_aware": 0.043478260869565216,
+      "duplicate_aware": 0.08695652173913043,
+      "lenient_title": 0.08695652173913043,
+      "strict": 0.043478260869565216
+    },
+    "report|id_only": {
+      "n": 2,
+      "real_share": null,
+      "version_aware": 0.5,
+      "duplicate_aware": 0.5,
+      "lenient_title": 0.5,
+      "strict": 0.5
+    },
+    "report|titled": {
+      "n": 21,
+      "real_share": 0.004062486544826923,
+      "version_aware": 0.7619047619047619,
+      "duplicate_aware": 0.8571428571428571,
+      "lenient_title": 0.9047619047619048,
+      "strict": 0.7619047619047619
+    },
+    "report|titleless_journal": {
+      "n": 2,
+      "real_share": 0.0003644785300261243,
+      "version_aware": 1.0,
+      "duplicate_aware": 1.0,
+      "lenient_title": 1.0,
+      "strict": 1.0
+    },
+    "software_data_web|id_only": {
+      "n": 2,
+      "real_share": 7.708858319344643e-05,
+      "version_aware": 0.5,
+      "duplicate_aware": 0.5,
+      "lenient_title": 0.5,
+      "strict": 0.5
+    },
+    "software_data_web|titled": {
+      "n": 76,
+      "real_share": 0.011460958084112504,
+      "version_aware": 0.9210526315789473,
+      "duplicate_aware": 0.9342105263157895,
+      "lenient_title": 0.9342105263157895,
+      "strict": 0.9210526315789473
+    },
+    "thesis|id_only": {
+      "n": 2,
+      "real_share": 2.539258272069811e-05,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "thesis|multi_reference": {
+      "n": 1,
+      "real_share": 9.7752198282916e-05,
+      "version_aware": 1.0,
+      "duplicate_aware": 1.0,
+      "lenient_title": 1.0,
+      "strict": 1.0
+    },
+    "thesis|titled": {
+      "n": 29,
+      "real_share": 0.006359413962603231,
+      "version_aware": 0.8620689655172413,
+      "duplicate_aware": 0.896551724137931,
+      "lenient_title": 0.9655172413793104,
+      "strict": 0.8620689655172413
+    },
+    "unpublished|id_only": {
+      "n": 2,
+      "real_share": 6.725638376308774e-05,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "unpublished|multi_reference": {
+      "n": 1,
+      "real_share": 2.524998596155718e-05,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    },
+    "unpublished|titled": {
+      "n": 5,
+      "real_share": 0.001286884068255616,
+      "version_aware": 1.0,
+      "duplicate_aware": 1.0,
+      "lenient_title": 1.0,
+      "strict": 1.0
+    },
+    "unpublished|titleless_journal": {
+      "n": 1,
+      "real_share": 2.567858875612607e-05,
+      "version_aware": 0.0,
+      "duplicate_aware": 0.0,
+      "lenient_title": 0.0,
+      "strict": 0.0
+    }
+  },
+  "n": 7404,
+  "n_papers": 509,
+  "resamples": 2000,
+  "seed": 42,
+  "pi_neg": null,
+  "min_entries_for_interval": 20,
+  "classes": {
+    "arxiv_preprint": {
+      "n": 2058,
+      "n_papers": 405,
+      "real_share": 0.10053515524338237,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.7278911564625851,
+        "wilson": [
+          0.7082519804276525,
+          0.7466811551862301
+        ],
+        "bootstrap": [
+          0.6658366533864541,
+          0.7811158798283262
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.7740524781341108,
+        "wilson": [
+          0.7554833254232527,
+          0.791600445336299
+        ],
+        "bootstrap": [
+          0.7126642771804063,
+          0.8253521126760563
+        ]
+      },
+      "lenient_title": {
+        "value": 0.8070942662779398,
+        "wilson": [
+          0.7894809165111888,
+          0.8235633088789472
+        ],
+        "bootstrap": [
+          0.7433940105695831,
+          0.8562691131498471
+        ]
+      },
+      "strict": {
+        "value": 0.7278911564625851,
+        "wilson": [
+          0.7082519804276525,
+          0.7466811551862301
+        ],
+        "bootstrap": [
+          0.6658366533864541,
+          0.7811158798283262
+        ]
+      },
+      "linked": 1718
+    },
+    "book_chapter": {
+      "n": 151,
+      "n_papers": 73,
+      "real_share": 0.056009538288463376,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.7152317880794702,
+        "wilson": [
+          0.6386075480982764,
+          0.7811766653485227
+        ],
+        "bootstrap": [
+          0.5761589403973509,
+          0.824468085106383
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.7880794701986755,
+        "wilson": [
+          0.7161680745479758,
+          0.8456969496038936
+        ],
+        "bootstrap": [
+          0.6635514018691588,
+          0.8768115942028986
+        ]
+      },
+      "lenient_title": {
+        "value": 0.8211920529801324,
+        "wilson": [
+          0.7523438929314921,
+          0.8741033179045004
+        ],
+        "bootstrap": [
+          0.7098765432098766,
+          0.9020979020979021
+        ]
+      },
+      "strict": {
+        "value": 0.7152317880794702,
+        "wilson": [
+          0.6386075480982764,
+          0.7811766653485227
+        ],
+        "bootstrap": [
+          0.5761589403973509,
+          0.824468085106383
+        ]
+      },
+      "linked": 138
+    },
+    "conference": {
+      "n": 511,
+      "n_papers": 95,
+      "real_share": 0.08606685096800959,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.8532289628180039,
+        "wilson": [
+          0.8199121450584382,
+          0.8812745869248669
+        ],
+        "bootstrap": [
+          0.7877906976744186,
+          0.8990228013029316
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.8610567514677103,
+        "wilson": [
+          0.8283639211285703,
+          0.8883615749984093
+        ],
+        "bootstrap": [
+          0.8,
+          0.9053833605220228
+        ]
+      },
+      "lenient_title": {
+        "value": 0.8767123287671232,
+        "wilson": [
+          0.8453639664403244,
+          0.9024390579740039
+        ],
+        "bootstrap": [
+          0.8137254901960784,
+          0.9211087420042644
+        ]
+      },
+      "strict": {
+        "value": 0.8532289628180039,
+        "wilson": [
+          0.8199121450584382,
+          0.8812745869248669
+        ],
+        "bootstrap": [
+          0.7877906976744186,
+          0.8990228013029316
+        ]
+      },
+      "linked": 495
+    },
+    "journal": {
+      "n": 4336,
+      "n_papers": 221,
+      "real_share": 0.6549256080395853,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.6559040590405905,
+        "wilson": [
+          0.6416311896986586,
+          0.6699009279670849
+        ],
+        "bootstrap": [
+          0.5496752465720471,
+          0.7473061483203043
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.6635147601476015,
+        "wilson": [
+          0.6493114101359222,
+          0.6774286363507821
+        ],
+        "bootstrap": [
+          0.557593379557146,
+          0.755831566192063
+        ]
+      },
+      "lenient_title": {
+        "value": 0.6718173431734318,
+        "wilson": [
+          0.657694488131213,
+          0.6856360261601759
+        ],
+        "bootstrap": [
+          0.5634517766497462,
+          0.7646638054363376
+        ]
+      },
+      "strict": {
+        "value": 0.6559040590405905,
+        "wilson": [
+          0.6416311896986586,
+          0.6699009279670849
+        ],
+        "bootstrap": [
+          0.5496752465720471,
+          0.7473061483203043
+        ]
+      },
+      "linked": 2959
+    },
+    "no_venue": {
+      "n": 204,
+      "n_papers": 77,
+      "real_share": 0.072886525004671,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.6568627450980392,
+        "wilson": [
+          0.5893548148798464,
+          0.7185722000821353
+        ],
+        "bootstrap": [
+          0.4868421052631579,
+          0.7941176470588235
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.6666666666666666,
+        "wilson": [
+          0.599424381329084,
+          0.7277480720680216
+        ],
+        "bootstrap": [
+          0.5,
+          0.804
+        ]
+      },
+      "lenient_title": {
+        "value": 0.6911764705882353,
+        "wilson": [
+          0.6247332998511074,
+          0.7505527496338079
+        ],
+        "bootstrap": [
+          0.5220125786163522,
+          0.8254716981132075
+        ]
+      },
+      "strict": {
+        "value": 0.6568627450980392,
+        "wilson": [
+          0.5893548148798464,
+          0.7185722000821353
+        ],
+        "bootstrap": [
+          0.4868421052631579,
+          0.7941176470588235
+        ]
+      },
+      "linked": 147
+    },
+    "report": {
+      "n": 25,
+      "n_papers": 16,
+      "real_share": 0.004955955719862299,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.76,
+        "wilson": [
+          0.5657031664457093,
+          0.8850368630659855
+        ],
+        "bootstrap": [
+          0.5714285714285714,
+          0.9166666666666666
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.84,
+        "wilson": [
+          0.6534637839282114,
+          0.9359654854332355
+        ],
+        "bootstrap": [
+          0.6666666666666666,
+          0.9615384615384616
+        ]
+      },
+      "lenient_title": {
+        "value": 0.88,
+        "wilson": [
+          0.7004420607907267,
+          0.9583318284955964
+        ],
+        "bootstrap": [
+          0.6666666666666666,
+          1.0
+        ]
+      },
+      "strict": {
+        "value": 0.76,
+        "wilson": [
+          0.5657031664457093,
+          0.8850368630659855
+        ],
+        "bootstrap": [
+          0.5714285714285714,
+          0.9166666666666666
+        ]
+      },
+      "linked": 24
+    },
+    "software_data_web": {
+      "n": 78,
+      "n_papers": 38,
+      "real_share": 0.014926899847583427,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.9102564102564102,
+        "wilson": [
+          0.8261527543939476,
+          0.9558469914832263
+        ],
+        "bootstrap": [
+          0.8235294117647058,
+          0.971830985915493
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.9230769230769231,
+        "wilson": [
+          0.8421677019381915,
+          0.9642695359976443
+        ],
+        "bootstrap": [
+          0.8360655737704918,
+          0.9846153846153847
+        ]
+      },
+      "lenient_title": {
+        "value": 0.9230769230769231,
+        "wilson": [
+          0.8421677019381915,
+          0.9642695359976443
+        ],
+        "bootstrap": [
+          0.8360655737704918,
+          0.9846153846153847
+        ]
+      },
+      "strict": {
+        "value": 0.9102564102564102,
+        "wilson": [
+          0.8261527543939476,
+          0.9558469914832263
+        ],
+        "bootstrap": [
+          0.8235294117647058,
+          0.971830985915493
+        ]
+      },
+      "linked": 75
+    },
+    "thesis": {
+      "n": 32,
+      "n_papers": 25,
+      "real_share": 0.006934622399938024,
+      "has_interval": true,
+      "version_aware": {
+        "value": 0.8125,
+        "wilson": [
+          0.6469084479862404,
+          0.9111045531043405
+        ],
+        "bootstrap": [
+          0.6666666666666666,
+          0.9523809523809523
+        ]
+      },
+      "duplicate_aware": {
+        "value": 0.84375,
+        "wilson": [
+          0.682458504024696,
+          0.9313557971749429
+        ],
+        "bootstrap": [
+          0.6923076923076923,
+          0.96875
+        ]
+      },
+      "lenient_title": {
+        "value": 0.90625,
+        "wilson": [
+          0.7578184527161212,
+          0.9675984487016337
+        ],
+        "bootstrap": [
+          0.7916666666666666,
+          1.0
+        ]
+      },
+      "strict": {
+        "value": 0.8125,
+        "wilson": [
+          0.6469084479862404,
+          0.9111045531043405
+        ],
+        "bootstrap": [
+          0.6666666666666666,
+          0.9523809523809523
+        ]
+      },
+      "linked": 30
+    },
+    "unpublished": {
+      "n": 9,
+      "n_papers": 9,
+      "real_share": 0.0027588444885039962,
+      "has_interval": false,
+      "version_aware": {
+        "value": 0.5555555555555556,
+        "wilson": null,
+        "bootstrap": null
+      },
+      "duplicate_aware": {
+        "value": 0.5555555555555556,
+        "wilson": null,
+        "bootstrap": null
+      },
+      "lenient_title": {
+        "value": 0.5555555555555556,
+        "wilson": null,
+        "bootstrap": null
+      },
+      "strict": {
+        "value": 0.5555555555555556,
+        "wilson": null,
+        "bootstrap": null
+      },
+      "linked": 5
+    }
+  },
+  "overall": {
+    "overall_version": {
+      "value": 0.6886388948983426,
+      "bootstrap": [
+        0.6074870466545386,
+        0.7570614134268213
+      ]
+    },
+    "overall_duplicate": {
+      "value": 0.7045371794419597,
+      "bootstrap": [
+        0.6238345705316932,
+        0.7732419353300203
+      ]
+    },
+    "overall_lenient": {
+      "value": 0.7189167482555638,
+      "bootstrap": [
+        0.6362682032955652,
+        0.7889117137218874
+      ]
+    },
+    "overall_strict": {
+      "value": 0.6886388948983426,
+      "bootstrap": [
+        0.6074870466545386,
+        0.7570614134268213
+      ]
+    },
+    "coverage": {
+      "value": 0.9999999999999993,
+      "bootstrap": [
+        0.9999999999999992,
+        0.9999999999999993
+      ]
+    },
+    "link_rate_pos": {
+      "value": 0.7450893439025719,
+      "bootstrap": [
+        0.6618412805679292,
+        0.814510911788922
+      ]
+    },
+    "falselink": {
+      "value": null,
+      "bootstrap": null
+    },
+    "cell_overall_version": {
+      "value": 0.6791985018220681,
+      "bootstrap": [
+        0.6385329380257805,
+        0.7250523341104911
+      ]
+    },
+    "cell_coverage": {
+      "value": 0.9894791955483606,
+      "bootstrap": [
+        0.9808969726821974,
+        0.9894539455623991
+      ]
+    },
+    "cell_overall_duplicate": {
+      "value": 0.6963544089492404,
+      "bootstrap": [
+        0.6547873890191316,
+        0.7401159013867032
+      ]
+    },
+    "cell_overall_lenient": {
+      "value": 0.7121746131817449,
+      "bootstrap": [
+        0.6690124535082068,
+        0.7555178398464611
+      ]
+    },
+    "cell_overall_strict": {
+      "value": 0.6791985018220681,
+      "bootstrap": [
+        0.6385329380257805,
+        0.7250523341104911
+      ]
+    }
+  },
+  "negative": {
+    "class": "N2",
+    "n": 0,
+    "n_linked": 0,
+    "falselink": {
+      "value": null,
+      "wilson": null,
+      "bootstrap": null
+    }
+  },
+  "axes": {
+    "form": [
+      {
+        "value": "author_or_venue_only",
+        "set_share": 0.004727174500270125,
+        "real_share": 0.025918603830237297,
+        "real_low": 0.020059696392994195,
+        "real_high": 0.034259844859125796,
+        "difference_pp": -2.1191429329967173,
+        "within_tolerance": true
+      },
+      {
+        "value": "body_fragment",
+        "set_share": 0.0,
+        "real_share": 0.0013187625739632552,
+        "real_low": 0.000811886620391004,
+        "real_high": 0.0019569429741006735,
+        "difference_pp": -0.13187625739632552,
+        "within_tolerance": true
+      },
+      {
+        "value": "id_only",
+        "set_share": 0.03943814154511075,
+        "real_share": 0.014387819953084078,
+        "real_low": 0.011778743861980873,
+        "real_high": 0.017386254127785047,
+        "difference_pp": 2.505032159202667,
+        "within_tolerance": true
+      },
+      {
+        "value": "multi_reference",
+        "set_share": 0.009994597514856833,
+        "real_share": 0.01405011965960941,
+        "real_low": 0.011148835850905049,
+        "real_high": 0.017454828969558137,
+        "difference_pp": -0.4055522144752577,
+        "within_tolerance": true
+      },
+      {
+        "value": "titled",
+        "set_share": 0.6283090221501891,
+        "real_share": 0.5779007830762365,
+        "real_low": 0.5365183899028748,
+        "real_high": 0.6236895568863754,
+        "difference_pp": 5.040823907395264,
+        "within_tolerance": false
+      },
+      {
+        "value": "titleless_journal",
+        "set_share": 0.31753106428957323,
+        "real_share": 0.3664239109068689,
+        "real_low": 0.32480975195441747,
+        "real_high": 0.4072664116947715,
+        "difference_pp": -4.889284661729565,
+        "within_tolerance": true
+      }
+    ],
+    "identifier": [
+      {
+        "value": "arxiv",
+        "set_share": 0.37925445705024313,
+        "real_share": 0.14324902512248205,
+        "real_low": 0.10603676397457756,
+        "real_high": 0.19534086684111734,
+        "difference_pp": 23.600543192776108,
+        "within_tolerance": false
+      },
+      {
+        "value": "both",
+        "set_share": 0.06158833063209076,
+        "real_share": 0.012683780790360078,
+        "real_low": 0.003962195257986262,
+        "real_high": 0.02801604486706411,
+        "difference_pp": 4.890454984173068,
+        "within_tolerance": true
+      },
+      {
+        "value": "doi",
+        "set_share": 0.27201512695840085,
+        "real_share": 0.03914775914578812,
+        "real_low": 0.025941821448487536,
+        "real_high": 0.05500373088644195,
+        "difference_pp": 23.286736781261276,
+        "within_tolerance": false
+      },
+      {
+        "value": "none",
+        "set_share": 0.28660183684494867,
+        "real_share": 0.7891268019230838,
+        "real_low": 0.7357311135149799,
+        "real_high": 0.8313465582069506,
+        "difference_pp": -50.25249650781352,
+        "within_tolerance": false
+      },
+      {
+        "value": "url_only",
+        "set_share": 0.0005402485143165856,
+        "real_share": 0.01579263301828494,
+        "real_low": 0.01207346409145027,
+        "real_high": 0.020167832466638336,
+        "difference_pp": -1.5252384503968355,
+        "within_tolerance": true
+      }
+    ],
+    "rule_target": [
+      {
+        "value": "arxiv_preprint",
+        "set_share": 0.2779578606158833,
+        "real_share": 0.10053515524338237,
+        "real_low": 0.0689900932254136,
+        "real_high": 0.15075730808336604,
+        "difference_pp": 17.742270537250093,
+        "within_tolerance": false
+      },
+      {
+        "value": "book_chapter",
+        "set_share": 0.020394381415451107,
+        "real_share": 0.056009538288463376,
+        "real_low": 0.05087990867084947,
+        "real_high": 0.060968420237742994,
+        "difference_pp": -3.561515687301227,
+        "within_tolerance": true
+      },
+      {
+        "value": "conference",
+        "set_share": 0.06901674770394381,
+        "real_share": 0.08606685096800959,
+        "real_low": 0.07402274365834113,
+        "real_high": 0.09922538560847567,
+        "difference_pp": -1.705010326406578,
+        "within_tolerance": true
+      },
+      {
+        "value": "journal",
+        "set_share": 0.5856293895191789,
+        "real_share": 0.6549256080395853,
+        "real_low": 0.6113070187435407,
+        "real_high": 0.6916076643726388,
+        "difference_pp": -6.929621852040646,
+        "within_tolerance": false
+      },
+      {
+        "value": "no_venue",
+        "set_share": 0.027552674230145867,
+        "real_share": 0.072886525004671,
+        "real_low": 0.06414073326056213,
+        "real_high": 0.08374309042427597,
+        "difference_pp": -4.533385077452513,
+        "within_tolerance": true
+      },
+      {
+        "value": "report",
+        "set_share": 0.00337655321447866,
+        "real_share": 0.004955955719862299,
+        "real_low": 0.00402659054962049,
+        "real_high": 0.005927982261007704,
+        "difference_pp": -0.15794025053836389,
+        "within_tolerance": true
+      },
+      {
+        "value": "software_data_web",
+        "set_share": 0.01053484602917342,
+        "real_share": 0.014926899847583427,
+        "real_low": 0.011323358257133766,
+        "real_high": 0.019217197107586733,
+        "difference_pp": -0.43920538184100083,
+        "within_tolerance": true
+      },
+      {
+        "value": "thesis",
+        "set_share": 0.004321988114532685,
+        "real_share": 0.006934622399938024,
+        "real_low": 0.005854334031266259,
+        "real_high": 0.008144728693608692,
+        "difference_pp": -0.2612634285405339,
+        "within_tolerance": true
+      },
+      {
+        "value": "unpublished",
+        "set_share": 0.0012155591572123178,
+        "real_share": 0.0027588444885039962,
+        "real_low": 0.002205584615966156,
+        "real_high": 0.0033203356437024067,
+        "difference_pp": -0.15432853312916786,
+        "within_tolerance": true
+      }
+    ]
+  }
+}

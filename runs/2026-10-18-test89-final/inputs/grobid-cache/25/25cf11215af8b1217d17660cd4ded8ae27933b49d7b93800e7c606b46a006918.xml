@@ -1,0 +1,13 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Schulman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Vazirani</surname></persName>
+		</author>
+		<title level="m">Scalable NMR Quantum Computation</title>
+		<imprint/>
+	</monogr>
+	<note type="report_type">Eprint</note>
+</biblStruct>

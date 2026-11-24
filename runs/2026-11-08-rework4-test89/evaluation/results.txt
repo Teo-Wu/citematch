@@ -1,0 +1,6 @@
+| run | correct | wrong | pending | not linked | error | sum | strict | links | steps: decided per step |
+|---|---|---|---|---|---|---|---|---|---|
+| H1 full chain, Gemma | 75 | 4 | 0 | 10 | 0 | 89 | 68 | 79 | exact_title 72, title_bm25 4, biblio 3 |
+| H2 exact_title alone, Gemma | 70 | 2 | 0 | 17 | 0 | 89 | 64 | 72 |  |
+| H3 chain, GROBID | 72 | 2 | 0 | 15 | 0 | 89 | 65 | 74 | exact_title 67, title_bm25 4, biblio 3 |
+| H4 chain, Llama | 75 | 4 | 0 | 10 | 0 | 89 | 68 | 79 | exact_title 74, title_bm25 3, biblio 2 |

@@ -1,0 +1,24 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ankur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Oscar</forename><surname>Parikh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dipanjan</forename><surname>Täckström</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jakob</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Uszkoreit</surname></persName>
+		</author>
+		<title level="m">A decomposable attention model for natural language inference</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

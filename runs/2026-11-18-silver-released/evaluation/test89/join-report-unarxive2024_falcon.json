@@ -1,0 +1,19 @@
+{
+  "release": [
+    "2024"
+  ],
+  "layer": "unarxive2024_falcon",
+  "n_requested": 89,
+  "n_joined": 89,
+  "join_status": {
+    "found": 89,
+    "text_differs_whitespace_only": 0,
+    "text_differs": 0,
+    "key_missing": 0,
+    "paper_missing": 0
+  },
+  "n_linked": 0,
+  "n_not_linked": 89,
+  "n_not_linked_with_doi_or_arxiv_id": 0,
+  "mapping": {}
+}

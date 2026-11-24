@@ -1,0 +1,17 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Simulating the effects of quantum error-correction schemes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Niwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Matsumoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Imai</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>

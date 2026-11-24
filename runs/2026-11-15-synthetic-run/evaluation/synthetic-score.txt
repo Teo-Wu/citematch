@@ -1,0 +1,485 @@
+== arms
+  gemma.present.overall
+    group  n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    all  1006      787             787     62       157      0          78.2                 78.2                 84.4           92.7
+  gemma.present.type_bin
+    group                 n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|B0     45       41              41      4         0      0          91.1                 91.1                100.0           91.1
+    arxiv_preprint|B1     45       36              36      6         3      0          80.0                 80.0                 93.3           85.7
+    book_chapter|B0       38       34              34      3         1      0          89.5                 89.5                 97.4           91.9
+    book_chapter|B1       38       30              30      4         4      0          78.9                 78.9                 89.5           88.2
+    conference|B0         45       39              39      4         2      0          86.7                 86.7                 95.6           90.7
+    conference|B1         45       38              38      5         2      0          84.4                 84.4                 95.6           88.4
+    journal|B0            261      195             195      2        64      0          74.7                 74.7                 75.5           99.0
+    journal|B1            261      183             183      9        69      0          70.1                 70.1                 73.6           95.3
+    report|B0             38       28              28      7         3      0          73.7                 73.7                 92.1           80.0
+    report|B1             38       30              30      2         6      0          78.9                 78.9                 84.2           93.8
+    software_data_web|B0  38       29              29      7         2      0          76.3                 76.3                 94.7           80.6
+    software_data_web|B1  38       29              29      9         0      0          76.3                 76.3                100.0           76.3
+    thesis|B0             38       37              37      0         1      0          97.4                 97.4                 97.4          100.0
+    thesis|B1             38       38              38      0         0      0         100.0                100.0                100.0          100.0
+  gemma.present.step
+    group        n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio       99       99              99      0         0      0         100.0                100.0                100.0          100.0
+    exact_title  691      642             642     49         0      0          92.9                 92.9                100.0           92.9
+    none         157        0               0      0       157      0           0.0                  0.0                  0.0              -
+    title_bm25   59       46              46     13         0      0          78.0                 78.0                100.0           78.0
+  gemma.present.title
+    group     n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    no_title  256       99              99      0       157      0          38.7                 38.7                 38.7          100.0
+    title     750      688             688     62         0      0          91.7                 91.7                100.0           91.7
+  gemma.present.step_title
+    group              n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio|no_title    99       99              99      0         0      0         100.0                100.0                100.0          100.0
+    exact_title|title  691      642             642     49         0      0          92.9                 92.9                100.0           92.9
+    none|no_title      157        0               0      0       157      0           0.0                  0.0                  0.0              -
+    title_bm25|title   59       46              46     13         0      0          78.0                 78.0                100.0           78.0
+  gemma.present.type_title
+    group                       n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|no_title     3        0               0      0         3      0           0.0                  0.0                  0.0              -
+    arxiv_preprint|title        87       77              77     10         0      0          88.5                 88.5                100.0           88.5
+    book_chapter|no_title       5        0               0      0         5      0           0.0                  0.0                  0.0              -
+    book_chapter|title          71       64              64      7         0      0          90.1                 90.1                100.0           90.1
+    conference|no_title         5        1               1      0         4      0          20.0                 20.0                 20.0          100.0
+    conference|title            85       76              76      9         0      0          89.4                 89.4                100.0           89.4
+    journal|no_title            231       98              98      0       133      0          42.4                 42.4                 42.4          100.0
+    journal|title               291      280             280     11         0      0          96.2                 96.2                100.0           96.2
+    report|no_title             9        0               0      0         9      0           0.0                  0.0                  0.0              -
+    report|title                67       58              58      9         0      0          86.6                 86.6                100.0           86.6
+    software_data_web|no_title  2        0               0      0         2      0           0.0                  0.0                  0.0              -
+    software_data_web|title     74       58              58     16         0      0          78.4                 78.4                100.0           78.4
+    thesis|no_title             1        0               0      0         1      0           0.0                  0.0                  0.0              -
+    thesis|title                75       75              75      0         0      0         100.0                100.0                100.0          100.0
+  gemma.absent.overall
+    group  n  links  unlinked  error  link_rate_pct
+    all  994    749       245      0           75.4
+  gemma.absent.type_bin
+    group                 n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|B0     44     41         3      0           93.2
+    arxiv_preprint|B1     44     40         4      0           90.9
+    book_chapter|B0       37     35         2      0           94.6
+    book_chapter|B1       37     35         2      0           94.6
+    conference|B0         45     44         1      0           97.8
+    conference|B1         45     42         3      0           93.3
+    journal|B0            260    151       109      0           58.1
+    journal|B1            260    154       106      0           59.2
+    report|B0             37     34         3      0           91.9
+    report|B1             37     30         7      0           81.1
+    software_data_web|B0  37     36         1      0           97.3
+    software_data_web|B1  37     37         0      0          100.0
+    thesis|B0             37     35         2      0           94.6
+    thesis|B1             37     35         2      0           94.6
+  gemma.absent.step
+    group        n  links  unlinked  error  link_rate_pct
+    biblio       1      1         0      0          100.0
+    exact_title  3      3         0      0          100.0
+    none         245      0       245      0            0.0
+    title_bm25   745    745         0      0          100.0
+  gemma.absent.title
+    group     n  links  unlinked  error  link_rate_pct
+    no_title  245      1       244      0            0.4
+    title     749    748         1      0           99.9
+  gemma.absent.step_title
+    group              n  links  unlinked  error  link_rate_pct
+    biblio|no_title    1      1         0      0          100.0
+    exact_title|title  3      3         0      0          100.0
+    none|no_title      244      0       244      0            0.0
+    none|title         1      0         1      0            0.0
+    title_bm25|title   745    745         0      0          100.0
+  gemma.absent.type_title
+    group                    n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|no_title  7      0         7      0            0.0
+    arxiv_preprint|title     81     81         0      0          100.0
+    book_chapter|no_title    4      0         4      0            0.0
+    book_chapter|title       70     70         0      0          100.0
+    conference|no_title      4      0         4      0            0.0
+    conference|title         86     86         0      0          100.0
+    journal|no_title         216      1       215      0            0.5
+    journal|title            304    304         0      0          100.0
+    report|no_title          10      0        10      0            0.0
+    report|title             64     64         0      0          100.0
+    software_data_web|title  74     73         1      0           98.6
+    thesis|no_title          4      0         4      0            0.0
+    thesis|title             70     70         0      0          100.0
+  gemma.precision
+    group         n  links  correct  precision_pct
+    all_entries   2000   1598      787           49.2
+    present_only  1006    849      787           92.7
+  gemma.twins.version.overall.n: 296
+  gemma.twins.version.overall.both: 196
+  gemma.twins.version.overall.only_first: 51
+  gemma.twins.version.overall.only_second: 27
+  gemma.twins.version.overall.neither: 22
+  gemma.twins.version.overall.twin_accuracy_pct: 83.4
+  gemma.twins.version.overall.real_accuracy_pct: 75.3
+  gemma.twins.version.by_class
+    group              n  both  only_first  only_second  neither  twin_accuracy_pct  real_accuracy_pct
+    arxiv_preprint     27    18           4            1        4               81.5               70.4
+    book_chapter       21    12           4            2        3               76.2               66.7
+    conference         27    25           1            1        0               96.3               96.3
+    journal            154    83          39           20       12               79.2               66.9
+    report             23    19           1            1        2               87.0               87.0
+    software_data_web  22    21           1            0        0              100.0               95.5
+    thesis             22    18           1            2        1               86.4               90.9
+  gemma.twins.strict.overall.n: 296
+  gemma.twins.strict.overall.both: 195
+  gemma.twins.strict.overall.only_first: 51
+  gemma.twins.strict.overall.only_second: 26
+  gemma.twins.strict.overall.neither: 24
+  gemma.twins.strict.overall.twin_accuracy_pct: 83.1
+  gemma.twins.strict.overall.real_accuracy_pct: 74.7
+  gemma.twins.strict.by_class
+    group              n  both  only_first  only_second  neither  twin_accuracy_pct  real_accuracy_pct
+    arxiv_preprint     27    17           4            1        5               77.8               66.7
+    book_chapter       21    12           4            2        3               76.2               66.7
+    conference         27    25           1            1        0               96.3               96.3
+    journal            154    83          39           19       13               79.2               66.2
+    report             23    19           1            1        2               87.0               87.0
+    software_data_web  22    21           1            0        0              100.0               95.5
+    thesis             22    18           1            2        1               86.4               90.9
+  gemma.twins.excluded_pairs.n: 4
+  gemma.twins.excluded_pairs.entry_ids:
+    twin-0000#b0 / 2407.19742#d741fcfdf42c4e062b21df13db2986aed60836fe
+    twin-0006#b6 / 2207.12205#bb67fd9fea4990d1db42a66405b2fc572801ef9e
+    twin-0019#b7 / 2207.12205#ef4855121413d0b8f995a1d46c04e461a77f1653
+    twin-0028#b8 / 2112.04343#cb7b358121e7b47881b2998d65afed1b060d5461
+  llama.present.overall
+    group  n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    all  1006      758             758     94       154      0          75.3                 75.3                 84.7           89.0
+  llama.present.type_bin
+    group                 n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|B0     45       41              41      4         0      0          91.1                 91.1                100.0           91.1
+    arxiv_preprint|B1     45       35              35      7         3      0          77.8                 77.8                 93.3           83.3
+    book_chapter|B0       38       34              34      3         1      0          89.5                 89.5                 97.4           91.9
+    book_chapter|B1       38       30              30      4         4      0          78.9                 78.9                 89.5           88.2
+    conference|B0         45       39              39      4         2      0          86.7                 86.7                 95.6           90.7
+    conference|B1         45       38              38      5         2      0          84.4                 84.4                 95.6           88.4
+    journal|B0            261      181             181     15        65      0          69.3                 69.3                 75.1           92.3
+    journal|B1            261      171             171     24        66      0          65.5                 65.5                 74.7           87.7
+    report|B0             38       28              28      7         3      0          73.7                 73.7                 92.1           80.0
+    report|B1             38       30              30      4         4      0          78.9                 78.9                 89.5           88.2
+    software_data_web|B0  38       29              29      7         2      0          76.3                 76.3                 94.7           80.6
+    software_data_web|B1  38       27              27     10         1      0          71.1                 71.1                 97.4           73.0
+    thesis|B0             38       37              37      0         1      0          97.4                 97.4                 97.4          100.0
+    thesis|B1             38       38              38      0         0      0         100.0                100.0                100.0          100.0
+  llama.present.step
+    group        n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio       75       75              75      0         0      0         100.0                100.0                100.0          100.0
+    exact_title  706      638             638     68         0      0          90.4                 90.4                100.0           90.4
+    none         154        0               0      0       154      0           0.0                  0.0                  0.0              -
+    title_bm25   71       45              45     26         0      0          63.4                 63.4                100.0           63.4
+  llama.present.title
+    group     n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    no_title  229       75              75      0       154      0          32.8                 32.8                 32.8          100.0
+    title     777      683             683     94         0      0          87.9                 87.9                100.0           87.9
+  llama.present.step_title
+    group              n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio|no_title    75       75              75      0         0      0         100.0                100.0                100.0          100.0
+    exact_title|title  706      638             638     68         0      0          90.4                 90.4                100.0           90.4
+    none|no_title      154        0               0      0       154      0           0.0                  0.0                  0.0              -
+    title_bm25|title   71       45              45     26         0      0          63.4                 63.4                100.0           63.4
+  llama.present.type_title
+    group                       n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|no_title     3        0               0      0         3      0           0.0                  0.0                  0.0              -
+    arxiv_preprint|title        87       76              76     11         0      0          87.4                 87.4                100.0           87.4
+    book_chapter|no_title       5        0               0      0         5      0           0.0                  0.0                  0.0              -
+    book_chapter|title          71       64              64      7         0      0          90.1                 90.1                100.0           90.1
+    conference|no_title         5        1               1      0         4      0          20.0                 20.0                 20.0          100.0
+    conference|title            85       76              76      9         0      0          89.4                 89.4                100.0           89.4
+    journal|no_title            205       74              74      0       131      0          36.1                 36.1                 36.1          100.0
+    journal|title               317      278             278     39         0      0          87.7                 87.7                100.0           87.7
+    report|no_title             7        0               0      0         7      0           0.0                  0.0                  0.0              -
+    report|title                69       58              58     11         0      0          84.1                 84.1                100.0           84.1
+    software_data_web|no_title  3        0               0      0         3      0           0.0                  0.0                  0.0              -
+    software_data_web|title     73       56              56     17         0      0          76.7                 76.7                100.0           76.7
+    thesis|no_title             1        0               0      0         1      0           0.0                  0.0                  0.0              -
+    thesis|title                75       75              75      0         0      0         100.0                100.0                100.0          100.0
+  llama.absent.overall
+    group  n  links  unlinked  error  link_rate_pct
+    all  994    777       217      0           78.2
+  llama.absent.type_bin
+    group                 n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|B0     44     41         3      0           93.2
+    arxiv_preprint|B1     44     40         4      0           90.9
+    book_chapter|B0       37     35         2      0           94.6
+    book_chapter|B1       37     35         2      0           94.6
+    conference|B0         45     44         1      0           97.8
+    conference|B1         45     42         3      0           93.3
+    journal|B0            260    165        95      0           63.5
+    journal|B1            260    169        91      0           65.0
+    report|B0             37     35         2      0           94.6
+    report|B1             37     29         8      0           78.4
+    software_data_web|B0  37     35         2      0           94.6
+    software_data_web|B1  37     37         0      0          100.0
+    thesis|B0             37     35         2      0           94.6
+    thesis|B1             37     35         2      0           94.6
+  llama.absent.step
+    group        n  links  unlinked  error  link_rate_pct
+    biblio       1      1         0      0          100.0
+    exact_title  18     18         0      0          100.0
+    none         217      0       217      0            0.0
+    title_bm25   758    758         0      0          100.0
+  llama.absent.title
+    group     n  links  unlinked  error  link_rate_pct
+    no_title  215      1       214      0            0.5
+    title     779    776         3      0           99.6
+  llama.absent.step_title
+    group              n  links  unlinked  error  link_rate_pct
+    biblio|no_title    1      1         0      0          100.0
+    exact_title|title  18     18         0      0          100.0
+    none|no_title      214      0       214      0            0.0
+    none|title         3      0         3      0            0.0
+    title_bm25|title   758    758         0      0          100.0
+  llama.absent.type_title
+    group                    n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|no_title  7      0         7      0            0.0
+    arxiv_preprint|title     81     81         0      0          100.0
+    book_chapter|no_title    4      0         4      0            0.0
+    book_chapter|title       70     70         0      0          100.0
+    conference|no_title      4      0         4      0            0.0
+    conference|title         86     86         0      0          100.0
+    journal|no_title         186      1       185      0            0.5
+    journal|title            334    333         1      0           99.7
+    report|no_title          10      0        10      0            0.0
+    report|title             64     64         0      0          100.0
+    software_data_web|title  74     72         2      0           97.3
+    thesis|no_title          4      0         4      0            0.0
+    thesis|title             70     70         0      0          100.0
+  llama.precision
+    group         n  links  correct  precision_pct
+    all_entries   2000   1629      758           46.5
+    present_only  1006    852      758           89.0
+  grobid.present.overall
+    group  n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    all  1006      767             767     69       170      0          76.2                 76.2                 83.1           91.7
+  grobid.present.type_bin
+    group                 n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|B0     45       41              41      3         1      0          91.1                 91.1                 97.8           93.2
+    arxiv_preprint|B1     45       34              34      7         4      0          75.6                 75.6                 91.1           82.9
+    book_chapter|B0       38       33              33      3         2      0          86.8                 86.8                 94.7           91.7
+    book_chapter|B1       38       27              27      5         6      0          71.1                 71.1                 84.2           84.4
+    conference|B0         45       39              39      4         2      0          86.7                 86.7                 95.6           90.7
+    conference|B1         45       37              37      7         1      0          82.2                 82.2                 97.8           84.1
+    journal|B0            261      193             193      2        66      0          73.9                 73.9                 74.7           99.0
+    journal|B1            261      179             179     13        69      0          68.6                 68.6                 73.6           93.2
+    report|B0             38       26              26      7         5      0          68.4                 68.4                 86.8           78.8
+    report|B1             38       28              28      4         6      0          73.7                 73.7                 84.2           87.5
+    software_data_web|B0  38       28              28      6         4      0          73.7                 73.7                 89.5           82.4
+    software_data_web|B1  38       27              27      8         3      0          71.1                 71.1                 92.1           77.1
+    thesis|B0             38       37              37      0         1      0          97.4                 97.4                 97.4          100.0
+    thesis|B1             38       38              38      0         0      0         100.0                100.0                100.0          100.0
+  grobid.present.step
+    group        n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio       101      101             101      0         0      0         100.0                100.0                100.0          100.0
+    exact_title  628      583             583     45         0      0          92.8                 92.8                100.0           92.8
+    none         170        0               0      0       170      0           0.0                  0.0                  0.0              -
+    title_bm25   107       83              83     24         0      0          77.6                 77.6                100.0           77.6
+  grobid.present.title
+    group     n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    no_title  271      101             101      0       170      0          37.3                 37.3                 37.3          100.0
+    title     735      666             666     69         0      0          90.6                 90.6                100.0           90.6
+  grobid.present.step_title
+    group              n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    biblio|no_title    101      101             101      0         0      0         100.0                100.0                100.0          100.0
+    exact_title|title  628      583             583     45         0      0          92.8                 92.8                100.0           92.8
+    none|no_title      170        0               0      0       170      0           0.0                  0.0                  0.0              -
+    title_bm25|title   107       83              83     24         0      0          77.6                 77.6                100.0           77.6
+  grobid.present.type_title
+    group                       n  correct  correct_strict  wrong  unlinked  error  accuracy_pct  accuracy_strict_pct  resolution_rate_pct  precision_pct
+    arxiv_preprint|no_title     5        0               0      0         5      0           0.0                  0.0                  0.0              -
+    arxiv_preprint|title        85       75              75     10         0      0          88.2                 88.2                100.0           88.2
+    book_chapter|no_title       8        0               0      0         8      0           0.0                  0.0                  0.0              -
+    book_chapter|title          68       60              60      8         0      0          88.2                 88.2                100.0           88.2
+    conference|no_title         4        1               1      0         3      0          25.0                 25.0                 25.0          100.0
+    conference|title            86       75              75     11         0      0          87.2                 87.2                100.0           87.2
+    journal|no_title            235      100             100      0       135      0          42.6                 42.6                 42.6          100.0
+    journal|title               287      272             272     15         0      0          94.8                 94.8                100.0           94.8
+    report|no_title             11        0               0      0        11      0           0.0                  0.0                  0.0              -
+    report|title                65       54              54     11         0      0          83.1                 83.1                100.0           83.1
+    software_data_web|no_title  7        0               0      0         7      0           0.0                  0.0                  0.0              -
+    software_data_web|title     69       55              55     14         0      0          79.7                 79.7                100.0           79.7
+    thesis|no_title             1        0               0      0         1      0           0.0                  0.0                  0.0              -
+    thesis|title                75       75              75      0         0      0         100.0                100.0                100.0          100.0
+  grobid.absent.overall
+    group  n  links  unlinked  error  link_rate_pct
+    all  994    742       252      0           74.6
+  grobid.absent.type_bin
+    group                 n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|B0     44     41         3      0           93.2
+    arxiv_preprint|B1     44     40         4      0           90.9
+    book_chapter|B0       37     34         3      0           91.9
+    book_chapter|B1       37     33         4      0           89.2
+    conference|B0         45     44         1      0           97.8
+    conference|B1         45     42         3      0           93.3
+    journal|B0            260    150       110      0           57.7
+    journal|B1            260    156       104      0           60.0
+    report|B0             37     34         3      0           91.9
+    report|B1             37     28         9      0           75.7
+    software_data_web|B0  37     34         3      0           91.9
+    software_data_web|B1  37     36         1      0           97.3
+    thesis|B0             37     35         2      0           94.6
+    thesis|B1             37     35         2      0           94.6
+  grobid.absent.step
+    group        n  links  unlinked  error  link_rate_pct
+    biblio       1      1         0      0          100.0
+    exact_title  3      3         0      0          100.0
+    none         252      0       252      0            0.0
+    title_bm25   738    738         0      0          100.0
+  grobid.absent.title
+    group     n  links  unlinked  error  link_rate_pct
+    no_title  253      1       252      0            0.4
+    title     741    741         0      0          100.0
+  grobid.absent.step_title
+    group              n  links  unlinked  error  link_rate_pct
+    biblio|no_title    1      1         0      0          100.0
+    exact_title|title  3      3         0      0          100.0
+    none|no_title      252      0       252      0            0.0
+    title_bm25|title   738    738         0      0          100.0
+  grobid.absent.type_title
+    group                       n  links  unlinked  error  link_rate_pct
+    arxiv_preprint|no_title     7      0         7      0            0.0
+    arxiv_preprint|title        81     81         0      0          100.0
+    book_chapter|no_title       7      0         7      0            0.0
+    book_chapter|title          67     67         0      0          100.0
+    conference|no_title         4      0         4      0            0.0
+    conference|title            86     86         0      0          100.0
+    journal|no_title            215      1       214      0            0.5
+    journal|title               305    305         0      0          100.0
+    report|no_title             12      0        12      0            0.0
+    report|title                62     62         0      0          100.0
+    software_data_web|no_title  4      0         4      0            0.0
+    software_data_web|title     70     70         0      0          100.0
+    thesis|no_title             4      0         4      0            0.0
+    thesis|title                70     70         0      0          100.0
+  grobid.precision
+    group         n  links  correct  precision_pct
+    all_entries   2000   1578      767           48.6
+    present_only  1006    836      767           91.7
+
+== pairs
+  gemma vs llama.present_version.overall.n: 1006
+  gemma vs llama.present_version.overall.both: 755
+  gemma vs llama.present_version.overall.only_first: 32
+  gemma vs llama.present_version.overall.only_second: 3
+  gemma vs llama.present_version.overall.neither: 216
+  gemma vs llama.present_version.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    76           1            0       13
+    book_chapter       76    64           0            0       12
+    conference         90    77           0            0       13
+    journal            522   351          27            1      143
+    report             76    58           0            0       18
+    software_data_web  76    54           4            2       16
+    thesis             76    75           0            0        1
+  gemma vs llama.present_strict.overall.n: 1006
+  gemma vs llama.present_strict.overall.both: 755
+  gemma vs llama.present_strict.overall.only_first: 32
+  gemma vs llama.present_strict.overall.only_second: 3
+  gemma vs llama.present_strict.overall.neither: 216
+  gemma vs llama.present_strict.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    76           1            0       13
+    book_chapter       76    64           0            0       12
+    conference         90    77           0            0       13
+    journal            522   351          27            1      143
+    report             76    58           0            0       18
+    software_data_web  76    54           4            2       16
+    thesis             76    75           0            0        1
+  gemma vs llama.absent_links.overall.n: 994
+  gemma vs llama.absent_links.overall.both: 746
+  gemma vs llama.absent_links.overall.only_first: 3
+  gemma vs llama.absent_links.overall.only_second: 31
+  gemma vs llama.absent_links.overall.neither: 214
+  gemma vs llama.absent_links.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     88    81           0            0        7
+    book_chapter       74    70           0            0        4
+    conference         90    86           0            0        4
+    journal            520   305           0           29      186
+    report             74    62           2            2        8
+    software_data_web  74    72           1            0        1
+    thesis             74    70           0            0        4
+  gemma vs grobid.present_version.overall.n: 1006
+  gemma vs grobid.present_version.overall.both: 761
+  gemma vs grobid.present_version.overall.only_first: 26
+  gemma vs grobid.present_version.overall.only_second: 6
+  gemma vs grobid.present_version.overall.neither: 213
+  gemma vs grobid.present_version.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    75           2            0       13
+    book_chapter       76    60           4            0       12
+    conference         90    75           2            1       12
+    journal            522   370           8            2      142
+    report             76    54           4            0       18
+    software_data_web  76    52           6            3       15
+    thesis             76    75           0            0        1
+  gemma vs grobid.present_strict.overall.n: 1006
+  gemma vs grobid.present_strict.overall.both: 761
+  gemma vs grobid.present_strict.overall.only_first: 26
+  gemma vs grobid.present_strict.overall.only_second: 6
+  gemma vs grobid.present_strict.overall.neither: 213
+  gemma vs grobid.present_strict.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    75           2            0       13
+    book_chapter       76    60           4            0       12
+    conference         90    75           2            1       12
+    journal            522   370           8            2      142
+    report             76    54           4            0       18
+    software_data_web  76    52           6            3       15
+    thesis             76    75           0            0        1
+  gemma vs grobid.absent_links.overall.n: 994
+  gemma vs grobid.absent_links.overall.both: 738
+  gemma vs grobid.absent_links.overall.only_first: 11
+  gemma vs grobid.absent_links.overall.only_second: 4
+  gemma vs grobid.absent_links.overall.neither: 241
+  gemma vs grobid.absent_links.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     88    81           0            0        7
+    book_chapter       74    67           3            0        4
+    conference         90    86           0            0        4
+    journal            520   302           3            4      211
+    report             74    62           2            0       10
+    software_data_web  74    70           3            0        1
+    thesis             74    70           0            0        4
+  llama vs grobid.present_version.overall.n: 1006
+  llama vs grobid.present_version.overall.both: 736
+  llama vs grobid.present_version.overall.only_first: 22
+  llama vs grobid.present_version.overall.only_second: 31
+  llama vs grobid.present_version.overall.neither: 217
+  llama vs grobid.present_version.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    74           2            1       13
+    book_chapter       76    60           4            0       12
+    conference         90    75           2            1       12
+    journal            522   347           5           25      145
+    report             76    54           4            0       18
+    software_data_web  76    51           5            4       16
+    thesis             76    75           0            0        1
+  llama vs grobid.present_strict.overall.n: 1006
+  llama vs grobid.present_strict.overall.both: 736
+  llama vs grobid.present_strict.overall.only_first: 22
+  llama vs grobid.present_strict.overall.only_second: 31
+  llama vs grobid.present_strict.overall.neither: 217
+  llama vs grobid.present_strict.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     90    74           2            1       13
+    book_chapter       76    60           4            0       12
+    conference         90    75           2            1       12
+    journal            522   347           5           25      145
+    report             76    54           4            0       18
+    software_data_web  76    51           5            4       16
+    thesis             76    75           0            0        1
+  llama vs grobid.absent_links.overall.n: 994
+  llama vs grobid.absent_links.overall.both: 738
+  llama vs grobid.absent_links.overall.only_first: 39
+  llama vs grobid.absent_links.overall.only_second: 4
+  llama vs grobid.absent_links.overall.neither: 213
+  llama vs grobid.absent_links.by_type
+    group              n  both  only_first  only_second  neither
+    arxiv_preprint     88    81           0            0        7
+    book_chapter       74    67           3            0        4
+    conference         90    86           0            0        4
+    journal            520   303          31            3      183
+    report             74    62           2            0       10
+    software_data_web  74    69           3            1        1
+    thesis             74    70           0            0        4

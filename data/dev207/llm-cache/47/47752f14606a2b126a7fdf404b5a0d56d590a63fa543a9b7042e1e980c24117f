@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"CQR-SQL: Conversational Question Reformulation Enhanced Context-Dependent Text-to-SQL Parsers\", \"authors\": [\"Xiao\", \"D. Chai\", \"L. Zhang\", \"Q. Yan\", \"Z. Li\", \"Z. Cao\", \"Y. Cao\"], \"venue\": null, \"year\": 2022}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

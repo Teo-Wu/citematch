@@ -1,0 +1,15 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Learning when to attend for neural machine translation</title>
+		<author>
+			<persName><forename type="first">Junhui</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Muhua</forename><surname>Zhu</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

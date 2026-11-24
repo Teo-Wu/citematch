@@ -1,0 +1,24 @@
+{"kind": "step", "step": "title_bm25", "seconds": 86.42042274999767, "entries_in": 23, "ok": 18, "no_match": 5, "error": 0}
+{"kind": "entry", "entry_id": "cond-mat/0307164#cd849a7e6f113dd76caec00449b289f81b5b4019", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ex/0308017#7d2f20f2e4ead21b13116eec51568a280894d33d", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0305329#2d2c70bbd4149d453f06b5196f42b3d4220b565e", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#7f24157b32b27c4f649d3c5a88026c767f26039f", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#9a7c6fae23b1ae924fd68a615924633eec552bd6", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#9f1a85085b720f74be62d55e8281fba46eff7bbf", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#bd339492ea9b4d7bdfbaafdab210ad0353cc2762", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#f8e4b53566e8349da49709b6cb16ba98b99c3a87", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-ph/0305329#fa6867b688405cafd08b2c2e0309af421a34db13", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#02723a50bde3105b43fb800004b17b3c159a497f", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#2a8af59468d92d5036006cf82e29454b472625d6", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#3a8643a2a037af84b8596f00d8028dbaf78c743c", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#3fb7ea9acad7cc6ceea7615e42187f722eeea6ed", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#6fccb3a095a453f87a71dc01a0c58a3384d0e87b", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#83b7e156b264e77584a5929dd60a1b2f27a61b88", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#8d8dd624c9cc48dfa86dc94055d774f0adbf6828", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#97e087c682716d95aa4b0bd58b0fd18407ebf19d", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#a240ed94ecb5e933629f89045d2840c11f8c7c27", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#cbda2b6ed12d48c67c1efba1c9c163559bd2600c", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "hep-th/0303152#d76f18e2d27e23c2a4237bad07511f17c0e43097", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "nucl-th/0307075#16975129e93748a274f395df60db00e503cca0e8", "decided_by": null}
+{"kind": "entry", "entry_id": "nucl-th/0307075#8d05bf512981159c8fedf968de4df173246aa076", "decided_by": null}
+{"kind": "entry", "entry_id": "nucl-th/0307075#91ce338daaa088837234e08a9640c439b2108699", "decided_by": null}

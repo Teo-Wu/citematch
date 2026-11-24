@@ -1,0 +1,15 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Pedro</forename><surname>Lemos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alex</forename><surname>Torzewski</surname></persName>
+		</author>
+		<title level="m">Bounds on the number of rational points of curves in families</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

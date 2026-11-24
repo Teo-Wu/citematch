@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"A decomposable attention model for natural language inference\",\n  \"authors\": [\n    \"Ankur P Parikh\",\n    \"Oscar Täckström\",\n    \"Dipanjan Das\",\n    \"Jakob Uszkoreit\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

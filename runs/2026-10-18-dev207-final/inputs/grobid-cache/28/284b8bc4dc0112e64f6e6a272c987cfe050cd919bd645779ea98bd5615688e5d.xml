@@ -1,0 +1,20 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Gill</surname></persName>
+		</author>
+		<title level="m">Quantum Probability and Infinite Dimensional Analysis: From Foundations to Applications</title>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Schürmann</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">U</forename><surname>Franz</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Singapore</addrLine></address></meeting>
+		<imprint>
+			<publisher>World Scientific</publisher>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+	<note>to appear in in press</note>
+</biblStruct>

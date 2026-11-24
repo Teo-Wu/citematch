@@ -1,0 +1,17 @@
+# citematch config for the dev207 Gemma-4-26B-A4B extraction.
+# The same subset fixture as config.openalex-subset.yaml, but the extraction step
+# calls the Gemma model on the ScaDS.AI gateway instead of reading the
+# Llama-3.3-70B cache.
+# Replace <root> with the absolute path of the data directory.
+in_dir: <root>/dev207/in
+out_dir: <root>/dev207/out/gemma/title_bm25   # override per mode: --config mode=bm25 out_dir=<root>/dev207/out/gemma/bm25
+openalex: <root>/dev207/corpus/works.jsonl
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it    # exact string, part of the cache key
+  cache_dir: <root>/dev207/llm-cache  # shared with the Llama answers; keys differ by model
+  endpoint: https://llm.scads.ai/v1   # ScaDS.AI gateway; any OpenAI-compatible endpoint works
+top_k: 50
+use_resolve_ids: false    # the benchmark masks identifiers
+max_error_ratio: 0.05     # a live run needs SCADS_API_KEY and tolerates a few failures
+log_level: info

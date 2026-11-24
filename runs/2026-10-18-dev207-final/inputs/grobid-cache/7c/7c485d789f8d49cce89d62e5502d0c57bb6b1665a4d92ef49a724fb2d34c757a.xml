@@ -1,0 +1,24 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Metodi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Thaker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Cross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">T</forename><surname>Chong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">L</forename><surname>Chuang</surname></persName>
+		</author>
+		<title level="m">2005 International Symposium of Microarchitecture (MICRO-38)</title>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note>arXive e-print</note>
+</biblStruct>

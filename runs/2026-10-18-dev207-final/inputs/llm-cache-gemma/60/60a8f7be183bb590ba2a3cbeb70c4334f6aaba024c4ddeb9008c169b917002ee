@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Most quantum states are too entangled to be useful as computational resources\",\n  \"authors\": [\n    \"D. Gross\",\n    \"S. T. Flammia\",\n    \"J. Eisert\"\n  ],\n  \"venue\": \"Phys. Rev. Lett.\",\n  \"year\": 2009\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

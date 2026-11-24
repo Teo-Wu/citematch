@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Incorporating copying mechanism in sequence-to-sequence learning\", \"authors\": [\"Jiatao Gu\", \"Zhengdong Lu\", \"Hang Li\", \"Victor OK Li\"], \"venue\": \"arXiv preprint\", \"year\": 2016}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

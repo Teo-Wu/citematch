@@ -1,0 +1,200 @@
+{"entry_id": "synth-0086#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b2", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b3", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b5", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0086#b9", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b1", "status": "ok", "candidates": [{"work": {"work_id": "W3215454356", "title": "Vliegende Hollanders in Bloomington", "authors": ["F. Neumann"], "venue": "Bestuurskundige Berichten", "year": 1987, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 0, "volume": "2", "first_page": "10", "last_page": "11", "issn_l": null}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b6", "status": "ok", "candidates": [{"work": {"work_id": "W2047664900", "title": "A three-dimensional ray-tracing code dedicated to x-ray laser amplification simulation", "authors": ["Mauro Temporal", "S. Jacquemot", "Laurence Bonnet", "Alain Decoster"], "venue": "Physics of Plasmas", "year": 2001, "doi": "10.1063/1.1353187", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 7, "volume": "8", "first_page": "1363", "last_page": "1370", "issn_l": "1070-664X"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b7", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0087#b8", "status": "ok", "candidates": [{"work": {"work_id": "W4414272536", "title": "The effect of plasma expansion on the dispersion properties of MHD waves", "authors": ["Sebastián Ignacio Saldivia", "Felipe A. Asenjo", "Pablo S. Moya"], "venue": "Physica Scripta", "year": 2025, "doi": "10.1088/1402-4896/ae0844", "arxiv_id": "2506.08248", "pubmed_id": null, "pmc_id": null, "cited_by_count": 0, "volume": "100", "first_page": "095610", "last_page": "095610", "issn_l": "0031-8949"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0087#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b1", "status": "ok", "candidates": [{"work": {"work_id": "W2047326991", "title": "Experimental study of the ultrasound attenuation in chemical reactors", "authors": ["Mehrez Romdhane", "A. Gadri", "François Contamine", "C. Gourdon", "Gilbert Casamatta"], "venue": "Ultrasonics Sonochemistry", "year": 1997, "doi": "10.1016/s1350-4177(97)00002-3", "arxiv_id": null, "pubmed_id": "11232780", "pmc_id": null, "cited_by_count": 56, "volume": "4", "first_page": "235", "last_page": "243", "issn_l": "1350-4177"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0088#b2", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0088#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b0", "status": "ok", "candidates": [{"work": {"work_id": "W4382938868", "title": "Quantum-information theory of magnetic field influence on circular dots with different boundary conditions", "authors": ["H. Shafeekali", "O. Olendski"], "venue": "Physica Scripta", "year": 2023, "doi": "10.1088/1402-4896/ace2f3", "arxiv_id": "2306.16114", "pubmed_id": null, "pmc_id": null, "cited_by_count": 10, "volume": "98", "first_page": "085107", "last_page": "085107", "issn_l": "0031-8949"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0089#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b4", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b5", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b7", "status": "ok", "candidates": [{"work": {"work_id": "W2609151119", "title": "Sur quelques propriétés optiques des milieux troubles", "authors": ["Charles Chéneveau", "René Audubert"], "venue": "Annales de Physique", "year": 1920, "doi": "10.1051/anphys/192009130134", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 4, "volume": "9", "first_page": "134", "last_page": "161", "issn_l": "0003-4169"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0089#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0089#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b2", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b3", "status": "ok", "candidates": [{"work": {"work_id": "W2726533420", "title": "Sub-nanosecond ground-to-space clock synchronization for nanosatellites using pulsed optical links", "authors": ["Jeremy Anderson", "Nathan S. Barnwell", "María Cristina Carrasquilla", "Jonathan Chavez", "Olivia Formoso", "Asia Nelson", "Tyler Noel", "Seth Nydam", "Jessie Pease", "Frank Pistella", "Tyler Ritz", "Steven Roberts", "Paul C. Serra", "Evan Waxman", "John Conklin", "Watson Attai", "John Hanson", "Anh N. Nguyen", "Ken Oyadomari", "Cedric Priscal", "Jan Stupl", "Jasper Wolf", "Belgacem A. Jaroux"], "venue": "Advances in Space Research", "year": 2017, "doi": "10.1016/j.asr.2017.06.032", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 8, "volume": "62", "first_page": "3475", "last_page": "3490", "issn_l": "0273-1177"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0090#b4", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b5", "status": "ok", "candidates": [{"work": {"work_id": "W4388984282", "title": "Bézier-Bernstein-Schurer type operators", "authors": ["Arun Kajla", "Sahil", "Priya Sehrawat"], "venue": "General Mathematics", "year": 2022, "doi": "10.2478/gm-2022-0015", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "30", "first_page": "51", "last_page": "61", "issn_l": "1221-5023"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0090#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b7", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0090#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b0", "status": "ok", "candidates": [{"work": {"work_id": "W3081053520", "title": "Parallel computation of time-varying convolution", "authors": ["Victor Lazzarini"], "venue": "Journal of New Music Research", "year": 2020, "doi": "10.1080/09298215.2020.1810280", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 2, "volume": "49", "first_page": "403", "last_page": "415", "issn_l": "0929-8215"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0091#b1", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b2", "status": "ok", "candidates": [{"work": {"work_id": "W2019620090", "title": "The Luminosity Function of E-SO Galaxies in Rich Clusters", "authors": ["E. C. Krupp"], "venue": "Publications of the Astronomical Society of the Pacific", "year": 1974, "doi": "10.1086/129619", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 8, "volume": "86", "first_page": "385", "last_page": "385", "issn_l": "0004-6280"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0091#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b4", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b8", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0091#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b1", "status": "ok", "candidates": [{"work": {"work_id": "W1983296510", "title": "On surface direct photoneutrons", "authors": ["Antonella Agodi", "E.G. Eberle", "L. Sertorio"], "venue": "Il Nuovo Cimento", "year": 1959, "doi": "10.1007/bf02725136", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 3, "volume": "13", "first_page": "1279", "last_page": "1281", "issn_l": "0029-6341"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0092#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b5", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b6", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b8", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0092#b9", "status": "ok", "candidates": [{"work": {"work_id": "W2084332980", "title": "Spatial coupling of autonomous kinetic oscillations in the catalytic CO oxidation on Pt(110)", "authors": ["Ronald Imbihl", "Spyridon Ladas", "G. Ertl"], "venue": "Surface Science", "year": 1989, "doi": "10.1016/0039-6028(89)90260-4", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 22, "volume": "215", "first_page": "L307", "last_page": "L315", "issn_l": "0039-6028"}, "score": 1.0}, {"work": {"work_id": "W3023245819", "title": "Spatial coupling of autonomous kinetic oscillations in the catalytic CO oxidation on Pt(110)", "authors": ["Ronald Imbihl", "Spyridon Ladas", "G. Ertl"], "venue": "Surface Science Letters", "year": 1989, "doi": "10.1016/0167-2584(89)90519-7", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 0, "volume": "215", "first_page": "L307", "last_page": "L315", "issn_l": "0167-2584"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b0", "status": "ok", "candidates": [{"work": {"work_id": "W2900723115", "title": "Dose response and stability of water equivalent PRESAGE ® dosimeters for synchrotron radiation therapy dosimetry", "authors": ["Frank Matthew Gagliardi", "Rick D. Franich", "Moshi Geso"], "venue": "Physics in Medicine and Biology", "year": 2018, "doi": "10.1088/1361-6560/aaf1f5", "arxiv_id": null, "pubmed_id": "30520415", "pmc_id": null, "cited_by_count": 5, "volume": "63", "first_page": "235027", "last_page": "235027", "issn_l": "0031-9155"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b3", "status": "ok", "candidates": [{"work": {"work_id": "W4409857173", "title": "RECONSTRUCTING THE ANTIKYTHERA MECHANISM’S CENTRAL FRONT DIAL PARTS – DIVISION AND PLACEMENT OF THE ZODIAC DIAL RING", "authors": ["Aristeidis G. Voulgaris", "Christophoros Mouratidis", "Andreas Vossinakis"], "venue": "Journal of Astronomical History and Heritage", "year": 2025, "doi": "10.3724/sp.j.140-2807.2025.01.15", "arxiv_id": "2505.08484", "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "28", "first_page": "257", "last_page": "279", "issn_l": "1440-2807"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0093#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0093#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b0", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b1", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0094#b8", "status": "ok", "candidates": [{"work": {"work_id": "W4387404507", "title": "Analysis of the shape of multiplicity distributions of prompt neutrons emitted in spontaneous fission", "authors": ["R. S. Mukhin", "Andrey V. Isaev", "A. V. Andreev", "Maxim L. Chelnokov", "Victor I. Chepigin", "H. M. Devaraja", "B. Gall", "Karl Hauschild", "I. N. Izosimov", "А. А. Кузнецова", "Araceli Lopez-Martens", "O. N. Malyshev", "A. G. Popeko", "Yu. A. Popov", "A. Rahmatinejad", "Bekzat Sailaubekov", "T. M. Shneidman", "Evgeny A. Sokol", "A. I. Svirikhin", "M. S. Tezekbayeva", "Alexander V. Yeremin"], "venue": "Journal of Radioanalytical and Nuclear Chemistry", "year": 2023, "doi": "10.1007/s10967-023-09164-0", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 4, "volume": "333", "first_page": "1559", "last_page": "1564", "issn_l": "0236-5731"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0094#b9", "status": "ok", "candidates": [{"work": {"work_id": "W113550720", "title": "(e, e′), (γ, π+ and (π−, γ) on12C and13C", "authors": ["R.A. Eramzhyan", "M. Gmitro", "SABIT S. KAMALOV", "T.D. Kaipov", "H.R. Kissener", "Oswald Richter"], "venue": "Czechoslovak Journal of Physics", "year": 1991, "doi": "10.1007/bf01598988", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 4, "volume": "41", "first_page": "1113", "last_page": "1130", "issn_l": "0011-4626"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0095#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b4", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b6", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0095#b9", "status": "ok", "candidates": [{"work": {"work_id": "W1993209974", "title": "Origami chip-on-sensor design: progress and new developments", "authors": ["C. Irmler", "T. Bergauer", "A. Frankenberger", "M. Friedl", "I. Gfall", "A. Ishikawa", "Rao D. Kameswara", "E. Kato", "Gagan Bihari Mohanty", "K. Negishi", "Y. Onuki", "Noritaka Shimizu", "Toru Tsuboyama", "M. Valentan"], "venue": "Journal of Instrumentation", "year": 2013, "doi": "10.1088/1748-0221/8/01/c01014", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 11, "volume": "8", "first_page": "C01014", "last_page": "C01014", "issn_l": "1748-0221"}, "score": 1.0}, {"work": {"work_id": "W7208088725", "title": "Origami chip-on-sensor design: progress and new developments", "authors": ["C.Irmler", "T.Bergauer", "A. Frankenberger", "M.Friedl", "I. Gfall", "A.Ishikawa", "R.Kameswara", "E.Kato", "G.B. Mohanty", "K.Negishi", "Y. Onuki", "N.Shimizu", "Toru TSUBOYAMA", "M. Valentan"], "venue": null, "year": 2013, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 0, "volume": "8", "first_page": "C01014", "last_page": null, "issn_l": null}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0096#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b1", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b4", "status": "ok", "candidates": [{"work": {"work_id": "W4308484203", "title": "One-shot detection limits of time-alignment two-photon illumination radar", "authors": ["Wen-Long Gao", "Luping Xu", "Hua Zhang", "Bo Yan", "Peng-Xian Li", "Guiting Hu"], "venue": "Chinese Physics B", "year": 2022, "doi": "10.1088/1674-1056/ac9fc3", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 3, "volume": "32", "first_page": "050304", "last_page": "050304", "issn_l": "1674-1056"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0096#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b6", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b7", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0096#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b1", "status": "ok", "candidates": [{"work": {"work_id": "W4416410649", "title": "Observing network dynamics through sentinel nodes", "authors": ["Neil G. MacLaren", "Baruch Barzel", "Naoki Masuda"], "venue": "Nature Communications", "year": 2025, "doi": "10.1038/s41467-025-64975-x", "arxiv_id": "2408.00045", "pubmed_id": "41266296", "pmc_id": null, "cited_by_count": 4, "volume": "16", "first_page": "10211", "last_page": "10211", "issn_l": "2041-1723"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0097#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b3", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b5", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0097#b9", "status": "ok", "candidates": [{"work": {"work_id": "W3215419472", "title": "Ga 2 O 3 –Li 3 VO 4 /NC nanofibers toward superb high-capacity and high-rate Li-ion storage", "authors": ["Daobo Li", "Zhen Ya Xu", "Dongmei Zhang", "Cunyuan Pei", "Tao Li", "Ting Xiao", "Shibing Ni"], "venue": "New Journal of Chemistry", "year": 2021, "doi": "10.1039/d1nj04821j", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 16, "volume": "46", "first_page": "1025", "last_page": "1033", "issn_l": "0398-9836"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b1", "status": "ok", "candidates": [{"work": {"work_id": "W4402043389", "title": "A Benchmark Study of Deep-RL Methods for Maximum Coverage Problems over Graphs", "authors": ["Zhicheng Liang", "Yang Yu", "Xiangyu Ke", "Xiaokui Xiao", "Yunjun Gao"], "venue": "Proceedings of the VLDB Endowment", "year": 2024, "doi": "10.14778/3681954.3682029", "arxiv_id": "2406.14697", "pubmed_id": null, "pmc_id": null, "cited_by_count": 8, "volume": "17", "first_page": "3666", "last_page": "3679", "issn_l": "2150-8097"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b2", "status": "ok", "candidates": [{"work": {"work_id": "W3054824219", "title": "Low-temperature growth of high-quality a-plane GaN epitaxial films on lattice-matched LaAlO3 substrates", "authors": ["Jinghan Liang", "Yuhui Yang", "Deqi Kong", "Zhibang Song", "Wenliang Wang", "Guoqiang Li"], "venue": "Vacuum", "year": 2020, "doi": "10.1016/j.vacuum.2020.109687", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 12, "volume": "182", "first_page": "109687", "last_page": "109687", "issn_l": "0042-207X"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0098#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0098#b9", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b4", "status": "ok", "candidates": [{"work": {"work_id": "W4385880188", "title": "Modulate scattered light field with Point Guard Algorithm", "authors": ["Meigang Duan", "Ying Zhao", "Zuogang Yang", "Xin Deng", "Haolan Huangfu", "Haoyi Zuo", "Zhensheng Li", "Dequan Wang"], "venue": "Optics Communications", "year": 2023, "doi": "10.1016/j.optcom.2023.129832", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5, "volume": "548", "first_page": "129832", "last_page": "129832", "issn_l": "0030-4018"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0099#b5", "status": "ok", "candidates": [{"work": {"work_id": "W1982595118", "title": "Analysis of small pre–flare activity from radio observations at 755 MHz and 612 MHz", "authors": ["Y. A. Averyanikhina", "M. Paupere", "M. Eliass", "G. Ozólinš"], "venue": "Astronomische Nachrichten", "year": 1990, "doi": "10.1002/asna.2113110612", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "311", "first_page": "367", "last_page": "369", "issn_l": "0004-6337"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0099#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0099#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b1", "status": "ok", "candidates": [{"work": {"work_id": "W2996193042", "title": "Note on the Use of Type-I Supernovae as Cosmic Clocks", "authors": ["P. Teerikorpi"], "venue": "Advances in Computing and Communications", "year": 1981, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "10", "first_page": "21", "last_page": null, "issn_l": null}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b2", "status": "ok", "candidates": [{"work": {"work_id": "W2751472910", "title": "Higher-Order Total Variation Classes on Grids: Minimax Theory and Trend Filtering Methods.", "authors": ["Veeranjaneyulu Sadhanala", "Yu-Xiang Wang", "James Sharpnack", "Ryan J. Tibshirani"], "venue": "neural information processing systems", "year": 2017, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 12, "volume": "30", "first_page": "5800", "last_page": "5810", "issn_l": "1049-5258"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b3", "status": "ok", "candidates": [{"work": {"work_id": "W2074108789", "title": "Minimization of errors in ellipsometric measurements", "authors": ["H. Reisinger"], "venue": "Solid-State Electronics", "year": 1992, "doi": "10.1016/0038-1101(92)90237-7", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 12, "volume": "35", "first_page": "333", "last_page": "344", "issn_l": "0038-1101"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0100#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b7", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0100#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b2", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b4", "status": "ok", "candidates": [{"work": {"work_id": "W2024524582", "title": "Evidence for Emergent Chemical Bonding in Au+−Rg Complexes (Rg = Ne, Ar, Kr, and Xe)", "authors": ["William H. Breckenridge", "Victoria L. Ayles", "Timothy G. Wright"], "venue": "The Journal of Physical Chemistry A", "year": 2008, "doi": "10.1021/jp711886a", "arxiv_id": null, "pubmed_id": "18402482", "pmc_id": null, "cited_by_count": 56, "volume": "112", "first_page": "4209", "last_page": "4214", "issn_l": "1089-5639"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0101#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0101#b8", "status": "ok", "candidates": [{"work": {"work_id": "W2060950315", "title": "Prime ideals in the lattice of additive induced-hereditary graph properties", "authors": ["Amelie Berger", "Peter Mihók"], "venue": "Discussiones Mathematicae Graph Theory", "year": 2003, "doi": "10.7151/dmgt.1189", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "23", "first_page": "117", "last_page": "117", "issn_l": "1234-3099"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0101#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b1", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0102#b9", "status": "ok", "candidates": [{"work": {"work_id": "W4400482256", "title": "Longitudinal-twist wave converter based on chiral metamaterials", "authors": ["Brahim Lemkalli", "Muamer Kadic", "Youssef El Badri", "Sébastien R. L. Guenneau", "A. Mir", "Younes Achaoui"], "venue": "New Journal of Physics", "year": 2024, "doi": "10.1088/1367-2630/ad617b", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 12, "volume": "26", "first_page": "073026", "last_page": "073026", "issn_l": "1367-2630"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0103#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b1", "status": "ok", "candidates": [{"work": {"work_id": "W1999616908", "title": "Manipulating Higher Partial-Wave Atom-Atom Interactions by Strong Photoassociative Coupling", "authors": ["Bimalendu Deb", "Jisha Hazra"], "venue": "Physical Review Letters", "year": 2009, "doi": "10.1103/physrevlett.103.023201", "arxiv_id": "0903.1485", "pubmed_id": "19659201", "pmc_id": null, "cited_by_count": 21, "volume": "103", "first_page": "023201", "last_page": "023201", "issn_l": "0031-9007"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0103#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b4", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b5", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0103#b9", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b0", "status": "ok", "candidates": [{"work": {"work_id": "W2023611103", "title": "A Stochastic Model for the Link Analysis of the Web", "authors": ["Paola Favati", "G. Lotti", "O. Menchi", "Francesco Romani"], "venue": "Internet Mathematics", "year": 2006, "doi": "10.1080/15427951.2006.10129132", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": "3", "first_page": "509", "last_page": "531", "issn_l": "1542-7951"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b4", "status": "ok", "candidates": [{"work": {"work_id": "W2791816219", "title": "Prandtl-number Effects in High-Rayleigh-number Spherical Convection", "authors": ["Ryan J. Orvedahl", "Michael A. Calkins", "Nicholas A. Featherstone", "Bradley W. Hindman"], "venue": "The Astrophysical Journal", "year": 2018, "doi": "10.3847/1538-4357/aaaeb5", "arxiv_id": "1803.07035", "pubmed_id": null, "pmc_id": null, "cited_by_count": 10, "volume": "856", "first_page": "13", "last_page": "13", "issn_l": "0004-637X"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b5", "status": "ok", "candidates": [{"work": {"work_id": "W2011486288", "title": "An endogenous multiple scattering method for the calculation of the elastic scattering cross sections of electron shape resonances in polyatomic molecu", "authors": ["John E. Bloor", "R.E. Sherrod", "Frederick A. Grimm"], "venue": "Chemical Physics Letters", "year": 1981, "doi": "10.1016/0009-2614(81)80031-0", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 9, "volume": "78", "first_page": "351", "last_page": "356", "issn_l": "0009-2614"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0104#b6", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b7", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b8", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0104#b9", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b0", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b1", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b2", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b3", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b4", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b5", "status": "ok", "candidates": [{"work": {"work_id": "W2065071468", "title": "STATISTICAL SYSTEMS OF PARTICLES IN THE EXPANDING UNIVERSE", "authors": ["C. Gilbert"], "venue": "The Quarterly Journal of Mathematics", "year": 1952, "doi": "10.1093/qmath/3.1.161", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 13, "volume": "3", "first_page": "161", "last_page": "170", "issn_l": "0033-5606"}, "score": 1.0}], "error": null}
+{"entry_id": "synth-0105#b6", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b7", "status": "ok", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b8", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "synth-0105#b9", "status": "skipped", "candidates": [], "error": null}

@@ -1,0 +1,36 @@
+{
+  "n": 207,
+  "n_ok": 166,
+  "n_no_match": 41,
+  "n_error": 0,
+  "n_missing": 0,
+  "accuracy_version_aware": {
+    "value": 0.7632850241545893,
+    "low": 0.7009124034133886,
+    "high": 0.8160637198295114
+  },
+  "accuracy_strict": {
+    "value": 0.6811594202898551,
+    "low": 0.6148677882556947,
+    "high": 0.7408497277371265
+  },
+  "n_entries": 207,
+  "labels_sha256": "6f2fe1f4e784b97dcd489d32bb196e27738737a0d4a5302164da42ea43c39a7a",
+  "classes_sha256": "974cbbea5ff1b73c7c8e8d5b5277347106a7ab2548a3190e52ebf6ca0318e3cc",
+  "buckets_sha256": "d4316f54b1e56292f7b190b67bd5e29866e52b270c8e743a91771094d172aaa3",
+  "entries_sha256": {
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2005/dev207/entries.jsonl": "21f784e2a01b8a642d4a84492389ad1d6292f01419cd7c01a42bae2ef2d3c828",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2012/dev207/entries.jsonl": "fc941753a8f0bc0dc4d094d7da5c5c3dc4ba36f552a48fc87503d1f889ab23d2",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2018/dev207/entries.jsonl": "23abe8fb363b1572dcc8fd113853ad7f24262175bb75c490fbcadf3c1414231f",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2022/dev207/entries.jsonl": "6f763cd55729533e026c52f156114746690c3e7d369d8c6ff0093b095c5fca51"
+  },
+  "decisions_sha256": {
+    "runs/2026-10-18-dev207-final/pipeline/gemma/title_bm25/2005/dev207/decisions.jsonl": "03aa9b27d2f5f4e90b32b6d5574090efcd5c394ae144b4159d29f6849c0897d3",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/title_bm25/2012/dev207/decisions.jsonl": "20751561731b0242cb43c62a4668aa73f5c6f83cede2d182b0e21e4af906a5d1",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/title_bm25/2018/dev207/decisions.jsonl": "5aeb792e4913561914ac1d957097599076d57e84bb3aea9af83c9b3e68d5d365",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/title_bm25/2022/dev207/decisions.jsonl": "9efdcedf68251712ecbcaf569a13dcc914742e7eaa6bdf948ef2da5a889a0a5e"
+  },
+  "alias_map_sha256": "81507b41effb7d168a3453b54b2050b17a3fce6fe8e5198a267b1289501b934d",
+  "n_gold_entries_mapped": 94,
+  "n_gold_ids_mapped": 93
+}

@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Grips: Gradient-free, edit-based instruction search for prompting large language models</title>
+		<author>
+			<persName><forename type="first">Archiki</forename><surname>Prasad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Peter</forename><surname>Hase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xiang</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mohit</forename><surname>Bansal</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

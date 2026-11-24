@@ -1,0 +1,32 @@
+<biblStruct >
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Giedke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Christ</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Paredes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Cirac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zoller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Lukin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Imamoglu</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>

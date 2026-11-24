@@ -1,0 +1,28 @@
+Drop-in breakdown of dev207, n = 207
+
+Drop-in outcome by deciding step:
+  step           correct     wrong  unlinked
+  resolve_ids        174         1         0
+  exact_title         23         2         0
+  title_bm25           1         0         0
+  biblio               2         0         0
+  undecided            0         0         4
+  total              200         3         4
+
+Masked outcome by deciding step:
+  step           correct     wrong  unlinked
+  resolve_ids          0         0         0
+  exact_title        145         7         0
+  title_bm25          13         1         0
+  biblio               6         3         0
+  undecided            0         0        32
+  total              164        11        32
+
+Paired, all entries: {'both_correct': 163, 'only_dropin': 37, 'only_masked': 1, 'neither': 6}
+Entries resolve_ids did not decide (drop-in): 32
+  paired: {'both_correct': 26, 'only_dropin': 0, 'only_masked': 0, 'neither': 6}
+  drop-in outcome (rows) by masked outcome (columns):
+               correct     wrong  unlinked
+  correct           26         0         0
+  wrong              0         2         0
+  unlinked           0         0         4

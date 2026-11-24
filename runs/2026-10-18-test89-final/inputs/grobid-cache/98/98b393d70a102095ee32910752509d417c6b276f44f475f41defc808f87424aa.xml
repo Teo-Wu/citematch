@@ -1,0 +1,19 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Gromov-Witten invariants of stable maps with fields</title>
+		<author>
+			<persName><forename type="first">H.-L</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. Math. Res. Not. IMRN</title>
+		<imprint>
+			<biblScope unit="issue">18</biblScope>
+			<biblScope unit="page" from="4163" to="4217" />
+			<date type="published" when="2012">2012. 2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>

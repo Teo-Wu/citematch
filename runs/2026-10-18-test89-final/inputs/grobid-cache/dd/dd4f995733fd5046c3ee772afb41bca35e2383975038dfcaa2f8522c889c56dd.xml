@@ -1,0 +1,14 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Can neural machine translation do simultaneous translation?</title>
+		<author>
+			<persName><forename type="first">Kyunghyun</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Masha</forename><surname>Esipova</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>

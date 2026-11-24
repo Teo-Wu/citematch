@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">MIT at SemEval-2017 Task 10: Relation Extraction with Convolutional Neural Networks</title>
+		<author>
+			<persName><forename type="first">Ji</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lee</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Franck</forename><surname>Dernoncourt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Peter</forename><surname>Szolovits</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

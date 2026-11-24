@@ -1,0 +1,17 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Higher genus Gromov-Witten invariants as genus zero invariants of symmetric products</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Costello</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. of Math</title>
+		<imprint>
+			<biblScope unit="volume">164</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="561" to="601" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>

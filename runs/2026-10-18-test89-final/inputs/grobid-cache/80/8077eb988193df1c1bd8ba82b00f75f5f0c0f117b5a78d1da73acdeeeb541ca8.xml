@@ -1,0 +1,18 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Quantum and classical communication-space tradeoffs from rectangle bounds</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Klauck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. of 24th FSTTCS</title>
+		<meeting>of 24th FSTTCS</meeting>
+		<imprint>
+			<publisher>Springer-Verlag</publisher>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="volume">3328</biblScope>
+			<biblScope unit="page" from="384" to="395" />
+		</imprint>
+	</monogr>
+</biblStruct>

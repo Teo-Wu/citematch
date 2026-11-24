@@ -1,0 +1,17 @@
+# production chain on the synthetic set and its twins.
+in_dir: <workroot>/run-synth-gemma-chain-s7z5Pd/in
+out_dir: <workroot>/run-synth-gemma-chain-s7z5Pd/out/alone-title_bm25/run
+openalex: <openalex-root>
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: <repo>/runs/2026-11-15-synthetic-run/gemma/llm-cache
+  cache_store: sqlite
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.0
+keep_top_k: true
+log_level: info
+index_cache_dir: <index-cache>
+index_threads: 15
+retrieval: title_bm25

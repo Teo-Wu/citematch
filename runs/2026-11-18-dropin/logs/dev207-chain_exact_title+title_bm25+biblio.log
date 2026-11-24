@@ -1,0 +1,241 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-18 17:54:05
+  Workflow ID: c4fb7ad9-4eb0-4bb4-8ce5-0de2bbc4e656
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile -c 15 all -d <work>/dev207 --configfile <work>/dev207.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <work>/dev207
+  Config file(s): [PosixPath('<work>/dev207.yaml')]
+  Config MD5: 03bbf23f1b6c3ab70de0e4f6bd53cde1
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+extract         4
+retrieve        4
+export          4
+all             1
+total          13
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Wed Nov 18 17:54:06 2026]
+localrule extract:
+    input: <work>/dev207.yaml, results/prep/2018/dev207/entries.jsonl, results/resolve_ids/2018/dev207/resolved.jsonl
+    output: results/extract/2018/dev207/extractions.jsonl
+    jobid: 18
+    benchmark: results/benchmarks/extract/2018/dev207.tsv
+    reason: Missing output files: results/extract/2018/dev207/extractions.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:06 2026]
+localrule extract:
+    input: <work>/dev207.yaml, results/prep/2005/dev207/entries.jsonl, results/resolve_ids/2005/dev207/resolved.jsonl
+    output: results/extract/2005/dev207/extractions.jsonl
+    jobid: 23
+    benchmark: results/benchmarks/extract/2005/dev207.tsv
+    reason: Missing output files: results/extract/2005/dev207/extractions.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:06 2026]
+localrule extract:
+    input: <work>/dev207.yaml, results/prep/2022/dev207/entries.jsonl, results/resolve_ids/2022/dev207/resolved.jsonl
+    output: results/extract/2022/dev207/extractions.jsonl
+    jobid: 13
+    benchmark: results/benchmarks/extract/2022/dev207.tsv
+    reason: Missing output files: results/extract/2022/dev207/extractions.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:06 2026]
+localrule extract:
+    input: <work>/dev207.yaml, results/prep/2012/dev207/entries.jsonl, results/resolve_ids/2012/dev207/resolved.jsonl
+    output: results/extract/2012/dev207/extractions.jsonl
+    jobid: 4
+    benchmark: results/benchmarks/extract/2012/dev207.tsv
+    reason: Missing output files: results/extract/2012/dev207/extractions.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 1 of 8 in 5.0 s
+model service 429, retry 2 of 8 in 5.0 s
+model service 429, retry 2 of 8 in 5.0 s
+model service 429, retry 2 of 8 in 5.0 s
+model service 429, retry 2 of 8 in 5.0 s
+model service 429, retry 2 of 8 in 5.0 s
+[Wed Nov 18 17:54:13 2026]
+Finished jobid: 13 (Rule: extract)
+1 of 13 steps (8%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:13 2026]
+localrule retrieve:
+    input: <work>/dev207.yaml, results/prep/2022/dev207/entries.jsonl, results/extract/2022/dev207/extractions.jsonl, results/resolve_ids/2022/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev207/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev207/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2022/dev207.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl; Input files updated by another job: results/extract/2022/dev207/extractions.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:13 2026]
+Finished jobid: 12 (Rule: retrieve)
+2 of 13 steps (15%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:13 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2022/dev207.jsonl, results/prep/2022/dev207/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2022/dev207.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2022/dev207.tsv
+    reason: Missing output files: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2022/dev207.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:14 2026]
+Finished jobid: 10 (Rule: export)
+3 of 13 steps (23%) done
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 23 (Rule: extract)
+4 of 13 steps (31%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:17 2026]
+localrule retrieve:
+    input: <work>/dev207.yaml, results/prep/2005/dev207/entries.jsonl, results/extract/2005/dev207/extractions.jsonl, results/resolve_ids/2005/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev207/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev207/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2005/dev207.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl; Input files updated by another job: results/extract/2005/dev207/extractions.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 22 (Rule: retrieve)
+5 of 13 steps (38%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:17 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2005/dev207.jsonl, results/prep/2005/dev207/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2005/dev207.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2005/dev207.tsv
+    reason: Missing output files: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2005/dev207.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 18 (Rule: extract)
+6 of 13 steps (46%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:17 2026]
+localrule retrieve:
+    input: <work>/dev207.yaml, results/prep/2018/dev207/entries.jsonl, results/extract/2018/dev207/extractions.jsonl, results/resolve_ids/2018/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev207/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev207/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2018/dev207.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl; Input files updated by another job: results/extract/2018/dev207/extractions.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 4 (Rule: extract)
+7 of 13 steps (54%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:17 2026]
+localrule retrieve:
+    input: <work>/dev207.yaml, results/prep/2012/dev207/entries.jsonl, results/extract/2012/dev207/extractions.jsonl, results/resolve_ids/2012/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev207/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev207/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2012/dev207.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl; Input files updated by another job: results/extract/2012/dev207/extractions.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 20 (Rule: export)
+8 of 13 steps (62%) done
+[Wed Nov 18 17:54:17 2026]
+Finished jobid: 17 (Rule: retrieve)
+9 of 13 steps (69%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:17 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2018/dev207.jsonl, results/prep/2018/dev207/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2018/dev207.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2018/dev207.tsv
+    reason: Missing output files: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2018/dev207.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:18 2026]
+Finished jobid: 15 (Rule: export)
+10 of 13 steps (77%) done
+[Wed Nov 18 17:54:19 2026]
+Finished jobid: 3 (Rule: retrieve)
+11 of 13 steps (85%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:19 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2012/dev207.jsonl, results/prep/2012/dev207/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2012/dev207.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2012/dev207.tsv
+    reason: Missing output files: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2012/dev207.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:19 2026]
+Finished jobid: 1 (Rule: export)
+12 of 13 steps (92%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:19 2026]
+localrule all:
+    input: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2012/dev207.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2022/dev207.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2018/dev207.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2005/dev207.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2012/dev207.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2022/dev207.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2005/dev207.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl, <work>/dev207/out/chain_exact_title+title_bm25+biblio/run/2018/dev207.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:19 2026]
+Finished jobid: 0 (Rule: all)
+13 of 13 steps (100%) done
+Complete log(s): <work>/dev207/.snakemake/log/2026-11-18T175405.962028.snakemake.log
+Elapsed time: 0:00:13.315996

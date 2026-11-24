@@ -1,0 +1,227 @@
+{
+  "set": "silver test part, kept positives",
+  "variants": {
+    "gemma": {
+      "all": {
+        "n": 28432,
+        "strict": 19349,
+        "strict_pct": 68.05,
+        "version_aware": 19462,
+        "version_aware_pct": 68.45
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 9029,
+          "strict": 6430,
+          "strict_pct": 71.21,
+          "version_aware": 6490,
+          "version_aware_pct": 71.88
+        },
+        "book_chapter": {
+          "n": 256,
+          "strict": 168,
+          "strict_pct": 65.62,
+          "version_aware": 168,
+          "version_aware_pct": 65.62
+        },
+        "conference": {
+          "n": 1444,
+          "strict": 1179,
+          "strict_pct": 81.65,
+          "version_aware": 1182,
+          "version_aware_pct": 81.86
+        },
+        "journal": {
+          "n": 16358,
+          "strict": 10529,
+          "strict_pct": 64.37,
+          "version_aware": 10573,
+          "version_aware_pct": 64.64
+        },
+        "no_venue": {
+          "n": 742,
+          "strict": 532,
+          "strict_pct": 71.7,
+          "version_aware": 535,
+          "version_aware_pct": 72.1
+        },
+        "report": {
+          "n": 132,
+          "strict": 102,
+          "strict_pct": 77.27,
+          "version_aware": 103,
+          "version_aware_pct": 78.03
+        },
+        "software_data_web": {
+          "n": 342,
+          "strict": 305,
+          "strict_pct": 89.18,
+          "version_aware": 305,
+          "version_aware_pct": 89.18
+        },
+        "thesis": {
+          "n": 121,
+          "strict": 100,
+          "strict_pct": 82.64,
+          "version_aware": 102,
+          "version_aware_pct": 84.3
+        },
+        "unpublished": {
+          "n": 8,
+          "strict": 4,
+          "strict_pct": 50.0,
+          "version_aware": 4,
+          "version_aware_pct": 50.0
+        }
+      }
+    },
+    "grobid": {
+      "all": {
+        "n": 28432,
+        "strict": 19191,
+        "strict_pct": 67.5,
+        "version_aware": 19313,
+        "version_aware_pct": 67.93
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 9029,
+          "strict": 6259,
+          "strict_pct": 69.32,
+          "version_aware": 6320,
+          "version_aware_pct": 70.0
+        },
+        "book_chapter": {
+          "n": 256,
+          "strict": 148,
+          "strict_pct": 57.81,
+          "version_aware": 148,
+          "version_aware_pct": 57.81
+        },
+        "conference": {
+          "n": 1444,
+          "strict": 1156,
+          "strict_pct": 80.06,
+          "version_aware": 1159,
+          "version_aware_pct": 80.26
+        },
+        "journal": {
+          "n": 16358,
+          "strict": 10635,
+          "strict_pct": 65.01,
+          "version_aware": 10687,
+          "version_aware_pct": 65.33
+        },
+        "no_venue": {
+          "n": 742,
+          "strict": 508,
+          "strict_pct": 68.46,
+          "version_aware": 512,
+          "version_aware_pct": 69.0
+        },
+        "report": {
+          "n": 132,
+          "strict": 90,
+          "strict_pct": 68.18,
+          "version_aware": 90,
+          "version_aware_pct": 68.18
+        },
+        "software_data_web": {
+          "n": 342,
+          "strict": 291,
+          "strict_pct": 85.09,
+          "version_aware": 291,
+          "version_aware_pct": 85.09
+        },
+        "thesis": {
+          "n": 121,
+          "strict": 100,
+          "strict_pct": 82.64,
+          "version_aware": 102,
+          "version_aware_pct": 84.3
+        },
+        "unpublished": {
+          "n": 8,
+          "strict": 4,
+          "strict_pct": 50.0,
+          "version_aware": 4,
+          "version_aware_pct": 50.0
+        }
+      }
+    },
+    "llama": {
+      "all": {
+        "n": 28432,
+        "strict": 18209,
+        "strict_pct": 64.04,
+        "version_aware": 18315,
+        "version_aware_pct": 64.42
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 9029,
+          "strict": 6374,
+          "strict_pct": 70.59,
+          "version_aware": 6436,
+          "version_aware_pct": 71.28
+        },
+        "book_chapter": {
+          "n": 256,
+          "strict": 167,
+          "strict_pct": 65.23,
+          "version_aware": 167,
+          "version_aware_pct": 65.23
+        },
+        "conference": {
+          "n": 1444,
+          "strict": 1175,
+          "strict_pct": 81.37,
+          "version_aware": 1178,
+          "version_aware_pct": 81.58
+        },
+        "journal": {
+          "n": 16358,
+          "strict": 9467,
+          "strict_pct": 57.87,
+          "version_aware": 9502,
+          "version_aware_pct": 58.09
+        },
+        "no_venue": {
+          "n": 742,
+          "strict": 526,
+          "strict_pct": 70.89,
+          "version_aware": 529,
+          "version_aware_pct": 71.29
+        },
+        "report": {
+          "n": 132,
+          "strict": 96,
+          "strict_pct": 72.73,
+          "version_aware": 97,
+          "version_aware_pct": 73.48
+        },
+        "software_data_web": {
+          "n": 342,
+          "strict": 302,
+          "strict_pct": 88.3,
+          "version_aware": 302,
+          "version_aware_pct": 88.3
+        },
+        "thesis": {
+          "n": 121,
+          "strict": 99,
+          "strict_pct": 81.82,
+          "version_aware": 101,
+          "version_aware_pct": 83.47
+        },
+        "unpublished": {
+          "n": 8,
+          "strict": 3,
+          "strict_pct": 37.5,
+          "version_aware": 3,
+          "version_aware_pct": 37.5
+        }
+      }
+    }
+  }
+}

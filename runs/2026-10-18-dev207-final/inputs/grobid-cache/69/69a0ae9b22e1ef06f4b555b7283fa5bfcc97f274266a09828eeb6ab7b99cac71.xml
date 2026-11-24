@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Verb subcategorization frequencies: American english corpus data, methodological studies, and cross-corpus comparisons</title>
+		<author>
+			<persName><forename type="first">Susanne</forename><surname>Gahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dan</forename><surname>Jurafsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Douglas</forename><surname>Roland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavior Research Methods</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="432" to="443" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,23 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Security of quantum key distribution with imperfect devices, Quantum Information and Computation</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gottesman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-K</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Lütkenhaus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Preskill</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="325" to="360" />
+		</imprint>
+	</monogr>
+	<note>available at</note>
+</biblStruct>

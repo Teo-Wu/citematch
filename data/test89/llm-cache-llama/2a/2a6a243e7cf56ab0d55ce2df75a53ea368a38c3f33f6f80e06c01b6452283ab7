@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Ask the right questions: Active question reformulation with reinforcement learning\", \"authors\": [\"C. Buck\", \"J. Bulian\", \"M. Ciaramita\", \"A. Gesmundo\", \"N. Houlsby\", \"W. Gajewski\", \"W. Wang\"], \"venue\": \"arXiv preprint\", \"year\": 2017}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

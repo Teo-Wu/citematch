@@ -1,0 +1,14 @@
+llama: 38 references without a title, 13 looked up, 8 with a candidate, gold work among the candidates for 6
+  correct   6 (strict   6) wrong   2 abstain   5
+gemma: 41 references without a title, 14 looked up, 10 with a candidate, gold work among the candidates for 6
+  correct   6 (strict   6) wrong   4 abstain   4
+
+wrong links (llama):
+  quant-ph/0509049#6c3fc8a8738bc777e62f9bf1aa2682e14b10e851: [['A. Anfossi', 'P. Giorda', 'A. Montorsi', 'F. Traversa'], 2005] -> [[['Alberto Anfossi', 'Paolo Giorda', 'Arianna Montorsi', 'Fabio L. Traversa'], 2005, 'Two-Point Versus Multipartite Entanglement in Quantum Phase Transitions']]
+  1209.0119#5dd8d4fb3e6413fe595d9876c2f877dbc739701b: [['D. Gottesman'], 1996] -> [[['Daniel Gottesman'], 1996, 'Class of quantum error-correcting codes saturating the quantum Hamming bound']]
+
+wrong links (gemma):
+  quant-ph/0505175#dbea85717536a1897999cc685d9102bb65500aa7: [['G.J.Milburn'], 1991] -> [[['Gerard J Milburn'], 1991, 'Intrinsic decoherence in quantum mechanics']]
+  quant-ph/0506170#f2359c647937f9593c7c12ccb5ff986de9dc04ec: [['P. Badzia̧g', 'M. Horodecki', 'A. Sen', 'U. Sen'], 2003] -> [[['Piotr Badziąg', 'Michał Horodecki', 'Aditi Sen', 'Ujjwal Sen'], 2003, 'Locally Accessible Information: How Much Can the Parties Gain by Cooperating?']]
+  quant-ph/0509049#6c3fc8a8738bc777e62f9bf1aa2682e14b10e851: [['A. Anfossi', 'P. Giorda', 'A. Montorsi', 'F. Traversa'], 2005] -> [[['Alberto Anfossi', 'Paolo Giorda', 'Arianna Montorsi', 'Fabio L. Traversa'], 2005, 'Two-Point Versus Multipartite Entanglement in Quantum Phase Transitions']]
+  1209.0119#5dd8d4fb3e6413fe595d9876c2f877dbc739701b: [['D. Gottesman'], 1996] -> [[['Daniel Gottesman'], 1996, 'Class of quantum error-correcting codes saturating the quantum Hamming bound']]

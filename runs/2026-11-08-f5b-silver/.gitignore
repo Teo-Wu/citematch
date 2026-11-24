@@ -1,0 +1,14 @@
+# Regenerable with run.sh (split, silver, MakeGold.py, ExtendCorpus.py).
+split/dev/
+split/test/
+silver/dev/in/
+silver/test/in/
+silver/negatives/in/
+chain-*/scored/
+chain-*/strata.jsonl
+chain-*/entry-years.jsonl
+chain-*/gold/labels.jsonl
+chain-*/gold/version_classes.jsonl
+chain-*/gold/gold_source.jsonl
+chain-*/evaluation/works-extended.jsonl.gz
+baseline-*/entry-years.jsonl

@@ -1,0 +1,2 @@
+{"gold": "openalex:W4", "verdicts": [{"candidate": "openalex:W5", "verdict": "different_work"}]}
+{"gold": "openalex:W8", "verdicts": [{"candidate": "openalex:W7", "verdict": "same_work"}]}

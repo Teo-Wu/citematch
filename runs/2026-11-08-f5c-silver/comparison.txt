@@ -1,0 +1,56 @@
+== test: F5b -> F5c
+headline version   70.44 [ 68.35,  72.34] ->  70.44 [ 68.35,  72.34]
+headline strict    69.93 [ 67.86,  71.81] ->  69.93 [ 67.86,  71.81]
+cell_overall_version      71.15 ->  71.15
+cell_overall_strict       70.83 ->  70.83
+overall_version           68.58 ->  68.58
+overall_strict            68.27 ->  68.27
+era bins (cell version / strict, n): F5b -> F5c
+  2000-2014 share 0.272   56.05 /  55.00 (n 1634) ->  56.05 /  55.00 (n 1634)
+  2015-2022 share 0.517   74.94 /  74.57 (n 18690) ->  74.94 /  74.57 (n 18690)
+  2023+     share 0.210   78.04 /  77.88 (n 8108) ->  78.04 /  77.88 (n 8108)
+per class (version / strict, n): F5b -> F5c
+  arxiv_preprint      71.88 /  71.21 (n 9029) ->  71.88 /  71.21 (n 9029)
+  book_chapter        65.62 /  65.62 (n 256) ->  65.62 /  65.62 (n 256)
+  conference          81.86 /  81.65 (n 1444) ->  81.86 /  81.65 (n 1444)
+  journal             64.64 /  64.37 (n 16358) ->  64.64 /  64.37 (n 16358)
+  no_venue            72.10 /  71.70 (n 742) ->  72.10 /  71.70 (n 742)
+  report              78.03 /  77.27 (n 132) ->  78.03 /  77.27 (n 132)
+  software_data_web   89.18 /  89.18 (n 342) ->  89.18 /  89.18 (n 342)
+  thesis              84.30 /  82.64 (n 121) ->  84.30 /  82.64 (n 121)
+  unpublished         50.00 /  50.00 (n 8) ->  50.00 /  50.00 (n 8)
+N2 linked 234/339 -> 234/339
+plain accuracy n 28432 -> 28432; version  68.45 ->  68.45; strict  68.05 ->  68.05
+test: extractions identical to RW4-M 28857 of 28857 (RW4-M 28857)
+test: decisions changed 0 of 28857; by fix {}
+n2: extractions identical to RW4-M 339 of 339 (RW4-M 339)
+n2: decisions changed 0 of 339; by fix {}
+
+== dev: F5b -> F5c
+headline version   65.68 [ 62.47,  74.44] ->  65.68 [ 62.47,  74.44]
+headline strict    65.38 [ 62.13,  74.02] ->  65.38 [ 62.13,  74.02]
+cell_overall_version      70.90 ->  70.90
+cell_overall_strict       70.48 ->  70.48
+overall_version           71.92 ->  71.92
+overall_strict            71.67 ->  71.67
+era bins (cell version / strict, n): F5b -> F5c
+  2000-2014 share 0.272   35.13 /  35.04 (n 626) ->  35.13 /  35.04 (n 626)
+  2015-2022 share 0.517   76.17 /  75.66 (n 6661) ->  76.17 /  75.66 (n 6661)
+  2023+     share 0.210   79.48 /  79.40 (n 3407) ->  79.48 /  79.40 (n 3407)
+per class (version / strict, n): F5b -> F5c
+  arxiv_preprint      75.17 /  74.43 (n 3101) ->  75.17 /  74.43 (n 3101)
+  book_chapter        69.83 /  68.72 (n 179) ->  69.83 /  68.72 (n 179)
+  conference          89.35 /  89.00 (n 873) ->  89.35 /  89.00 (n 873)
+  journal             68.19 /  68.08 (n 6046) ->  68.19 /  68.08 (n 6046)
+  no_venue            67.88 /  67.88 (n 274) ->  67.88 /  67.88 (n 274)
+  report              86.36 /  86.36 (n 44) ->  86.36 /  86.36 (n 44)
+  software_data_web   91.59 /  91.59 (n 107) ->  91.59 /  91.59 (n 107)
+  thesis              86.67 /  86.67 (n 60) ->  86.67 /  86.67 (n 60)
+  unpublished         60.00 /  60.00 (n 10) ->  60.00 /  60.00 (n 10)
+N2 linked 112/162 -> 112/162
+plain accuracy n 10694 -> 10694; version  72.37 ->  72.37; strict  72.04 ->  72.04
+dev: extractions identical to RW4-M 10829 of 10829 (RW4-M 10829)
+dev: decisions changed 0 of 10829; by fix {}
+n2: extractions identical to RW4-M 162 of 162 (RW4-M 162)
+n2: decisions changed 0 of 162; by fix {}
+

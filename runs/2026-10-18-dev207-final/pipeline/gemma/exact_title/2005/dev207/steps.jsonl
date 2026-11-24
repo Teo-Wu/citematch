@@ -1,0 +1,27 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.01503342499199789, "entries_in": 26, "ok": 11, "no_match": 15, "error": 0}
+{"kind": "entry", "entry_id": "quant-ph/0502077#9ba14143b91f52b7690b83b8b4852a0c081ffbee", "decided_by": null}
+{"kind": "entry", "entry_id": "math/0503224#a874efbe5c19f5cc2d299d13aea0219b6a16b84d", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0503091#79705d4e41149268c134c8854ec93a3c51c3d7f5", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0503004#924058948e2e670d2a381f286e55d3efd327d997", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0504177#1028a3e0fd1c73c900f64a2f8e7a012f5d567cae", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0504108#80a339a624db37da8b5e5afc754343367929ec80", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0504051#664d3bc3890fe019ba9697f042b06e32e275cdbc", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0505175#dbea85717536a1897999cc685d9102bb65500aa7", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0505151#43f8736d53c7571b74c358111eb17f0c3071e5da", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0505114#ad705c2f09e82eeafcf50402449fc124abfebbaa", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0506199#c4648a1b4737ef1e228b293194b4b0b068b5d2be", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0506170#f2359c647937f9593c7c12ccb5ff986de9dc04ec", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0506126#dacc7449031cbbc132231bf17aaad5ec16456f06", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "cs/0507022#f6c05786ed3b8f29d606fc776ad7eccb0c358610", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0509149#435057fa9044d676f3e583373f5bbe7abcaab47a", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0509049#6c3fc8a8738bc777e62f9bf1aa2682e14b10e851", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0510132#8e3ba5b50f11d0b95fe1a006479a3039473ac615", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0510107#41445327bc5ffae0db7778b857fdb96db33e31c3", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0510064#5adff2bea3dc31d9ed4e3d682537aa305ec6e68e", "decided_by": null}
+{"kind": "entry", "entry_id": "math/0510455#5608203d097925cd72113a87a3cbb4b88b8b818a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0511188#005b0e5009936a8702d4b764138910350cf02b55", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "quant-ph/0511178#628f4da4c67bb8ba35495c4f11dc26eba3ee48a4", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0511103#2f0a247ebb67433d79e8a978eae66284508e2b38", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0511065#085dead40305d01a5d0a0f3f7b7e76466c192cd4", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0511013#b3403dccee1fb1990aa5fd0325fabf61f505aead", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "math/0511351#b878058aadf41265745f6078487e8559e21535a3", "decided_by": "exact_title"}

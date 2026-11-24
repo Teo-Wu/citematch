@@ -1,0 +1,1389 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 19:14:35
+  Workflow ID: d2e54806-181a-4643-83f1-1e0587d456cf
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 all -d <openalex-root>/run-f5csilver-dev-FLCxrb --configfile runs/2026-11-08-f5c-silver/chain-dev/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-f5csilver-dev-FLCxrb
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml')]
+  Config MD5: b137f708612e0b79ca149d3b4f9fea61
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+retrieve       45
+export         45
+all             1
+total          91
+
+Select jobs to execute...
+Execute 15 jobs...
+
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2001/n2/entries.jsonl, results/extract/2001/n2/extractions.jsonl, results/resolve_ids/2001/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2001/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2001/n2/retrievals.jsonl
+    jobid: 192
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2001/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2000/dev/entries.jsonl, results/extract/2000/dev/extractions.jsonl, results/resolve_ids/2000/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2000/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2000/dev/retrievals.jsonl
+    jobid: 217
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2000/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl
+    wildcards: year=2000, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2019/dev/entries.jsonl, results/extract/2019/dev/extractions.jsonl, results/resolve_ids/2019/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2019/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2019/dev/retrievals.jsonl
+    jobid: 32
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2019/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl
+    wildcards: year=2019, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2020/dev/entries.jsonl, results/extract/2020/dev/extractions.jsonl, results/resolve_ids/2020/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2020/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2020/dev/retrievals.jsonl
+    jobid: 157
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2020/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl
+    wildcards: year=2020, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2011/n2/entries.jsonl, results/extract/2011/n2/extractions.jsonl, results/resolve_ids/2011/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2011/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2011/n2/retrievals.jsonl
+    jobid: 132
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2011/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2003/dev/entries.jsonl, results/extract/2003/dev/extractions.jsonl, results/resolve_ids/2003/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2003/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2003/dev/retrievals.jsonl
+    jobid: 87
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2003/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl
+    wildcards: year=2003, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2008/dev/entries.jsonl, results/extract/2008/dev/extractions.jsonl, results/resolve_ids/2008/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2008/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2008/dev/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2008/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl
+    wildcards: year=2008, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2023/dev/entries.jsonl, results/extract/2023/dev/extractions.jsonl, results/resolve_ids/2023/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2023/dev/retrievals.jsonl
+    jobid: 187
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2023/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl
+    wildcards: year=2023, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2021/dev/entries.jsonl, results/extract/2021/dev/extractions.jsonl, results/resolve_ids/2021/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2021/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2021/dev/retrievals.jsonl
+    jobid: 52
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2021/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl
+    wildcards: year=2021, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2000/n2/entries.jsonl, results/extract/2000/n2/extractions.jsonl, results/resolve_ids/2000/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2000/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2000/n2/retrievals.jsonl
+    jobid: 212
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2000/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2005/dev/entries.jsonl, results/extract/2005/dev/extractions.jsonl, results/resolve_ids/2005/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev/retrievals.jsonl
+    jobid: 107
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2005/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl
+    wildcards: year=2005, chunk=dev
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=619842)
+
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2015/n2/entries.jsonl, results/extract/2015/n2/extractions.jsonl, results/resolve_ids/2015/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2015/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2015/n2/retrievals.jsonl
+    jobid: 142
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2015/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2014/dev/entries.jsonl, results/extract/2014/dev/extractions.jsonl, results/resolve_ids/2014/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2014/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2014/dev/retrievals.jsonl
+    jobid: 117
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2014/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl
+    wildcards: year=2014, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2016/n2/entries.jsonl, results/extract/2016/n2/extractions.jsonl, results/resolve_ids/2016/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2016/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2016/n2/retrievals.jsonl
+    jobid: 72
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2016/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2018/n2/entries.jsonl, results/extract/2018/n2/extractions.jsonl, results/resolve_ids/2018/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2018/n2/retrievals.jsonl
+    jobid: 172
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2018/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+Finished jobid: 192 (Rule: retrieve)
+1 of 91 steps (1%) done
+[Sun Nov  8 19:14:35 2026]
+Finished jobid: 217 (Rule: retrieve)
+2 of 91 steps (2%) done
+[Sun Nov  8 19:14:35 2026]
+Finished jobid: 132 (Rule: retrieve)
+3 of 91 steps (3%) done
+Select jobs to execute...
+Execute 3 jobs...
+
+[Sun Nov  8 19:14:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2001/n2.jsonl, results/prep/2001/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/n2.jsonl
+    jobid: 190
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2001/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2005/n2/entries.jsonl, results/extract/2005/n2/extractions.jsonl, results/resolve_ids/2005/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2005/n2/retrievals.jsonl
+    jobid: 102
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2005/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2017/n2/entries.jsonl, results/extract/2017/n2/extractions.jsonl, results/resolve_ids/2017/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2017/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2017/n2/retrievals.jsonl
+    jobid: 162
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2017/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 212 (Rule: retrieve)
+4 of 91 steps (4%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2006/n2/entries.jsonl, results/extract/2006/n2/extractions.jsonl, results/resolve_ids/2006/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2006/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2006/n2/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2006/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 12 (Rule: retrieve)
+5 of 91 steps (5%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2022/n2/entries.jsonl, results/extract/2022/n2/extractions.jsonl, results/resolve_ids/2022/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2022/n2/retrievals.jsonl
+    jobid: 57
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2022/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 190 (Rule: export)
+6 of 91 steps (7%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2008/dev.jsonl, results/prep/2008/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/dev.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2008/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl
+    wildcards: year=2008, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 72 (Rule: retrieve)
+7 of 91 steps (8%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2015/dev/entries.jsonl, results/extract/2015/dev/extractions.jsonl, results/resolve_ids/2015/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2015/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2015/dev/retrievals.jsonl
+    jobid: 147
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2015/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl
+    wildcards: year=2015, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 102 (Rule: retrieve)
+8 of 91 steps (9%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2010/n2/entries.jsonl, results/extract/2010/n2/extractions.jsonl, results/resolve_ids/2010/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2010/n2/retrievals.jsonl
+    jobid: 122
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2010/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 17 (Rule: retrieve)
+9 of 91 steps (10%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2009/n2/entries.jsonl, results/extract/2009/n2/extractions.jsonl, results/resolve_ids/2009/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2009/n2/retrievals.jsonl
+    jobid: 222
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2009/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 10 (Rule: export)
+10 of 91 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2016/dev/entries.jsonl, results/extract/2016/dev/extractions.jsonl, results/resolve_ids/2016/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2016/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2016/dev/retrievals.jsonl
+    jobid: 77
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2016/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl
+    wildcards: year=2016, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 222 (Rule: retrieve)
+11 of 91 steps (12%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2004/dev/entries.jsonl, results/extract/2004/dev/extractions.jsonl, results/resolve_ids/2004/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2004/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2004/dev/retrievals.jsonl
+    jobid: 42
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2004/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl
+    wildcards: year=2004, chunk=dev
+    resources: tmpdir=/tmp
+title key 'title' has more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:14:36 2026]
+Finished jobid: 42 (Rule: retrieve)
+12 of 91 steps (13%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2018/dev/entries.jsonl, results/extract/2018/dev/extractions.jsonl, results/resolve_ids/2018/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev/retrievals.jsonl
+    jobid: 177
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2018/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl
+    wildcards: year=2018, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:37 2026]
+Finished jobid: 87 (Rule: retrieve)
+13 of 91 steps (14%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:37 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2000/n2.jsonl, results/prep/2000/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/n2.jsonl
+    jobid: 210
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2000/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+title key 'addendum' has more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:14:37 2026]
+Finished jobid: 210 (Rule: export)
+14 of 91 steps (15%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:37 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2000/dev.jsonl, results/prep/2000/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/dev.jsonl
+    jobid: 215
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2000/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl
+    wildcards: year=2000, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+more than 500 works tie at the cut of top_k=50; the ties beyond the cap are dropped
+[Sun Nov  8 19:14:37 2026]
+Finished jobid: 215 (Rule: export)
+15 of 91 steps (16%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:37 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2004/dev.jsonl, results/prep/2004/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/dev.jsonl
+    jobid: 40
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2004/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl
+    wildcards: year=2004, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:14:37 2026]
+Finished jobid: 40 (Rule: export)
+16 of 91 steps (18%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:37 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2006/n2.jsonl, results/prep/2006/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/n2.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2006/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+title key 'corrigendum' has more than 1000 works; only 1000 are returned
+more than 500 works tie at the cut of top_k=50; the ties beyond the cap are dropped
+[Sun Nov  8 19:14:38 2026]
+Finished jobid: 15 (Rule: export)
+17 of 91 steps (19%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:38 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2024/dev/entries.jsonl, results/extract/2024/dev/extractions.jsonl, results/resolve_ids/2024/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/dev/retrievals.jsonl
+    jobid: 97
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl
+    wildcards: year=2024, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+more than 500 works tie at the cut of top_k=50; the ties beyond the cap are dropped
+more than 500 works tie at the cut of top_k=50; the ties beyond the cap are dropped
+[Sun Nov  8 19:14:40 2026]
+Finished jobid: 107 (Rule: retrieve)
+18 of 91 steps (20%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:40 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2006/dev/entries.jsonl, results/extract/2006/dev/extractions.jsonl, results/resolve_ids/2006/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2006/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2006/dev/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2006/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl
+    wildcards: year=2006, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:41 2026]
+Finished jobid: 122 (Rule: retrieve)
+19 of 91 steps (21%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2016/n2.jsonl, results/prep/2016/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/n2.jsonl
+    jobid: 70
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2016/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:42 2026]
+Finished jobid: 70 (Rule: export)
+20 of 91 steps (22%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:42 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2022/dev/entries.jsonl, results/extract/2022/dev/extractions.jsonl, results/resolve_ids/2022/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev/retrievals.jsonl
+    jobid: 62
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2022/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl
+    wildcards: year=2022, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '2' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:14:44 2026]
+Finished jobid: 22 (Rule: retrieve)
+21 of 91 steps (23%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:44 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2001/dev/entries.jsonl, results/extract/2001/dev/extractions.jsonl, results/resolve_ids/2001/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2001/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2001/dev/retrievals.jsonl
+    jobid: 197
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2001/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl
+    wildcards: year=2001, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:45 2026]
+Finished jobid: 197 (Rule: retrieve)
+22 of 91 steps (24%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:45 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2019/n2/entries.jsonl, results/extract/2019/n2/extractions.jsonl, results/resolve_ids/2019/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2019/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2019/n2/retrievals.jsonl
+    jobid: 27
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2019/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:45 2026]
+Finished jobid: 162 (Rule: retrieve)
+23 of 91 steps (25%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:45 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2017/n2.jsonl, results/prep/2017/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/n2.jsonl
+    jobid: 160
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2017/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:46 2026]
+Finished jobid: 160 (Rule: export)
+24 of 91 steps (26%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:46 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2020/n2/entries.jsonl, results/extract/2020/n2/extractions.jsonl, results/resolve_ids/2020/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2020/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2020/n2/retrievals.jsonl
+    jobid: 152
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2020/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:47 2026]
+Finished jobid: 117 (Rule: retrieve)
+25 of 91 steps (27%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:47 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2014/dev.jsonl, results/prep/2014/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/dev.jsonl
+    jobid: 115
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2014/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl
+    wildcards: year=2014, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:48 2026]
+Finished jobid: 115 (Rule: export)
+26 of 91 steps (29%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:48 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2010/dev/entries.jsonl, results/extract/2010/dev/extractions.jsonl, results/resolve_ids/2010/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2010/dev/retrievals.jsonl
+    jobid: 127
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2010/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl
+    wildcards: year=2010, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:50 2026]
+Finished jobid: 127 (Rule: retrieve)
+27 of 91 steps (30%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:50 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2010/dev.jsonl, results/prep/2010/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/dev.jsonl
+    jobid: 125
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2010/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl
+    wildcards: year=2010, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:50 2026]
+Finished jobid: 125 (Rule: export)
+28 of 91 steps (31%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:50 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2009/dev/entries.jsonl, results/extract/2009/dev/extractions.jsonl, results/resolve_ids/2009/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2009/dev/retrievals.jsonl
+    jobid: 227
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2009/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl
+    wildcards: year=2009, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:51 2026]
+Finished jobid: 142 (Rule: retrieve)
+29 of 91 steps (32%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:51 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2015/n2.jsonl, results/prep/2015/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/n2.jsonl
+    jobid: 140
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2015/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:51 2026]
+Finished jobid: 140 (Rule: export)
+30 of 91 steps (33%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:51 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2011/n2.jsonl, results/prep/2011/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/n2.jsonl
+    jobid: 130
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2011/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:51 2026]
+Finished jobid: 130 (Rule: export)
+31 of 91 steps (34%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:51 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2012/dev/entries.jsonl, results/extract/2012/dev/extractions.jsonl, results/resolve_ids/2012/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev/retrievals.jsonl
+    jobid: 82
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2012/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl
+    wildcards: year=2012, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:52 2026]
+Finished jobid: 152 (Rule: retrieve)
+32 of 91 steps (35%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:52 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2008/n2/entries.jsonl, results/extract/2008/n2/extractions.jsonl, results/resolve_ids/2008/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2008/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2008/n2/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2008/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:56 2026]
+Finished jobid: 3 (Rule: retrieve)
+33 of 91 steps (36%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:56 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2023/n2/entries.jsonl, results/extract/2023/n2/extractions.jsonl, results/resolve_ids/2023/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2023/n2/retrievals.jsonl
+    jobid: 182
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2023/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:14:59 2026]
+Finished jobid: 227 (Rule: retrieve)
+34 of 91 steps (37%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:14:59 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2021/n2/entries.jsonl, results/extract/2021/n2/extractions.jsonl, results/resolve_ids/2021/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2021/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2021/n2/retrievals.jsonl
+    jobid: 47
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2021/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:02 2026]
+Finished jobid: 182 (Rule: retrieve)
+35 of 91 steps (38%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:02 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2023/n2.jsonl, results/prep/2023/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/n2.jsonl
+    jobid: 180
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2023/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:03 2026]
+Finished jobid: 180 (Rule: export)
+36 of 91 steps (40%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:03 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2013/dev/entries.jsonl, results/extract/2013/dev/extractions.jsonl, results/resolve_ids/2013/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2013/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2013/dev/retrievals.jsonl
+    jobid: 207
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2013/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl
+    wildcards: year=2013, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:03 2026]
+Finished jobid: 57 (Rule: retrieve)
+37 of 91 steps (41%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:03 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2009/n2.jsonl, results/prep/2009/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/n2.jsonl
+    jobid: 220
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2009/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:03 2026]
+Finished jobid: 47 (Rule: retrieve)
+38 of 91 steps (42%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:03 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2021/n2.jsonl, results/prep/2021/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/n2.jsonl
+    jobid: 45
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2021/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:04 2026]
+Finished jobid: 220 (Rule: export)
+39 of 91 steps (43%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:04 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2006/dev.jsonl, results/prep/2006/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/dev.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2006/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl
+    wildcards: year=2006, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:04 2026]
+Finished jobid: 45 (Rule: export)
+40 of 91 steps (44%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:04 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2020/n2.jsonl, results/prep/2020/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/n2.jsonl
+    jobid: 150
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2020/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:04 2026]
+Finished jobid: 20 (Rule: export)
+41 of 91 steps (45%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:04 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2022/n2.jsonl, results/prep/2022/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/n2.jsonl
+    jobid: 55
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2022/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:04 2026]
+Finished jobid: 150 (Rule: export)
+42 of 91 steps (46%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:04 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2008/n2.jsonl, results/prep/2008/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/n2.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2008/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 1 (Rule: export)
+43 of 91 steps (47%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2004/n2/entries.jsonl, results/extract/2004/n2/extractions.jsonl, results/resolve_ids/2004/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2004/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2004/n2/retrievals.jsonl
+    jobid: 37
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2004/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 55 (Rule: export)
+44 of 91 steps (48%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2005/n2.jsonl, results/prep/2005/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/n2.jsonl
+    jobid: 100
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2005/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 37 (Rule: retrieve)
+45 of 91 steps (49%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2005/dev.jsonl, results/prep/2005/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/dev.jsonl
+    jobid: 105
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2005/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl
+    wildcards: year=2005, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 100 (Rule: export)
+46 of 91 steps (51%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2004/n2.jsonl, results/prep/2004/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/n2.jsonl
+    jobid: 35
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2004/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 105 (Rule: export)
+47 of 91 steps (52%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2011/dev/entries.jsonl, results/extract/2011/dev/extractions.jsonl, results/resolve_ids/2011/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2011/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2011/dev/retrievals.jsonl
+    jobid: 137
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2011/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl
+    wildcards: year=2011, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:05 2026]
+Finished jobid: 35 (Rule: export)
+48 of 91 steps (53%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:05 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2017/dev/entries.jsonl, results/extract/2017/dev/extractions.jsonl, results/resolve_ids/2017/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2017/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2017/dev/retrievals.jsonl
+    jobid: 167
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2017/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl
+    wildcards: year=2017, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:06 2026]
+Finished jobid: 137 (Rule: retrieve)
+49 of 91 steps (54%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:06 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2011/dev.jsonl, results/prep/2011/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/dev.jsonl
+    jobid: 135
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2011/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl
+    wildcards: year=2011, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:06 2026]
+Finished jobid: 135 (Rule: export)
+50 of 91 steps (55%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:06 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2010/n2.jsonl, results/prep/2010/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/n2.jsonl
+    jobid: 120
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2010/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:06 2026]
+Finished jobid: 120 (Rule: export)
+51 of 91 steps (56%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:06 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2007/dev/entries.jsonl, results/extract/2007/dev/extractions.jsonl, results/resolve_ids/2007/dev/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2007/dev/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2007/dev/retrievals.jsonl
+    jobid: 67
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2007/dev.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl
+    wildcards: year=2007, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:07 2026]
+Finished jobid: 207 (Rule: retrieve)
+52 of 91 steps (57%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:07 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2013/dev.jsonl, results/prep/2013/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/dev.jsonl
+    jobid: 205
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2013/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl
+    wildcards: year=2013, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:08 2026]
+Finished jobid: 205 (Rule: export)
+53 of 91 steps (58%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:08 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2013/n2/entries.jsonl, results/extract/2013/n2/extractions.jsonl, results/resolve_ids/2013/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2013/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2013/n2/retrievals.jsonl
+    jobid: 202
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2013/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:08 2026]
+Finished jobid: 202 (Rule: retrieve)
+54 of 91 steps (59%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:08 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2013/n2.jsonl, results/prep/2013/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/n2.jsonl
+    jobid: 200
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2013/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:08 2026]
+Finished jobid: 200 (Rule: export)
+55 of 91 steps (60%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:08 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2003/dev.jsonl, results/prep/2003/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2003/dev.jsonl
+    jobid: 85
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2003/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2003/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl
+    wildcards: year=2003, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:09 2026]
+Finished jobid: 85 (Rule: export)
+56 of 91 steps (62%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:09 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2001/dev.jsonl, results/prep/2001/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/dev.jsonl
+    jobid: 195
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2001/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl
+    wildcards: year=2001, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:09 2026]
+Finished jobid: 195 (Rule: export)
+57 of 91 steps (63%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:09 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2009/dev.jsonl, results/prep/2009/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/dev.jsonl
+    jobid: 225
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2009/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl
+    wildcards: year=2009, chunk=dev
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:10 2026]
+Finished jobid: 225 (Rule: export)
+58 of 91 steps (64%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:10 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2024/n2/entries.jsonl, results/extract/2024/n2/extractions.jsonl, results/resolve_ids/2024/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2024/n2/retrievals.jsonl
+    jobid: 92
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2024/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:11 2026]
+Finished jobid: 172 (Rule: retrieve)
+59 of 91 steps (65%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:11 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-f5c-silver/chain-dev/config.yaml, results/prep/2014/n2/entries.jsonl, results/extract/2014/n2/extractions.jsonl, results/resolve_ids/2014/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2014/n2/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2014/n2/retrievals.jsonl
+    jobid: 112
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2014/n2.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:12 2026]
+Finished jobid: 112 (Rule: retrieve)
+60 of 91 steps (66%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:12 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2014/n2.jsonl, results/prep/2014/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/n2.jsonl
+    jobid: 110
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2014/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 19:15:12 2026]
+Finished jobid: 110 (Rule: export)
+61 of 91 steps (67%) done
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:12 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2018/n2.jsonl, results/prep/2018/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/n2.jsonl
+    jobid: 170
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2018/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:12 2026]
+Finished jobid: 170 (Rule: export)
+62 of 91 steps (68%) done
+[Sun Nov  8 19:15:13 2026]
+Finished jobid: 27 (Rule: retrieve)
+63 of 91 steps (69%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:13 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2019/n2.jsonl, results/prep/2019/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/n2.jsonl
+    jobid: 25
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2019/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:13 2026]
+Finished jobid: 25 (Rule: export)
+64 of 91 steps (70%) done
+[Sun Nov  8 19:15:13 2026]
+Finished jobid: 82 (Rule: retrieve)
+65 of 91 steps (71%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:13 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2012/dev.jsonl, results/prep/2012/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2012/dev.jsonl
+    jobid: 80
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2012/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2012/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl
+    wildcards: year=2012, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:14 2026]
+Finished jobid: 80 (Rule: export)
+66 of 91 steps (73%) done
+[Sun Nov  8 19:15:16 2026]
+Finished jobid: 92 (Rule: retrieve)
+67 of 91 steps (74%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:16 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2024/n2.jsonl, results/prep/2024/n2/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/n2.jsonl
+    jobid: 90
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/n2.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/n2.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:16 2026]
+Finished jobid: 90 (Rule: export)
+68 of 91 steps (75%) done
+[Sun Nov  8 19:15:32 2026]
+Finished jobid: 67 (Rule: retrieve)
+69 of 91 steps (76%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:32 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2007/dev.jsonl, results/prep/2007/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2007/dev.jsonl
+    jobid: 65
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2007/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2007/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl
+    wildcards: year=2007, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:32 2026]
+Finished jobid: 65 (Rule: export)
+70 of 91 steps (77%) done
+[Sun Nov  8 19:15:35 2026]
+Finished jobid: 147 (Rule: retrieve)
+71 of 91 steps (78%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2015/dev.jsonl, results/prep/2015/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/dev.jsonl
+    jobid: 145
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2015/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl
+    wildcards: year=2015, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:36 2026]
+Finished jobid: 145 (Rule: export)
+72 of 91 steps (79%) done
+[Sun Nov  8 19:15:57 2026]
+Finished jobid: 77 (Rule: retrieve)
+73 of 91 steps (80%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:15:57 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2016/dev.jsonl, results/prep/2016/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/dev.jsonl
+    jobid: 75
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2016/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl
+    wildcards: year=2016, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:15:59 2026]
+Finished jobid: 75 (Rule: export)
+74 of 91 steps (81%) done
+volume '2000' and page '1' have more than 1000 works; only 1000 are returned
+volume '30' and page '1' have more than 1000 works; only 1000 are returned
+volume '51' and page '1' have more than 1000 works; only 1000 are returned
+more than 500 works tie at the cut of top_k=50; the ties beyond the cap are dropped
+volume '43' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '11' have more than 1000 works; only 1000 are returned
+volume '1' and page '83' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:17:03 2026]
+Finished jobid: 157 (Rule: retrieve)
+75 of 91 steps (82%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:17:03 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2020/dev.jsonl, results/prep/2020/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/dev.jsonl
+    jobid: 155
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2020/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl
+    wildcards: year=2020, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:17:04 2026]
+Finished jobid: 155 (Rule: export)
+76 of 91 steps (84%) done
+[Sun Nov  8 19:17:05 2026]
+Finished jobid: 32 (Rule: retrieve)
+77 of 91 steps (85%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:17:05 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2019/dev.jsonl, results/prep/2019/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/dev.jsonl
+    jobid: 30
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2019/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl
+    wildcards: year=2019, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:17:06 2026]
+Finished jobid: 30 (Rule: export)
+78 of 91 steps (86%) done
+[Sun Nov  8 19:17:23 2026]
+Finished jobid: 177 (Rule: retrieve)
+79 of 91 steps (87%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:17:23 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2018/dev.jsonl, results/prep/2018/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/dev.jsonl
+    jobid: 175
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2018/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl
+    wildcards: year=2018, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:17:24 2026]
+Finished jobid: 175 (Rule: export)
+80 of 91 steps (88%) done
+volume '1' and page '16' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:18:07 2026]
+Finished jobid: 167 (Rule: retrieve)
+81 of 91 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:18:07 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2017/dev.jsonl, results/prep/2017/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/dev.jsonl
+    jobid: 165
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2017/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl
+    wildcards: year=2017, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:18:07 2026]
+Finished jobid: 165 (Rule: export)
+82 of 91 steps (90%) done
+[Sun Nov  8 19:18:11 2026]
+Finished jobid: 52 (Rule: retrieve)
+83 of 91 steps (91%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:18:11 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2021/dev.jsonl, results/prep/2021/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/dev.jsonl
+    jobid: 50
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2021/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl
+    wildcards: year=2021, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:18:13 2026]
+Finished jobid: 50 (Rule: export)
+84 of 91 steps (92%) done
+volume '30' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '1' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '15' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:19:35 2026]
+Finished jobid: 187 (Rule: retrieve)
+85 of 91 steps (93%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:19:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2023/dev.jsonl, results/prep/2023/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/dev.jsonl
+    jobid: 185
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2023/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl
+    wildcards: year=2023, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:19:38 2026]
+Finished jobid: 185 (Rule: export)
+86 of 91 steps (95%) done
+volume '9' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '13' have more than 1000 works; only 1000 are returned
+volume '2' and page '42' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:20:29 2026]
+Finished jobid: 62 (Rule: retrieve)
+87 of 91 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:20:29 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2022/dev.jsonl, results/prep/2022/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/dev.jsonl
+    jobid: 60
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2022/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl
+    wildcards: year=2022, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:20:31 2026]
+Finished jobid: 60 (Rule: export)
+88 of 91 steps (97%) done
+volume '8' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '53' have more than 1000 works; only 1000 are returned
+volume '3' and page '13' have more than 1000 works; only 1000 are returned
+volume '4' and page '50' have more than 1000 works; only 1000 are returned
+volume '1' and page '39' have more than 1000 works; only 1000 are returned
+volume '1' and page '2' have more than 1000 works; only 1000 are returned
+volume '48' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '46' have more than 1000 works; only 1000 are returned
+volume '3' and page '8' have more than 1000 works; only 1000 are returned
+volume '5' and page '5' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '28' have more than 1000 works; only 1000 are returned
+volume '4' and page '11' have more than 1000 works; only 1000 are returned
+volume '2' and page '21' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 19:21:23 2026]
+Finished jobid: 97 (Rule: retrieve)
+89 of 91 steps (98%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:21:23 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-dev/input/in/2024/dev.jsonl, results/prep/2024/dev/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/dev.jsonl
+    jobid: 95
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2024/dev.tsv
+    reason: Missing output files: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/dev.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl
+    wildcards: year=2024, chunk=dev
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:21:25 2026]
+Finished jobid: 95 (Rule: export)
+90 of 91 steps (99%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 19:21:25 2026]
+localrule all:
+    input: <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2007/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2012/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2003/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2011/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2019/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2018/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2014/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2014/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2007/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2017/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2021/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2006/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2015/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2013/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2013/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2019/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2021/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2010/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2008/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2004/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2011/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2003/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2006/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2014/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2000/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2021/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2000/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2001/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2008/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2003/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2017/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2004/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2012/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2005/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2019/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2007/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2005/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2016/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2023/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2020/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2017/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2024/dev/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2001/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2013/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2016/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2024/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2022/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2023/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2004/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2015/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2020/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2009/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2001/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2009/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2006/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/n2.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2018/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2005/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2010/n2/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2015/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2024/n2/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2000/dev.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2016/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2012/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2022/dev.jsonl, results/chain_exact_title+title_bm25+biblio/2008/dev/decisions.jsonl, <openalex-root>/run-f5csilver-dev-FLCxrb/out/chain_exact_title+title_bm25+biblio/run/2011/n2.jsonl, results/chain_exact_title+title_bm25+biblio/2020/dev/decisions.jsonl
+    resources: tmpdir=/tmp
+[Sun Nov  8 19:21:25 2026]
+Finished jobid: 0 (Rule: all)
+91 of 91 steps (100%) done
+Complete log(s): <openalex-root>/run-f5csilver-dev-FLCxrb/.snakemake/log/2026-11-08T191435.482753.snakemake.log
+Elapsed time: 0:06:50.340669

@@ -1,0 +1,23 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics</title>
+		<author>
+			<persName><forename type="first">András</forename><surname>Gilyén</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Yuan</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Guang</forename><surname>Hao Low</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nathan</forename><surname>Wiebe</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">4</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+	<note>full version</note>
+</biblStruct>

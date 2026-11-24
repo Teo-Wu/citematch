@@ -1,0 +1,59 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Badzia̧g</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Horodecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">;</forename><forename type="middle">M</forename><surname>Horodecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Oppenheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">(</forename><surname>De</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">)</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ghosh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Joag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kunkri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Roy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. Lett</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page">170503</biblScope>
+			<date type="published" when="2003">2003. 2004. 2004</date>
+		</imprint>
+	</monogr>
+	<note>Phys. Rev. Lett.</note>
+</biblStruct>

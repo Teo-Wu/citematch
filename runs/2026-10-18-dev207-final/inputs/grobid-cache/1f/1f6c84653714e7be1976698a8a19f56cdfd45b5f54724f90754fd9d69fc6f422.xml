@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Quantum tree-based planning</title>
+		<author>
+			<persName><forename type="first">André</forename><surname>Sequeira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Luis</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Paulo</forename><surname>Santos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Luis</forename><forename type="middle">Soares</forename><surname>Barbosa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Access</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="125416" to="125427" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>

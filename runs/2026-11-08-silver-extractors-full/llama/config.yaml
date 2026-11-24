@@ -1,0 +1,20 @@
+# production chain on the HPC silver test split (extractor comparison).
+in_dir: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in
+out_dir: <openalex-root>/run-extfull-llama-y2ecS5/out/chain_exact_title+title_bm25+biblio/run
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct
+  cache_dir: <repo>/runs/2026-11-08-silver-extractors-full/llama/llm-cache
+  cache_store: sqlite
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.05
+keep_top_k: true
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15
+steps:
+  - retrieval: exact_title
+  - retrieval: title_bm25
+  - retrieval: biblio

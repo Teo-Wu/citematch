@@ -1,0 +1,16 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Rahul</forename><surname>Pandharipande</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Richard</forename><surname>Thomas</surname></persName>
+		</author>
+		<title level="m">ways of counting curves</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="volume">13</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv eprint</note>
+</biblStruct>

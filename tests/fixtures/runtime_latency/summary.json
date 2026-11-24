@@ -1,0 +1,45 @@
+{
+  "cell_n_workers": 1,
+  "cells": [],
+  "scaling": {
+    "serial_fraction_measured": 0.09,
+    "serial_fraction_fit": 0.108,
+    "points": [
+      {
+        "n_workers": 1,
+        "wall_seconds": 100.0,
+        "speedup": 1.0,
+        "amdahl_measured": 1.0,
+        "amdahl_fit": 1.0
+      },
+      {
+        "n_workers": 2,
+        "wall_seconds": 55.55,
+        "speedup": 1.80018,
+        "amdahl_measured": 1.834862,
+        "amdahl_fit": 1.805054
+      },
+      {
+        "n_workers": 4,
+        "wall_seconds": 32.175,
+        "speedup": 3.108003,
+        "amdahl_measured": 3.149606,
+        "amdahl_fit": 3.021148
+      },
+      {
+        "n_workers": 8,
+        "wall_seconds": 21.675,
+        "speedup": 4.61361,
+        "amdahl_measured": 4.907975,
+        "amdahl_fit": 4.555809
+      },
+      {
+        "n_workers": 16,
+        "wall_seconds": 15.625,
+        "speedup": 6.4,
+        "amdahl_measured": 6.808511,
+        "amdahl_fit": 6.10687
+      }
+    ]
+  }
+}

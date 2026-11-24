@@ -1,0 +1,13 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.19046112300020468, "entries_in": 10, "ok": 5, "no_match": 5, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 1.7890168409994658, "entries_in": 5, "ok": 1, "no_match": 4, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.036368724999192636, "entries_in": 4, "ok": 1, "no_match": 3, "error": 0}
+{"kind": "entry", "entry_id": "synth-0140#b0", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "synth-0140#b1", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "synth-0140#b2", "decided_by": null}
+{"kind": "entry", "entry_id": "synth-0140#b3", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "synth-0140#b4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "synth-0140#b5", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "synth-0140#b6", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "synth-0140#b7", "decided_by": null}
+{"kind": "entry", "entry_id": "synth-0140#b8", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "synth-0140#b9", "decided_by": null}

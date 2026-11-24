@@ -1,0 +1,100 @@
+{"item_id": "S001", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S002", "verdict": "unsure", "better_id": "", "note": "entry has only author names, no title, year or venue"}
+{"item_id": "S003", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S004", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S005", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S006", "verdict": "unsure", "better_id": "", "note": "entry has only an author name"}
+{"item_id": "S007", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S008", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S009", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S010", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S011", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S012", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S013", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S014", "verdict": "version-of", "better_id": "W2098710805", "note": "claimed record is the preprint without venue; Nature 458, 607 record exists"}
+{"item_id": "S015", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S016", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S017", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S018", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S019", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S020", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S021", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S022", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S023", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S024", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S025", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S026", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S027", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S028", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S029", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S030", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S031", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S032", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S033", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S034", "verdict": "correct", "better_id": "", "note": "NeurIPS version of the cited arXiv preprint; no separate preprint record found"}
+{"item_id": "S035", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S036", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S037", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S038", "verdict": "correct", "better_id": "", "note": "published version of the cited arXiv preprint; no separate preprint record found"}
+{"item_id": "S039", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S040", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S041", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S042", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S043", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S044", "verdict": "wrong", "better_id": "ABSENT", "note": "claimed record has a different title (LoRA fine-tuning of a 3B code LLM) with the LoRA authors; searched title+year, author, keywords; original LoRA not found"}
+{"item_id": "S045", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S046", "verdict": "version-of", "better_id": "W2098710805", "note": "claimed record is the preprint without venue; Nature 458, 607 record exists"}
+{"item_id": "S047", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S048", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S049", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S050", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S051", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S052", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S053", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S054", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S055", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S056", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S057", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S058", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S059", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S060", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S061", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S062", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S063", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S064", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S065", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S066", "verdict": "correct", "better_id": "", "note": "title matches exactly but record authors and venue are garbled"}
+{"item_id": "S067", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S068", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S069", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S070", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S071", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S072", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S073", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S074", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S075", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S076", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S077", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S078", "verdict": "wrong", "better_id": "W4400110714", "note": "claimed record is a different paper (cubic QND gate); right work is the Budinger et al. cubic phase gates record"}
+{"item_id": "S079", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S080", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S081", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S082", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S083", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S084", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S085", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S086", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S087", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S088", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S089", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S090", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S091", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S092", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S093", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S094", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S095", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S096", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S097", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S098", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S099", "verdict": "correct", "better_id": "", "note": ""}
+{"item_id": "S100", "verdict": "correct", "better_id": "", "note": ""}

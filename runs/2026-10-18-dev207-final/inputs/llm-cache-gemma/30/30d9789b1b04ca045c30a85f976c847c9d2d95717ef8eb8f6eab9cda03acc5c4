@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"Ting Yu\",\n    \"J. H. Eberly\"\n  ],\n  \"venue\": \"arXiv\",\n  \"year\": 2007\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

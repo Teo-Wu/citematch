@@ -1,0 +1,14 @@
+# Cache-only extraction of dev207 with Gemma-4-26B-A4B: no endpoint, so a cache
+# miss cannot be answered. One cached answer is malformed (tolerated by the
+# ratio); run.sh checks that no other error kind occurs.
+in_dir: data/dev207/in
+out_dir: unused
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: runs/2026-10-18-dev207-final/inputs/llm-cache-gemma
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.05
+log_level: info

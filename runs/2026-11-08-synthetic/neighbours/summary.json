@@ -1,0 +1,96 @@
+{
+  "cap_hits": 54,
+  "limit": 10,
+  "pairs": 1953,
+  "per_bin_class": {
+    "B2": {
+      "arxiv_preprint": {
+        "cap_hits": 1,
+        "near_before_cut": 102,
+        "pairs": 90,
+        "targets": 45
+      },
+      "book_chapter": {
+        "cap_hits": 14,
+        "near_before_cut": 1103,
+        "pairs": 222,
+        "targets": 37
+      },
+      "conference": {
+        "cap_hits": 6,
+        "near_before_cut": 360,
+        "pairs": 153,
+        "targets": 51
+      },
+      "journal": {
+        "cap_hits": 16,
+        "near_before_cut": 4665,
+        "pairs": 587,
+        "targets": 238
+      },
+      "report": {
+        "cap_hits": 4,
+        "near_before_cut": 370,
+        "pairs": 124,
+        "targets": 37
+      },
+      "software_data_web": {
+        "cap_hits": 8,
+        "near_before_cut": 2165,
+        "pairs": 149,
+        "targets": 37
+      },
+      "thesis": {
+        "cap_hits": 0,
+        "near_before_cut": 107,
+        "pairs": 107,
+        "targets": 59
+      }
+    },
+    "B3": {
+      "arxiv_preprint": {
+        "cap_hits": 0,
+        "near_before_cut": 34,
+        "pairs": 34,
+        "targets": 30
+      },
+      "book_chapter": {
+        "cap_hits": 1,
+        "near_before_cut": 91,
+        "pairs": 77,
+        "targets": 37
+      },
+      "conference": {
+        "cap_hits": 0,
+        "near_before_cut": 31,
+        "pairs": 31,
+        "targets": 27
+      },
+      "journal": {
+        "cap_hits": 1,
+        "near_before_cut": 203,
+        "pairs": 194,
+        "targets": 155
+      },
+      "report": {
+        "cap_hits": 2,
+        "near_before_cut": 116,
+        "pairs": 110,
+        "targets": 37
+      },
+      "software_data_web": {
+        "cap_hits": 1,
+        "near_before_cut": 63,
+        "pairs": 54,
+        "targets": 37
+      },
+      "thesis": {
+        "cap_hits": 0,
+        "near_before_cut": 21,
+        "pairs": 21,
+        "targets": 15
+      }
+    }
+  },
+  "targets": 842
+}

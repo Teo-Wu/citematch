@@ -1,0 +1,31 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">L</forename><surname>Garziano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Stassi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Macrì</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Kockum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Savasta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nori</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. A</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page">63830</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,18 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Chromatic homotopy theory is asymptotically algebraic</title>
+		<author>
+			<persName><forename type="first">Tobias</forename><surname>Barthel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tomer</forename><surname>Schlank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nathaniel</forename><surname>Stapleton</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">ArXiv preprint</note>
+</biblStruct>

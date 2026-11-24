@@ -1,0 +1,89 @@
+RW4-M test89: runs/2026-11-08-rework4-test89 against
+runs/2026-11-08-strict-same-version/test89 (scores) and
+runs/2026-10-18-test89-final (decisions, extractions, step analysis).
+
+Headline numbers (correct version-aware / wrong / not linked / strict, of 89):
+run                       old            new
+H1 chain, Gemma           75/4/10/68     75/4/10/68     (84.27 % / 76.40 %)
+H2 exact_title, Gemma     70/2/17/64     70/2/17/64
+H3 chain, GROBID          72/2/15/65     72/2/15/65
+H4 chain, Llama           73/6/10/66     75/4/10/68
+  version-aware accuracy  82.02 % [72.78, 88.62] -> 84.27 % [75.31, 90.39]
+  strict accuracy         74.16 % [64.20, 82.12] -> 76.40 % [66.61, 84.02]
+  steps decided           exact_title 74, title_bm25 5, biblio 0
+                       -> exact_title 74, title_bm25 3, biblio 2
+  recall@all VA           84.27 % -> 86.52 %; strict 80.90 % -> 83.15 %
+  gold retrieved          75 -> 77; correct given retrieved 73 -> 75
+
+H1 against H2 (paired.txt, paired.json): identical. H4 is now equal to H1 in
+every count of the table. The step analysis (Gemma, H1) differs only in the
+seconds columns.
+
+Changed entries (CompareEntries.py, all six Gemma, GROBID and Llama tags): 2,
+both Llama chain, both "title check" (the two fires recorded in
+runs/2026-11-08-rework4-llm-calls; their corrective answers drop the title,
+so title_bm25 no longer links a wrong work and biblio links the gold work):
+  1204.5299#c092a1c4...  W7048073190 -> W2099531043  wrong -> correct  (problem author_list)
+  2205.03910#89ada187...  W4232295366 -> W1816400090  wrong -> correct  (problem venue_numbers)
+Full rows: changed.tsv.
+
+Title check fires in the new extractions: Gemma 0, Llama 2, GROBID 0.
+No error row. Extended corpus: 584 -> 469 works (the two title-less entries
+no longer bring about 115 title_bm25 candidates); buckets 629 -> 514, merged
+groups (6) and version groups (39) unchanged.
+
+Metric differences (DiffMetrics.py; recall ranks 15 and 71 are the two entries):
+metrics-H4-llama-chain.json: accuracy_strict.high: 0.8211845651386962 -> 0.840175612991893
+metrics-H4-llama-chain.json: accuracy_strict.low: 0.6419705871628898 -> 0.6660637395237937
+metrics-H4-llama-chain.json: accuracy_strict.value: 0.7415730337078652 -> 0.7640449438202247
+metrics-H4-llama-chain.json: accuracy_version_aware.high: 0.8862010725043955 -> 0.9039219033337944
+metrics-H4-llama-chain.json: accuracy_version_aware.low: 0.727748780546544 -> 0.7531121499312459
+metrics-H4-llama-chain.json: accuracy_version_aware.value: 0.8202247191011236 -> 0.8426966292134831
+recall-H4-llama-chain.json: decision.accuracy_given_retrieved.high: 0.9926563109938686 -> 0.9928478401921068
+recall-H4-llama-chain.json: decision.accuracy_given_retrieved.low: 0.9078851181224086 -> 0.9101541722024686
+recall-H4-llama-chain.json: decision.accuracy_given_retrieved.value: 0.9733333333333334 -> 0.974025974025974
+recall-H4-llama-chain.json: decision.correct_given_retrieved: 73 -> 75
+recall-H4-llama-chain.json: decision.gold_retrieved: 75 -> 77
+recall-H4-llama-chain.json: ranks.15.n_candidates: 58 -> 1
+recall-H4-llama-chain.json: ranks.15.rank_strict: None -> 1
+recall-H4-llama-chain.json: ranks.15.rank_version: None -> 1
+recall-H4-llama-chain.json: ranks.71.n_candidates: 57 -> 1
+recall-H4-llama-chain.json: ranks.71.rank_strict: None -> 1
+recall-H4-llama-chain.json: ranks.71.rank_version: None -> 1
+recall-H4-llama-chain.json: recall.1.strict.high: 0.8307176355521335 -> 0.8495550444261124
+recall-H4-llama-chain.json: recall.1.strict.low: 0.6539796168565029 -> 0.6782264081966249
+recall-H4-llama-chain.json: recall.1.strict.value: 0.7528089887640449 -> 0.7752808988764045
+recall-H4-llama-chain.json: recall.1.version_aware.high: 0.8862010725043955 -> 0.9039219033337944
+recall-H4-llama-chain.json: recall.1.version_aware.low: 0.727748780546544 -> 0.7531121499312459
+recall-H4-llama-chain.json: recall.1.version_aware.value: 0.8202247191011236 -> 0.8426966292134831
+recall-H4-llama-chain.json: recall.10.strict.high: 0.8771804351150649 -> 0.8951174592684067
+recall-H4-llama-chain.json: recall.10.strict.low: 0.715227317828824 -> 0.7403744938895832
+recall-H4-llama-chain.json: recall.10.strict.value: 0.8089887640449438 -> 0.8314606741573034
+recall-H4-llama-chain.json: recall.10.version_aware.high: 0.9039219033337944 -> 0.921157287992622
+recall-H4-llama-chain.json: recall.10.version_aware.low: 0.7531121499312459 -> 0.7789609654865195
+recall-H4-llama-chain.json: recall.10.version_aware.value: 0.8426966292134831 -> 0.8651685393258427
+recall-H4-llama-chain.json: recall.20.strict.high: 0.8771804351150649 -> 0.8951174592684067
+recall-H4-llama-chain.json: recall.20.strict.low: 0.715227317828824 -> 0.7403744938895832
+recall-H4-llama-chain.json: recall.20.strict.value: 0.8089887640449438 -> 0.8314606741573034
+recall-H4-llama-chain.json: recall.20.version_aware.high: 0.9039219033337944 -> 0.921157287992622
+recall-H4-llama-chain.json: recall.20.version_aware.low: 0.7531121499312459 -> 0.7789609654865195
+recall-H4-llama-chain.json: recall.20.version_aware.value: 0.8426966292134831 -> 0.8651685393258427
+recall-H4-llama-chain.json: recall.5.strict.high: 0.8771804351150649 -> 0.8951174592684067
+recall-H4-llama-chain.json: recall.5.strict.low: 0.715227317828824 -> 0.7403744938895832
+recall-H4-llama-chain.json: recall.5.strict.value: 0.8089887640449438 -> 0.8314606741573034
+recall-H4-llama-chain.json: recall.5.version_aware.high: 0.9039219033337944 -> 0.921157287992622
+recall-H4-llama-chain.json: recall.5.version_aware.low: 0.7531121499312459 -> 0.7789609654865195
+recall-H4-llama-chain.json: recall.5.version_aware.value: 0.8426966292134831 -> 0.8651685393258427
+recall-H4-llama-chain.json: recall.50.strict.high: 0.8771804351150649 -> 0.8951174592684067
+recall-H4-llama-chain.json: recall.50.strict.low: 0.715227317828824 -> 0.7403744938895832
+recall-H4-llama-chain.json: recall.50.strict.value: 0.8089887640449438 -> 0.8314606741573034
+recall-H4-llama-chain.json: recall.50.version_aware.high: 0.9039219033337944 -> 0.921157287992622
+recall-H4-llama-chain.json: recall.50.version_aware.low: 0.7531121499312459 -> 0.7789609654865195
+recall-H4-llama-chain.json: recall.50.version_aware.value: 0.8426966292134831 -> 0.8651685393258427
+recall-H4-llama-chain.json: recall.all.strict.high: 0.8771804351150649 -> 0.8951174592684067
+recall-H4-llama-chain.json: recall.all.strict.low: 0.715227317828824 -> 0.7403744938895832
+recall-H4-llama-chain.json: recall.all.strict.value: 0.8089887640449438 -> 0.8314606741573034
+recall-H4-llama-chain.json: recall.all.version_aware.high: 0.9039219033337944 -> 0.921157287992622
+recall-H4-llama-chain.json: recall.all.version_aware.low: 0.7531121499312459 -> 0.7789609654865195
+recall-H4-llama-chain.json: recall.all.version_aware.value: 0.8426966292134831 -> 0.8651685393258427
+identical: metrics-H1-gemma-chain.json, metrics-H2-gemma-exact_title.json, metrics-H3-grobid-chain.json, paired.json, recall-H1-gemma-chain.json, recall-H2-gemma-exact_title.json, recall-H3-grobid-chain.json

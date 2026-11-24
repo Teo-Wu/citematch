@@ -1,0 +1,20 @@
+{
+  "commit": "f52150c93d3a641fc7f02dd6ad6b14b36f714b19",
+  "seed": 42,
+  "model": "google/gemma-4-26B-A4B-it",
+  "prompt": "You write titles of scientific papers. Given the title of a real paper, write the title of a different paper that could plausibly appear in the same field: same research area, similar length and style, but a different specific topic, method or result. Do not paraphrase the given title. Answer with one JSON object {\"title\": \"...\"} and nothing else.",
+  "retry_sentences": {
+    "B0": "Share at most one content word with the given title.",
+    "B1": "Keep about half of the content words of the given title and replace the others so that it names a different study."
+  },
+  "corpus_hash": "90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b",
+  "inputs": {
+    "targets.jsonl": "ccbd1d151c032deba4cec814954c41f7ef6f2e07c5a2cab6cf5e69de346dde1b",
+    "pool.jsonl": "73adfca769e6c72dc604c25eefec23d5605b8a710b23cf3a4e6eb2d9ee70a826"
+  },
+  "outputs": {
+    "fabricated.jsonl": "b85919eeb3dbccff2678f26b05f7c6af7deb0609ebc469a56f023d43f091ea66",
+    "counts.json": "6a33ab332c498a12604528f6ae3f3983e7fefd93d3d0c01a8de02018d3825523"
+  },
+  "slots": 994
+}

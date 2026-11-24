@@ -1,0 +1,32 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Way off-policy batch deep reinforcement learning of implicit human preferences in dialog</title>
+		<author>
+			<persName><forename type="first">Natasha</forename><surname>Jaques</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Asma</forename><surname>Ghandeharioun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Judy</forename><forename type="middle">Hanwen</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Craig</forename><surname>Ferguson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Àgata</forename><surname>Lapedriza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Noah</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Shixiang</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rosalind</forename><forename type="middle">W</forename><surname>Picard</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>

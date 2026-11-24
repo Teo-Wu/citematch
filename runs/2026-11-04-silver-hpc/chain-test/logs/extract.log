@@ -1,0 +1,721 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-05 06:49:50
+  Workflow ID: e750bc8c-ebe8-4a7d-99fc-ef24c1439e70
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: (removed)
+  User: (removed)
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 1 results/extract/2000/n2/extractions.jsonl results/extract/2000/test/extractions.jsonl results/extract/2001/n2/extractions.jsonl results/extract/2001/test/extractions.jsonl results/extract/2002/n2/extractions.jsonl results/extract/2002/test/extractions.jsonl results/extract/2003/n2/extractions.jsonl results/extract/2003/test/extractions.jsonl results/extract/2004/n2/extractions.jsonl results/extract/2004/test/extractions.jsonl results/extract/2005/n2/extractions.jsonl results/extract/2005/test/extractions.jsonl results/extract/2006/n2/extractions.jsonl results/extract/2006/test/extractions.jsonl results/extract/2007/n2/extractions.jsonl results/extract/2007/test/extractions.jsonl results/extract/2008/n2/extractions.jsonl results/extract/2008/test/extractions.jsonl results/extract/2009/n2/extractions.jsonl results/extract/2009/test/extractions.jsonl results/extract/2010/n2/extractions.jsonl results/extract/2010/test/extractions.jsonl results/extract/2011/n2/extractions.jsonl results/extract/2011/test/extractions.jsonl results/extract/2012/n2/extractions.jsonl results/extract/2012/test/extractions.jsonl results/extract/2013/n2/extractions.jsonl results/extract/2013/test/extractions.jsonl results/extract/2014/n2/extractions.jsonl results/extract/2014/test/extractions.jsonl results/extract/2015/n2/extractions.jsonl results/extract/2015/test/extractions.jsonl results/extract/2016/n2/extractions.jsonl results/extract/2016/test/extractions.jsonl results/extract/2017/n2/extractions.jsonl results/extract/2017/test/extractions.jsonl results/extract/2018/n2/extractions.jsonl results/extract/2018/test/extractions.jsonl results/extract/2019/n2/extractions.jsonl results/extract/2019/test/extractions.jsonl results/extract/2020/n2/extractions.jsonl results/extract/2020/test/extractions.jsonl results/extract/2021/n2/extractions.jsonl results/extract/2021/test/extractions.jsonl results/extract/2022/n2/extractions.jsonl results/extract/2022/test/extractions.jsonl results/extract/2023/n2/extractions.jsonl results/extract/2023/test/extractions.jsonl results/extract/2024/n2/extractions.jsonl results/extract/2024/test/extractions.jsonl -d <openalex-root>/run-hpcsilver-test-tWGoYr --configfile runs/2026-11-04-silver-hpc/chain-test/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-hpcsilver-test-tWGoYr
+  Config file(s): [PosixPath('<repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml')]
+  Config MD5: e72fe685f88b32c130f43e24964e9a79
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+extract           16
+prep               1
+resolve_ids        3
+total             20
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov  5 06:49:50 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2020/n2/entries.jsonl, results/resolve_ids/2020/n2/resolved.jsonl
+    output: results/extract/2020/n2/extractions.jsonl
+    jobid: 90
+    benchmark: results/benchmarks/extract/2020/n2.tsv
+    reason: Missing output files: results/extract/2020/n2/extractions.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:49:53 2026]
+Finished jobid: 90 (Rule: extract)
+1 of 20 steps (5%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:49:53 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2017/n2/entries.jsonl, results/resolve_ids/2017/n2/resolved.jsonl
+    output: results/extract/2017/n2/extractions.jsonl
+    jobid: 93
+    benchmark: results/benchmarks/extract/2017/n2.tsv
+    reason: Missing output files: results/extract/2017/n2/extractions.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 06:50:59 2026]
+Finished jobid: 93 (Rule: extract)
+2 of 20 steps (10%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:50:59 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2009/test/entries.jsonl, results/resolve_ids/2009/test/resolved.jsonl
+    output: results/extract/2009/test/extractions.jsonl
+    jobid: 111
+    benchmark: results/benchmarks/extract/2009/test.tsv
+    reason: Missing output files: results/extract/2009/test/extractions.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 06:55:09 2026]
+Finished jobid: 111 (Rule: extract)
+3 of 20 steps (15%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:09 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2001/n2/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2001/n2/resolved.jsonl
+    jobid: 146
+    benchmark: results/benchmarks/resolve_ids/2001/n2.tsv
+    reason: Missing output files: results/resolve_ids/2001/n2/resolved.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+[Thu Nov  5 06:55:09 2026]
+Finished jobid: 146 (Rule: resolve_ids)
+4 of 20 steps (20%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:09 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2010/n2/entries.jsonl, results/resolve_ids/2010/n2/resolved.jsonl
+    output: results/extract/2010/n2/extractions.jsonl
+    jobid: 87
+    benchmark: results/benchmarks/extract/2010/n2.tsv
+    reason: Missing output files: results/extract/2010/n2/extractions.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:11 2026]
+Finished jobid: 87 (Rule: extract)
+5 of 20 steps (25%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:11 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2001/n2/entries.jsonl, results/resolve_ids/2001/n2/resolved.jsonl
+    output: results/extract/2001/n2/extractions.jsonl
+    jobid: 144
+    benchmark: results/benchmarks/extract/2001/n2.tsv
+    reason: Missing output files: results/extract/2001/n2/extractions.jsonl; Input files updated by another job: results/resolve_ids/2001/n2/resolved.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:12 2026]
+Finished jobid: 144 (Rule: extract)
+6 of 20 steps (30%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:12 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2014/test.jsonl
+    output: results/prep/2014/test/entries.jsonl
+    jobid: 16
+    benchmark: results/benchmarks/prep/2014/test.tsv
+    reason: Missing output files: results/prep/2014/test/entries.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:12 2026]
+Finished jobid: 16 (Rule: prep)
+7 of 20 steps (35%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:12 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2000/test/entries.jsonl, results/resolve_ids/2000/test/resolved.jsonl
+    output: results/extract/2000/test/extractions.jsonl
+    jobid: 39
+    benchmark: results/benchmarks/extract/2000/test.tsv
+    reason: Missing output files: results/extract/2000/test/extractions.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:16 2026]
+Finished jobid: 39 (Rule: extract)
+8 of 20 steps (40%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:16 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2004/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2004/test/resolved.jsonl
+    jobid: 119
+    benchmark: results/benchmarks/resolve_ids/2004/test.tsv
+    reason: Missing output files: results/resolve_ids/2004/test/resolved.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:16 2026]
+Finished jobid: 119 (Rule: resolve_ids)
+9 of 20 steps (45%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:16 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2004/test/entries.jsonl, results/resolve_ids/2004/test/resolved.jsonl
+    output: results/extract/2004/test/extractions.jsonl
+    jobid: 117
+    benchmark: results/benchmarks/extract/2004/test.tsv
+    reason: Missing output files: results/extract/2004/test/extractions.jsonl; Input files updated by another job: results/resolve_ids/2004/test/resolved.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:55:18 2026]
+Finished jobid: 117 (Rule: extract)
+10 of 20 steps (50%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:55:18 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2005/test/entries.jsonl, results/resolve_ids/2005/test/resolved.jsonl
+    output: results/extract/2005/test/extractions.jsonl
+    jobid: 123
+    benchmark: results/benchmarks/extract/2005/test.tsv
+    reason: Missing output files: results/extract/2005/test/extractions.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 06:57:29 2026]
+Finished jobid: 123 (Rule: extract)
+11 of 20 steps (55%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:57:29 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2008/n2/entries.jsonl, results/resolve_ids/2008/n2/resolved.jsonl
+    output: results/extract/2008/n2/extractions.jsonl
+    jobid: 126
+    benchmark: results/benchmarks/extract/2008/n2.tsv
+    reason: Missing output files: results/extract/2008/n2/extractions.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:57:30 2026]
+Finished jobid: 126 (Rule: extract)
+12 of 20 steps (60%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:57:30 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2021/test/entries.jsonl, results/resolve_ids/2021/test/resolved.jsonl
+    output: results/extract/2021/test/extractions.jsonl
+    jobid: 99
+    benchmark: results/benchmarks/extract/2021/test.tsv
+    reason: Missing output files: results/extract/2021/test/extractions.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 06:57:31 2026]
+Finished jobid: 99 (Rule: extract)
+13 of 20 steps (65%) done
+Execute 1 jobs...
+
+[Thu Nov  5 06:57:31 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2007/test/entries.jsonl, results/resolve_ids/2007/test/resolved.jsonl
+    output: results/extract/2007/test/extractions.jsonl
+    jobid: 150
+    benchmark: results/benchmarks/extract/2007/test.tsv
+    reason: Missing output files: results/extract/2007/test/extractions.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 07:01:34 2026]
+Finished jobid: 150 (Rule: extract)
+14 of 20 steps (70%) done
+Execute 1 jobs...
+
+[Thu Nov  5 07:01:34 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2012/n2/entries.jsonl, results/resolve_ids/2012/n2/resolved.jsonl
+    output: results/extract/2012/n2/extractions.jsonl
+    jobid: 48
+    benchmark: results/benchmarks/extract/2012/n2.tsv
+    reason: Missing output files: results/extract/2012/n2/extractions.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 07:01:36 2026]
+Finished jobid: 48 (Rule: extract)
+15 of 20 steps (75%) done
+Execute 1 jobs...
+
+[Thu Nov  5 07:01:36 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2001/test/entries.jsonl, results/resolve_ids/2001/test/resolved.jsonl
+    output: results/extract/2001/test/extractions.jsonl
+    jobid: 141
+    benchmark: results/benchmarks/extract/2001/test.tsv
+    reason: Missing output files: results/extract/2001/test/extractions.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Thu Nov  5 07:01:42 2026]
+Finished jobid: 141 (Rule: extract)
+16 of 20 steps (80%) done
+Execute 1 jobs...
+
+[Thu Nov  5 07:01:42 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2021/n2/entries.jsonl, results/resolve_ids/2021/n2/resolved.jsonl
+    output: results/extract/2021/n2/extractions.jsonl
+    jobid: 21
+    benchmark: results/benchmarks/extract/2021/n2.tsv
+    reason: Missing output files: results/extract/2021/n2/extractions.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 07:02:46 2026]
+Finished jobid: 21 (Rule: extract)
+17 of 20 steps (85%) done
+Execute 1 jobs...
+
+[Thu Nov  5 07:02:46 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2019/test/entries.jsonl, results/resolve_ids/2019/test/resolved.jsonl
+    output: results/extract/2019/test/extractions.jsonl
+    jobid: 81
+    benchmark: results/benchmarks/extract/2019/test.tsv
+    reason: Missing output files: results/extract/2019/test/extractions.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 07:48:37 2026]
+Finished jobid: 81 (Rule: extract)
+18 of 20 steps (90%) done
+Execute 1 jobs...
+
+[Thu Nov  5 07:48:37 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2014/test/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2014/test/resolved.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/resolve_ids/2014/test.tsv
+    reason: Missing output files: results/resolve_ids/2014/test/resolved.jsonl; Input files updated by another job: results/prep/2014/test/entries.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+[Thu Nov  5 07:48:38 2026]
+Finished jobid: 17 (Rule: resolve_ids)
+19 of 20 steps (95%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov  5 07:48:38 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/config.yaml, results/prep/2014/test/entries.jsonl, results/resolve_ids/2014/test/resolved.jsonl
+    output: results/extract/2014/test/extractions.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/extract/2014/test.tsv
+    reason: Missing output files: results/extract/2014/test/extractions.jsonl; Input files updated by another job: results/prep/2014/test/entries.jsonl, results/resolve_ids/2014/test/resolved.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Thu Nov  5 07:50:52 2026]
+Finished jobid: 15 (Rule: extract)
+20 of 20 steps (100%) done
+Complete log(s): <openalex-root>/run-hpcsilver-test-tWGoYr/.snakemake/log/2026-11-05T064950.420962.snakemake.log
+Elapsed time: 1:01:02.191778

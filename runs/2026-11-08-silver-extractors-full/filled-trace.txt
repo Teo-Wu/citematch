@@ -1,0 +1,6 @@
+only gemma correct: 1262; llama title filled in: 1067
+gemma title empty: 1067 of 1067
+extractor	decided_by	entries	correct
+gemma	biblio	1067	1067
+llama	title_bm25	680	0
+llama	exact_title	387	0

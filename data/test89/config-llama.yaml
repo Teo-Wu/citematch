@@ -1,0 +1,18 @@
+# citematch config of the exploratory test89 run H5 (Llama-3.3-70B extraction).
+# Added by the test-set protocol. It equals the frozen config
+# data/test89/config.yaml except this comment, the extraction model,
+# extract.cache_dir and the default out_dir.
+in_dir: <repo>/data/test89/in
+out_dir: <repo>/data/test89/out-llama/title_bm25   # override per mode: --config mode=bm25 out_dir=<...>
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct   # exact string, part of the cache key
+  cache_dir: <repo>/data/test89/llm-cache-llama
+  endpoint: https://llm.scads.ai/v1          # live extraction, key from SCADS_API_KEY
+top_k: 50
+use_resolve_ids: false    # masked text, identifier path off, as on dev207
+max_error_ratio: 0.0      # any failed request stops the run
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15

@@ -1,0 +1,1913 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 21:16:29
+  Workflow ID: 2318b3f4-07d3-43b3-b256-7560a45d0083
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 all -d <openalex-root>/run-silverabl-final-JoS43X --configfile runs/2026-11-08-silver-ablations-final/config/biblio.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-silverabl-final-JoS43X
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml')]
+  Config MD5: d435acb8db3ffbe4d07ead8e1638dbac
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+retrieve       50
+export         50
+all             1
+total         101
+
+Select jobs to execute...
+Execute 15 jobs...
+
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2010/test/entries.jsonl, results/extract/2010/test/extractions.jsonl, results/resolve_ids/2010/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2010/test/decisions.jsonl, results/biblio/2010/test/steps.jsonl, results/biblio/2010/test/retrievals.jsonl
+    jobid: 137
+    benchmark: results/benchmarks/retrieve/biblio/2010/test.tsv
+    reason: Missing output files: results/biblio/2010/test/decisions.jsonl
+    wildcards: year=2010, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2005/test/entries.jsonl, results/extract/2005/test/extractions.jsonl, results/resolve_ids/2005/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2005/test/decisions.jsonl, results/biblio/2005/test/steps.jsonl, results/biblio/2005/test/retrievals.jsonl
+    jobid: 117
+    benchmark: results/benchmarks/retrieve/biblio/2005/test.tsv
+    reason: Missing output files: results/biblio/2005/test/decisions.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2002/test/entries.jsonl, results/extract/2002/test/extractions.jsonl, results/resolve_ids/2002/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2002/test/decisions.jsonl, results/biblio/2002/test/steps.jsonl, results/biblio/2002/test/retrievals.jsonl
+    jobid: 177
+    benchmark: results/benchmarks/retrieve/biblio/2002/test.tsv
+    reason: Missing output files: results/biblio/2002/test/decisions.jsonl
+    wildcards: year=2002, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2010/n2/entries.jsonl, results/extract/2010/n2/extractions.jsonl, results/resolve_ids/2010/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2010/n2/decisions.jsonl, results/biblio/2010/n2/steps.jsonl, results/biblio/2010/n2/retrievals.jsonl
+    jobid: 142
+    benchmark: results/benchmarks/retrieve/biblio/2010/n2.tsv
+    reason: Missing output files: results/biblio/2010/n2/decisions.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2016/n2/entries.jsonl, results/extract/2016/n2/extractions.jsonl, results/resolve_ids/2016/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2016/n2/decisions.jsonl, results/biblio/2016/n2/steps.jsonl, results/biblio/2016/n2/retrievals.jsonl
+    jobid: 82
+    benchmark: results/benchmarks/retrieve/biblio/2016/n2.tsv
+    reason: Missing output files: results/biblio/2016/n2/decisions.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2021/n2/entries.jsonl, results/extract/2021/n2/extractions.jsonl, results/resolve_ids/2021/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2021/n2/decisions.jsonl, results/biblio/2021/n2/steps.jsonl, results/biblio/2021/n2/retrievals.jsonl
+    jobid: 52
+    benchmark: results/benchmarks/retrieve/biblio/2021/n2.tsv
+    reason: Missing output files: results/biblio/2021/n2/decisions.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2009/n2/entries.jsonl, results/extract/2009/n2/extractions.jsonl, results/resolve_ids/2009/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2009/n2/decisions.jsonl, results/biblio/2009/n2/steps.jsonl, results/biblio/2009/n2/retrievals.jsonl
+    jobid: 252
+    benchmark: results/benchmarks/retrieve/biblio/2009/n2.tsv
+    reason: Missing output files: results/biblio/2009/n2/decisions.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2017/test/entries.jsonl, results/extract/2017/test/extractions.jsonl, results/resolve_ids/2017/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2017/test/decisions.jsonl, results/biblio/2017/test/steps.jsonl, results/biblio/2017/test/retrievals.jsonl
+    jobid: 187
+    benchmark: results/benchmarks/retrieve/biblio/2017/test.tsv
+    reason: Missing output files: results/biblio/2017/test/decisions.jsonl
+    wildcards: year=2017, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2006/test/entries.jsonl, results/extract/2006/test/extractions.jsonl, results/resolve_ids/2006/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2006/test/decisions.jsonl, results/biblio/2006/test/steps.jsonl, results/biblio/2006/test/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/biblio/2006/test.tsv
+    reason: Missing output files: results/biblio/2006/test/decisions.jsonl
+    wildcards: year=2006, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2014/n2/entries.jsonl, results/extract/2014/n2/extractions.jsonl, results/resolve_ids/2014/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2014/n2/decisions.jsonl, results/biblio/2014/n2/steps.jsonl, results/biblio/2014/n2/retrievals.jsonl
+    jobid: 132
+    benchmark: results/benchmarks/retrieve/biblio/2014/n2.tsv
+    reason: Missing output files: results/biblio/2014/n2/decisions.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2023/test/entries.jsonl, results/extract/2023/test/extractions.jsonl, results/resolve_ids/2023/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2023/test/decisions.jsonl, results/biblio/2023/test/steps.jsonl, results/biblio/2023/test/retrievals.jsonl
+    jobid: 207
+    benchmark: results/benchmarks/retrieve/biblio/2023/test.tsv
+    reason: Missing output files: results/biblio/2023/test/decisions.jsonl
+    wildcards: year=2023, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2003/n2/entries.jsonl, results/extract/2003/n2/extractions.jsonl, results/resolve_ids/2003/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2003/n2/decisions.jsonl, results/biblio/2003/n2/steps.jsonl, results/biblio/2003/n2/retrievals.jsonl
+    jobid: 102
+    benchmark: results/benchmarks/retrieve/biblio/2003/n2.tsv
+    reason: Missing output files: results/biblio/2003/n2/decisions.jsonl
+    wildcards: year=2003, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2015/n2/entries.jsonl, results/extract/2015/n2/extractions.jsonl, results/resolve_ids/2015/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2015/n2/decisions.jsonl, results/biblio/2015/n2/steps.jsonl, results/biblio/2015/n2/retrievals.jsonl
+    jobid: 162
+    benchmark: results/benchmarks/retrieve/biblio/2015/n2.tsv
+    reason: Missing output files: results/biblio/2015/n2/decisions.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2007/n2/entries.jsonl, results/extract/2007/n2/extractions.jsonl, results/resolve_ids/2007/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2007/n2/decisions.jsonl, results/biblio/2007/n2/steps.jsonl, results/biblio/2007/n2/retrievals.jsonl
+    jobid: 72
+    benchmark: results/benchmarks/retrieve/biblio/2007/n2.tsv
+    reason: Missing output files: results/biblio/2007/n2/decisions.jsonl
+    wildcards: year=2007, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:30 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2004/test/entries.jsonl, results/extract/2004/test/extractions.jsonl, results/resolve_ids/2004/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2004/test/decisions.jsonl, results/biblio/2004/test/steps.jsonl, results/biblio/2004/test/retrievals.jsonl
+    jobid: 37
+    benchmark: results/benchmarks/retrieve/biblio/2004/test.tsv
+    reason: Missing output files: results/biblio/2004/test/decisions.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=927035)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=926976)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=927010)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=926974)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=926984)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=926990)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=927025)
+Benchmark: unable to collect cpu and memory benchmark statistics: (pid=927044)
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '26' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 72 (Rule: retrieve)
+1 of 101 steps (1%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2003/test/entries.jsonl, results/extract/2003/test/extractions.jsonl, results/resolve_ids/2003/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2003/test/decisions.jsonl, results/biblio/2003/test/steps.jsonl, results/biblio/2003/test/retrievals.jsonl
+    jobid: 97
+    benchmark: results/benchmarks/retrieve/biblio/2003/test.tsv
+    reason: Missing output files: results/biblio/2003/test/decisions.jsonl
+    wildcards: year=2003, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 82 (Rule: retrieve)
+2 of 101 steps (2%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 162 (Rule: retrieve)
+3 of 101 steps (3%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 132 (Rule: retrieve)
+4 of 101 steps (4%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 142 (Rule: retrieve)
+5 of 101 steps (5%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 52 (Rule: retrieve)
+6 of 101 steps (6%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 252 (Rule: retrieve)
+7 of 101 steps (7%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 102 (Rule: retrieve)
+8 of 101 steps (8%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 37 (Rule: retrieve)
+9 of 101 steps (9%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 177 (Rule: retrieve)
+10 of 101 steps (10%) done
+Select jobs to execute...
+Execute 9 jobs...
+
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2023/n2/entries.jsonl, results/extract/2023/n2/extractions.jsonl, results/resolve_ids/2023/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2023/n2/decisions.jsonl, results/biblio/2023/n2/steps.jsonl, results/biblio/2023/n2/retrievals.jsonl
+    jobid: 212
+    benchmark: results/benchmarks/retrieve/biblio/2023/n2.tsv
+    reason: Missing output files: results/biblio/2023/n2/decisions.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2015/test/entries.jsonl, results/extract/2015/test/extractions.jsonl, results/resolve_ids/2015/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2015/test/decisions.jsonl, results/biblio/2015/test/steps.jsonl, results/biblio/2015/test/retrievals.jsonl
+    jobid: 157
+    benchmark: results/benchmarks/retrieve/biblio/2015/test.tsv
+    reason: Missing output files: results/biblio/2015/test/decisions.jsonl
+    wildcards: year=2015, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2007/n2.jsonl, results/prep/2007/n2/entries.jsonl, results/biblio/2007/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/n2.jsonl
+    jobid: 70
+    benchmark: results/benchmarks/export/biblio/2007/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/n2.jsonl; Input files updated by another job: results/biblio/2007/n2/decisions.jsonl
+    wildcards: year=2007, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2007/test/entries.jsonl, results/extract/2007/test/extractions.jsonl, results/resolve_ids/2007/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2007/test/decisions.jsonl, results/biblio/2007/test/steps.jsonl, results/biblio/2007/test/retrievals.jsonl
+    jobid: 67
+    benchmark: results/benchmarks/retrieve/biblio/2007/test.tsv
+    reason: Missing output files: results/biblio/2007/test/decisions.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2019/n2/entries.jsonl, results/extract/2019/n2/extractions.jsonl, results/resolve_ids/2019/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2019/n2/decisions.jsonl, results/biblio/2019/n2/steps.jsonl, results/biblio/2019/n2/retrievals.jsonl
+    jobid: 32
+    benchmark: results/benchmarks/retrieve/biblio/2019/n2.tsv
+    reason: Missing output files: results/biblio/2019/n2/decisions.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2013/n2/entries.jsonl, results/extract/2013/n2/extractions.jsonl, results/resolve_ids/2013/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2013/n2/decisions.jsonl, results/biblio/2013/n2/steps.jsonl, results/biblio/2013/n2/retrievals.jsonl
+    jobid: 232
+    benchmark: results/benchmarks/retrieve/biblio/2013/n2.tsv
+    reason: Missing output files: results/biblio/2013/n2/decisions.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2008/test/entries.jsonl, results/extract/2008/test/extractions.jsonl, results/resolve_ids/2008/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2008/test/decisions.jsonl, results/biblio/2008/test/steps.jsonl, results/biblio/2008/test/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/biblio/2008/test.tsv
+    reason: Missing output files: results/biblio/2008/test/decisions.jsonl
+    wildcards: year=2008, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2012/test/entries.jsonl, results/extract/2012/test/extractions.jsonl, results/resolve_ids/2012/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2012/test/decisions.jsonl, results/biblio/2012/test/steps.jsonl, results/biblio/2012/test/retrievals.jsonl
+    jobid: 87
+    benchmark: results/benchmarks/retrieve/biblio/2012/test.tsv
+    reason: Missing output files: results/biblio/2012/test/decisions.jsonl
+    wildcards: year=2012, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2005/n2/entries.jsonl, results/extract/2005/n2/extractions.jsonl, results/resolve_ids/2005/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2005/n2/decisions.jsonl, results/biblio/2005/n2/steps.jsonl, results/biblio/2005/n2/retrievals.jsonl
+    jobid: 122
+    benchmark: results/benchmarks/retrieve/biblio/2005/n2.tsv
+    reason: Missing output files: results/biblio/2005/n2/decisions.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 212 (Rule: retrieve)
+11 of 101 steps (11%) done
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 70 (Rule: export)
+12 of 101 steps (12%) done
+volume '55' and page '229' have more than 1000 works; only 1000 are returned
+Execute 2 jobs...
+
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2002/n2/entries.jsonl, results/extract/2002/n2/extractions.jsonl, results/resolve_ids/2002/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2002/n2/decisions.jsonl, results/biblio/2002/n2/steps.jsonl, results/biblio/2002/n2/retrievals.jsonl
+    jobid: 182
+    benchmark: results/benchmarks/retrieve/biblio/2002/n2.tsv
+    reason: Missing output files: results/biblio/2002/n2/decisions.jsonl
+    wildcards: year=2002, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2011/test/entries.jsonl, results/extract/2011/test/extractions.jsonl, results/resolve_ids/2011/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2011/test/decisions.jsonl, results/biblio/2011/test/steps.jsonl, results/biblio/2011/test/retrievals.jsonl
+    jobid: 147
+    benchmark: results/benchmarks/retrieve/biblio/2011/test.tsv
+    reason: Missing output files: results/biblio/2011/test/decisions.jsonl
+    wildcards: year=2011, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 232 (Rule: retrieve)
+13 of 101 steps (13%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:31 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2021/test/entries.jsonl, results/extract/2021/test/extractions.jsonl, results/resolve_ids/2021/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2021/test/decisions.jsonl, results/biblio/2021/test/steps.jsonl, results/biblio/2021/test/retrievals.jsonl
+    jobid: 47
+    benchmark: results/benchmarks/retrieve/biblio/2021/test.tsv
+    reason: Missing output files: results/biblio/2021/test/decisions.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:31 2026]
+Finished jobid: 122 (Rule: retrieve)
+14 of 101 steps (14%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:31 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2005/n2.jsonl, results/prep/2005/n2/entries.jsonl, results/biblio/2005/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/n2.jsonl
+    jobid: 120
+    benchmark: results/benchmarks/export/biblio/2005/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/n2.jsonl; Input files updated by another job: results/biblio/2005/n2/decisions.jsonl
+    wildcards: year=2005, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 182 (Rule: retrieve)
+15 of 101 steps (15%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2009/test/entries.jsonl, results/extract/2009/test/extractions.jsonl, results/resolve_ids/2009/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2009/test/decisions.jsonl, results/biblio/2009/test/steps.jsonl, results/biblio/2009/test/retrievals.jsonl
+    jobid: 247
+    benchmark: results/benchmarks/retrieve/biblio/2009/test.tsv
+    reason: Missing output files: results/biblio/2009/test/decisions.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 32 (Rule: retrieve)
+16 of 101 steps (16%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2019/n2.jsonl, results/prep/2019/n2/entries.jsonl, results/biblio/2019/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/n2.jsonl
+    jobid: 30
+    benchmark: results/benchmarks/export/biblio/2019/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/n2.jsonl; Input files updated by another job: results/biblio/2019/n2/decisions.jsonl
+    wildcards: year=2019, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 120 (Rule: export)
+17 of 101 steps (17%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2020/n2/entries.jsonl, results/extract/2020/n2/extractions.jsonl, results/resolve_ids/2020/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2020/n2/decisions.jsonl, results/biblio/2020/n2/steps.jsonl, results/biblio/2020/n2/retrievals.jsonl
+    jobid: 172
+    benchmark: results/benchmarks/retrieve/biblio/2020/n2.tsv
+    reason: Missing output files: results/biblio/2020/n2/decisions.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 97 (Rule: retrieve)
+18 of 101 steps (18%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2008/n2/entries.jsonl, results/extract/2008/n2/extractions.jsonl, results/resolve_ids/2008/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2008/n2/decisions.jsonl, results/biblio/2008/n2/steps.jsonl, results/biblio/2008/n2/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/biblio/2008/n2.tsv
+    reason: Missing output files: results/biblio/2008/n2/decisions.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 172 (Rule: retrieve)
+19 of 101 steps (19%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2014/test/entries.jsonl, results/extract/2014/test/extractions.jsonl, results/resolve_ids/2014/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2014/test/decisions.jsonl, results/biblio/2014/test/steps.jsonl, results/biblio/2014/test/retrievals.jsonl
+    jobid: 127
+    benchmark: results/benchmarks/retrieve/biblio/2014/test.tsv
+    reason: Missing output files: results/biblio/2014/test/decisions.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 30 (Rule: export)
+20 of 101 steps (20%) done
+Select jobs to execute...
+volume '1' and page '6' have more than 1000 works; only 1000 are returned
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2018/n2/entries.jsonl, results/extract/2018/n2/extractions.jsonl, results/resolve_ids/2018/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2018/n2/decisions.jsonl, results/biblio/2018/n2/steps.jsonl, results/biblio/2018/n2/retrievals.jsonl
+    jobid: 202
+    benchmark: results/benchmarks/retrieve/biblio/2018/n2.tsv
+    reason: Missing output files: results/biblio/2018/n2/decisions.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 12 (Rule: retrieve)
+21 of 101 steps (21%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2002/n2.jsonl, results/prep/2002/n2/entries.jsonl, results/biblio/2002/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/n2.jsonl
+    jobid: 180
+    benchmark: results/benchmarks/export/biblio/2002/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/n2.jsonl; Input files updated by another job: results/biblio/2002/n2/decisions.jsonl
+    wildcards: year=2002, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '7' and page '43' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 117 (Rule: retrieve)
+22 of 101 steps (22%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2013/n2.jsonl, results/prep/2013/n2/entries.jsonl, results/biblio/2013/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/n2.jsonl
+    jobid: 230
+    benchmark: results/benchmarks/export/biblio/2013/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/n2.jsonl; Input files updated by another job: results/biblio/2013/n2/decisions.jsonl
+    wildcards: year=2013, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 202 (Rule: retrieve)
+23 of 101 steps (23%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2018/n2.jsonl, results/prep/2018/n2/entries.jsonl, results/biblio/2018/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/n2.jsonl
+    jobid: 200
+    benchmark: results/benchmarks/export/biblio/2018/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/n2.jsonl; Input files updated by another job: results/biblio/2018/n2/decisions.jsonl
+    wildcards: year=2018, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 180 (Rule: export)
+24 of 101 steps (24%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2006/n2/entries.jsonl, results/extract/2006/n2/extractions.jsonl, results/resolve_ids/2006/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2006/n2/decisions.jsonl, results/biblio/2006/n2/steps.jsonl, results/biblio/2006/n2/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/biblio/2006/n2.tsv
+    reason: Missing output files: results/biblio/2006/n2/decisions.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:32 2026]
+Finished jobid: 230 (Rule: export)
+25 of 101 steps (25%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:32 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2001/n2/entries.jsonl, results/extract/2001/n2/extractions.jsonl, results/resolve_ids/2001/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2001/n2/decisions.jsonl, results/biblio/2001/n2/steps.jsonl, results/biblio/2001/n2/retrievals.jsonl
+    jobid: 222
+    benchmark: results/benchmarks/retrieve/biblio/2001/n2.tsv
+    reason: Missing output files: results/biblio/2001/n2/decisions.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 200 (Rule: export)
+26 of 101 steps (26%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2024/test/entries.jsonl, results/extract/2024/test/extractions.jsonl, results/resolve_ids/2024/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2024/test/decisions.jsonl, results/biblio/2024/test/steps.jsonl, results/biblio/2024/test/retrievals.jsonl
+    jobid: 107
+    benchmark: results/benchmarks/retrieve/biblio/2024/test.tsv
+    reason: Missing output files: results/biblio/2024/test/decisions.jsonl
+    wildcards: year=2024, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 22 (Rule: retrieve)
+27 of 101 steps (27%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2020/test/entries.jsonl, results/extract/2020/test/extractions.jsonl, results/resolve_ids/2020/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2020/test/decisions.jsonl, results/biblio/2020/test/steps.jsonl, results/biblio/2020/test/retrievals.jsonl
+    jobid: 167
+    benchmark: results/benchmarks/retrieve/biblio/2020/test.tsv
+    reason: Missing output files: results/biblio/2020/test/decisions.jsonl
+    wildcards: year=2020, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 17 (Rule: retrieve)
+28 of 101 steps (28%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2016/n2.jsonl, results/prep/2016/n2/entries.jsonl, results/biblio/2016/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/n2.jsonl
+    jobid: 80
+    benchmark: results/benchmarks/export/biblio/2016/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/n2.jsonl; Input files updated by another job: results/biblio/2016/n2/decisions.jsonl
+    wildcards: year=2016, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 222 (Rule: retrieve)
+29 of 101 steps (29%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2001/n2.jsonl, results/prep/2001/n2/entries.jsonl, results/biblio/2001/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/n2.jsonl
+    jobid: 220
+    benchmark: results/benchmarks/export/biblio/2001/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/n2.jsonl; Input files updated by another job: results/biblio/2001/n2/decisions.jsonl
+    wildcards: year=2001, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 80 (Rule: export)
+30 of 101 steps (30%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2016/test/entries.jsonl, results/extract/2016/test/extractions.jsonl, results/resolve_ids/2016/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2016/test/decisions.jsonl, results/biblio/2016/test/steps.jsonl, results/biblio/2016/test/retrievals.jsonl
+    jobid: 77
+    benchmark: results/benchmarks/retrieve/biblio/2016/test.tsv
+    reason: Missing output files: results/biblio/2016/test/decisions.jsonl
+    wildcards: year=2016, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 220 (Rule: export)
+31 of 101 steps (31%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2004/n2/entries.jsonl, results/extract/2004/n2/extractions.jsonl, results/resolve_ids/2004/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2004/n2/decisions.jsonl, results/biblio/2004/n2/steps.jsonl, results/biblio/2004/n2/retrievals.jsonl
+    jobid: 42
+    benchmark: results/benchmarks/retrieve/biblio/2004/n2.tsv
+    reason: Missing output files: results/biblio/2004/n2/decisions.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 3 (Rule: retrieve)
+32 of 101 steps (32%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2000/n2/entries.jsonl, results/extract/2000/n2/extractions.jsonl, results/resolve_ids/2000/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2000/n2/decisions.jsonl, results/biblio/2000/n2/steps.jsonl, results/biblio/2000/n2/retrievals.jsonl
+    jobid: 242
+    benchmark: results/benchmarks/retrieve/biblio/2000/n2.tsv
+    reason: Missing output files: results/biblio/2000/n2/decisions.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:33 2026]
+Finished jobid: 42 (Rule: retrieve)
+33 of 101 steps (33%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:33 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2023/n2.jsonl, results/prep/2023/n2/entries.jsonl, results/biblio/2023/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/n2.jsonl
+    jobid: 210
+    benchmark: results/benchmarks/export/biblio/2023/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/n2.jsonl; Input files updated by another job: results/biblio/2023/n2/decisions.jsonl
+    wildcards: year=2023, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:34 2026]
+Finished jobid: 242 (Rule: retrieve)
+34 of 101 steps (34%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:34 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2002/test.jsonl, results/prep/2002/test/entries.jsonl, results/biblio/2002/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/test.jsonl
+    jobid: 175
+    benchmark: results/benchmarks/export/biblio/2002/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/test.jsonl; Input files updated by another job: results/biblio/2002/test/decisions.jsonl
+    wildcards: year=2002, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:34 2026]
+Finished jobid: 210 (Rule: export)
+35 of 101 steps (35%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:34 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2018/test/entries.jsonl, results/extract/2018/test/extractions.jsonl, results/resolve_ids/2018/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2018/test/decisions.jsonl, results/biblio/2018/test/steps.jsonl, results/biblio/2018/test/retrievals.jsonl
+    jobid: 197
+    benchmark: results/benchmarks/retrieve/biblio/2018/test.tsv
+    reason: Missing output files: results/biblio/2018/test/decisions.jsonl
+    wildcards: year=2018, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:34 2026]
+Finished jobid: 175 (Rule: export)
+36 of 101 steps (36%) done
+volume '6' and page '37' have more than 1000 works; only 1000 are returned
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:34 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2004/n2.jsonl, results/prep/2004/n2/entries.jsonl, results/biblio/2004/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/n2.jsonl
+    jobid: 40
+    benchmark: results/benchmarks/export/biblio/2004/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/n2.jsonl; Input files updated by another job: results/biblio/2004/n2/decisions.jsonl
+    wildcards: year=2004, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:34 2026]
+Finished jobid: 40 (Rule: export)
+37 of 101 steps (37%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:34 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2003/n2.jsonl, results/prep/2003/n2/entries.jsonl, results/biblio/2003/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/n2.jsonl
+    jobid: 100
+    benchmark: results/benchmarks/export/biblio/2003/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/n2.jsonl; Input files updated by another job: results/biblio/2003/n2/decisions.jsonl
+    wildcards: year=2003, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:35 2026]
+Finished jobid: 100 (Rule: export)
+38 of 101 steps (38%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2010/n2.jsonl, results/prep/2010/n2/entries.jsonl, results/biblio/2010/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/n2.jsonl
+    jobid: 140
+    benchmark: results/benchmarks/export/biblio/2010/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/n2.jsonl; Input files updated by another job: results/biblio/2010/n2/decisions.jsonl
+    wildcards: year=2010, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:35 2026]
+Finished jobid: 140 (Rule: export)
+39 of 101 steps (39%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2011/n2/entries.jsonl, results/extract/2011/n2/extractions.jsonl, results/resolve_ids/2011/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2011/n2/decisions.jsonl, results/biblio/2011/n2/steps.jsonl, results/biblio/2011/n2/retrievals.jsonl
+    jobid: 152
+    benchmark: results/benchmarks/retrieve/biblio/2011/n2.tsv
+    reason: Missing output files: results/biblio/2011/n2/decisions.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '11' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:35 2026]
+Finished jobid: 152 (Rule: retrieve)
+40 of 101 steps (40%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:35 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2012/n2/entries.jsonl, results/extract/2012/n2/extractions.jsonl, results/resolve_ids/2012/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2012/n2/decisions.jsonl, results/biblio/2012/n2/steps.jsonl, results/biblio/2012/n2/retrievals.jsonl
+    jobid: 92
+    benchmark: results/benchmarks/retrieve/biblio/2012/n2.tsv
+    reason: Missing output files: results/biblio/2012/n2/decisions.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:36 2026]
+Finished jobid: 92 (Rule: retrieve)
+41 of 101 steps (41%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:36 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2008/test.jsonl, results/prep/2008/test/entries.jsonl, results/biblio/2008/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/test.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/biblio/2008/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/test.jsonl; Input files updated by another job: results/biblio/2008/test/decisions.jsonl
+    wildcards: year=2008, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:36 2026]
+Finished jobid: 1 (Rule: export)
+42 of 101 steps (42%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:36 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2022/n2/entries.jsonl, results/extract/2022/n2/extractions.jsonl, results/resolve_ids/2022/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2022/n2/decisions.jsonl, results/biblio/2022/n2/steps.jsonl, results/biblio/2022/n2/retrievals.jsonl
+    jobid: 62
+    benchmark: results/benchmarks/retrieve/biblio/2022/n2.tsv
+    reason: Missing output files: results/biblio/2022/n2/decisions.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:37 2026]
+Finished jobid: 67 (Rule: retrieve)
+43 of 101 steps (43%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:37 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2007/test.jsonl, results/prep/2007/test/entries.jsonl, results/biblio/2007/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/test.jsonl
+    jobid: 65
+    benchmark: results/benchmarks/export/biblio/2007/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/test.jsonl; Input files updated by another job: results/biblio/2007/test/decisions.jsonl
+    wildcards: year=2007, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '11' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:37 2026]
+Finished jobid: 127 (Rule: retrieve)
+44 of 101 steps (44%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:37 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2019/test/entries.jsonl, results/extract/2019/test/extractions.jsonl, results/resolve_ids/2019/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2019/test/decisions.jsonl, results/biblio/2019/test/steps.jsonl, results/biblio/2019/test/retrievals.jsonl
+    jobid: 27
+    benchmark: results/benchmarks/retrieve/biblio/2019/test.tsv
+    reason: Missing output files: results/biblio/2019/test/decisions.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:37 2026]
+Finished jobid: 62 (Rule: retrieve)
+45 of 101 steps (45%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:37 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2013/test/entries.jsonl, results/extract/2013/test/extractions.jsonl, results/resolve_ids/2013/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2013/test/decisions.jsonl, results/biblio/2013/test/steps.jsonl, results/biblio/2013/test/retrievals.jsonl
+    jobid: 227
+    benchmark: results/benchmarks/retrieve/biblio/2013/test.tsv
+    reason: Missing output files: results/biblio/2013/test/decisions.jsonl
+    wildcards: year=2013, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:37 2026]
+Finished jobid: 65 (Rule: export)
+46 of 101 steps (46%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:37 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2001/test/entries.jsonl, results/extract/2001/test/extractions.jsonl, results/resolve_ids/2001/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2001/test/decisions.jsonl, results/biblio/2001/test/steps.jsonl, results/biblio/2001/test/retrievals.jsonl
+    jobid: 217
+    benchmark: results/benchmarks/retrieve/biblio/2001/test.tsv
+    reason: Missing output files: results/biblio/2001/test/decisions.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:39 2026]
+Finished jobid: 147 (Rule: retrieve)
+47 of 101 steps (47%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:39 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2015/n2.jsonl, results/prep/2015/n2/entries.jsonl, results/biblio/2015/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/n2.jsonl
+    jobid: 160
+    benchmark: results/benchmarks/export/biblio/2015/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/n2.jsonl; Input files updated by another job: results/biblio/2015/n2/decisions.jsonl
+    wildcards: year=2015, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:39 2026]
+Finished jobid: 160 (Rule: export)
+48 of 101 steps (48%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:39 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2009/n2.jsonl, results/prep/2009/n2/entries.jsonl, results/biblio/2009/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/n2.jsonl
+    jobid: 250
+    benchmark: results/benchmarks/export/biblio/2009/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/n2.jsonl; Input files updated by another job: results/biblio/2009/n2/decisions.jsonl
+    wildcards: year=2009, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:39 2026]
+Finished jobid: 250 (Rule: export)
+49 of 101 steps (49%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:39 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2024/n2/entries.jsonl, results/extract/2024/n2/extractions.jsonl, results/resolve_ids/2024/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2024/n2/decisions.jsonl, results/biblio/2024/n2/steps.jsonl, results/biblio/2024/n2/retrievals.jsonl
+    jobid: 112
+    benchmark: results/benchmarks/retrieve/biblio/2024/n2.tsv
+    reason: Missing output files: results/biblio/2024/n2/decisions.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:40 2026]
+Finished jobid: 112 (Rule: retrieve)
+50 of 101 steps (50%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:40 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2024/n2.jsonl, results/prep/2024/n2/entries.jsonl, results/biblio/2024/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/n2.jsonl
+    jobid: 110
+    benchmark: results/benchmarks/export/biblio/2024/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/n2.jsonl; Input files updated by another job: results/biblio/2024/n2/decisions.jsonl
+    wildcards: year=2024, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '17' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:40 2026]
+Finished jobid: 110 (Rule: export)
+51 of 101 steps (50%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:40 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2011/test.jsonl, results/prep/2011/test/entries.jsonl, results/biblio/2011/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/test.jsonl
+    jobid: 145
+    benchmark: results/benchmarks/export/biblio/2011/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/test.jsonl; Input files updated by another job: results/biblio/2011/test/decisions.jsonl
+    wildcards: year=2011, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:40 2026]
+Finished jobid: 247 (Rule: retrieve)
+52 of 101 steps (51%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:40 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2000/n2.jsonl, results/prep/2000/n2/entries.jsonl, results/biblio/2000/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/n2.jsonl
+    jobid: 240
+    benchmark: results/benchmarks/export/biblio/2000/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/n2.jsonl; Input files updated by another job: results/biblio/2000/n2/decisions.jsonl
+    wildcards: year=2000, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:40 2026]
+Finished jobid: 240 (Rule: export)
+53 of 101 steps (52%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:40 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2011/n2.jsonl, results/prep/2011/n2/entries.jsonl, results/biblio/2011/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/n2.jsonl
+    jobid: 150
+    benchmark: results/benchmarks/export/biblio/2011/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/n2.jsonl; Input files updated by another job: results/biblio/2011/n2/decisions.jsonl
+    wildcards: year=2011, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:40 2026]
+Finished jobid: 145 (Rule: export)
+54 of 101 steps (53%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:40 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2006/n2.jsonl, results/prep/2006/n2/entries.jsonl, results/biblio/2006/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/n2.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/biblio/2006/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/n2.jsonl; Input files updated by another job: results/biblio/2006/n2/decisions.jsonl
+    wildcards: year=2006, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '2010' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 150 (Rule: export)
+55 of 101 steps (54%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2020/n2.jsonl, results/prep/2020/n2/entries.jsonl, results/biblio/2020/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/n2.jsonl
+    jobid: 170
+    benchmark: results/benchmarks/export/biblio/2020/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/n2.jsonl; Input files updated by another job: results/biblio/2020/n2/decisions.jsonl
+    wildcards: year=2020, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 20 (Rule: export)
+56 of 101 steps (55%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2004/test.jsonl, results/prep/2004/test/entries.jsonl, results/biblio/2004/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/test.jsonl
+    jobid: 35
+    benchmark: results/benchmarks/export/biblio/2004/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/test.jsonl; Input files updated by another job: results/biblio/2004/test/decisions.jsonl
+    wildcards: year=2004, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '2' and page '16' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 170 (Rule: export)
+57 of 101 steps (56%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2014/test.jsonl, results/prep/2014/test/entries.jsonl, results/biblio/2014/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/test.jsonl
+    jobid: 125
+    benchmark: results/benchmarks/export/biblio/2014/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/test.jsonl; Input files updated by another job: results/biblio/2014/test/decisions.jsonl
+    wildcards: year=2014, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 35 (Rule: export)
+58 of 101 steps (57%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2005/test.jsonl, results/prep/2005/test/entries.jsonl, results/biblio/2005/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/test.jsonl
+    jobid: 115
+    benchmark: results/benchmarks/export/biblio/2005/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/test.jsonl; Input files updated by another job: results/biblio/2005/test/decisions.jsonl
+    wildcards: year=2005, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 217 (Rule: retrieve)
+59 of 101 steps (58%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2003/test.jsonl, results/prep/2003/test/entries.jsonl, results/biblio/2003/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/test.jsonl
+    jobid: 95
+    benchmark: results/benchmarks/export/biblio/2003/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/test.jsonl; Input files updated by another job: results/biblio/2003/test/decisions.jsonl
+    wildcards: year=2003, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 125 (Rule: export)
+60 of 101 steps (59%) done
+volume '2' and page '4' have more than 1000 works; only 1000 are returned
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2014/n2.jsonl, results/prep/2014/n2/entries.jsonl, results/biblio/2014/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/n2.jsonl
+    jobid: 130
+    benchmark: results/benchmarks/export/biblio/2014/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/n2.jsonl; Input files updated by another job: results/biblio/2014/n2/decisions.jsonl
+    wildcards: year=2014, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 115 (Rule: export)
+61 of 101 steps (60%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2022/test/entries.jsonl, results/extract/2022/test/extractions.jsonl, results/resolve_ids/2022/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2022/test/decisions.jsonl, results/biblio/2022/test/steps.jsonl, results/biblio/2022/test/retrievals.jsonl
+    jobid: 57
+    benchmark: results/benchmarks/retrieve/biblio/2022/test.tsv
+    reason: Missing output files: results/biblio/2022/test/decisions.jsonl
+    wildcards: year=2022, chunk=test
+    resources: tmpdir=/tmp
+volume '30' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:41 2026]
+Finished jobid: 95 (Rule: export)
+62 of 101 steps (61%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:41 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2012/n2.jsonl, results/prep/2012/n2/entries.jsonl, results/biblio/2012/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/n2.jsonl
+    jobid: 90
+    benchmark: results/benchmarks/export/biblio/2012/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/n2.jsonl; Input files updated by another job: results/biblio/2012/n2/decisions.jsonl
+    wildcards: year=2012, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 130 (Rule: export)
+63 of 101 steps (62%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2022/n2.jsonl, results/prep/2022/n2/entries.jsonl, results/biblio/2022/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/n2.jsonl
+    jobid: 60
+    benchmark: results/benchmarks/export/biblio/2022/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/n2.jsonl; Input files updated by another job: results/biblio/2022/n2/decisions.jsonl
+    wildcards: year=2022, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 90 (Rule: export)
+64 of 101 steps (63%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2008/n2.jsonl, results/prep/2008/n2/entries.jsonl, results/biblio/2008/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/n2.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/biblio/2008/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/n2.jsonl; Input files updated by another job: results/biblio/2008/n2/decisions.jsonl
+    wildcards: year=2008, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 60 (Rule: export)
+65 of 101 steps (64%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2000/test/entries.jsonl, results/extract/2000/test/extractions.jsonl, results/resolve_ids/2000/test/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2000/test/decisions.jsonl, results/biblio/2000/test/steps.jsonl, results/biblio/2000/test/retrievals.jsonl
+    jobid: 237
+    benchmark: results/benchmarks/retrieve/biblio/2000/test.tsv
+    reason: Missing output files: results/biblio/2000/test/decisions.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 10 (Rule: export)
+66 of 101 steps (65%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2021/n2.jsonl, results/prep/2021/n2/entries.jsonl, results/biblio/2021/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/n2.jsonl
+    jobid: 50
+    benchmark: results/benchmarks/export/biblio/2021/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/n2.jsonl; Input files updated by another job: results/biblio/2021/n2/decisions.jsonl
+    wildcards: year=2021, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 87 (Rule: retrieve)
+67 of 101 steps (66%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2012/test.jsonl, results/prep/2012/test/entries.jsonl, results/biblio/2012/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/test.jsonl
+    jobid: 85
+    benchmark: results/benchmarks/export/biblio/2012/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/test.jsonl; Input files updated by another job: results/biblio/2012/test/decisions.jsonl
+    wildcards: year=2012, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '4' and page '5' have more than 1000 works; only 1000 are returned
+volume '30' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 50 (Rule: export)
+68 of 101 steps (67%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2009/test.jsonl, results/prep/2009/test/entries.jsonl, results/biblio/2009/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/test.jsonl
+    jobid: 245
+    benchmark: results/benchmarks/export/biblio/2009/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/test.jsonl; Input files updated by another job: results/biblio/2009/test/decisions.jsonl
+    wildcards: year=2009, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+volume '1' and page '8' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:42 2026]
+Finished jobid: 85 (Rule: export)
+69 of 101 steps (68%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2006/test.jsonl, results/prep/2006/test/entries.jsonl, results/biblio/2006/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/test.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/biblio/2006/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/test.jsonl; Input files updated by another job: results/biblio/2006/test/decisions.jsonl
+    wildcards: year=2006, chunk=test
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:43 2026]
+Finished jobid: 245 (Rule: export)
+70 of 101 steps (69%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:43 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-11-08-silver-ablations-final/config/biblio.yaml, results/prep/2017/n2/entries.jsonl, results/extract/2017/n2/extractions.jsonl, results/resolve_ids/2017/n2/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/biblio/2017/n2/decisions.jsonl, results/biblio/2017/n2/steps.jsonl, results/biblio/2017/n2/retrievals.jsonl
+    jobid: 192
+    benchmark: results/benchmarks/retrieve/biblio/2017/n2.tsv
+    reason: Missing output files: results/biblio/2017/n2/decisions.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 21:16:43 2026]
+Finished jobid: 15 (Rule: export)
+71 of 101 steps (70%) done
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:43 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2001/test.jsonl, results/prep/2001/test/entries.jsonl, results/biblio/2001/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/test.jsonl
+    jobid: 215
+    benchmark: results/benchmarks/export/biblio/2001/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/test.jsonl; Input files updated by another job: results/biblio/2001/test/decisions.jsonl
+    wildcards: year=2001, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:43 2026]
+Finished jobid: 192 (Rule: retrieve)
+72 of 101 steps (71%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:43 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2017/n2.jsonl, results/prep/2017/n2/entries.jsonl, results/biblio/2017/n2/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/n2.jsonl
+    jobid: 190
+    benchmark: results/benchmarks/export/biblio/2017/n2.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/n2.jsonl; Input files updated by another job: results/biblio/2017/n2/decisions.jsonl
+    wildcards: year=2017, chunk=n2
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:43 2026]
+Finished jobid: 215 (Rule: export)
+73 of 101 steps (72%) done
+[Sun Nov  8 21:16:43 2026]
+Finished jobid: 190 (Rule: export)
+74 of 101 steps (73%) done
+volume '2' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '13' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:44 2026]
+Finished jobid: 237 (Rule: retrieve)
+75 of 101 steps (74%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:44 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2000/test.jsonl, results/prep/2000/test/entries.jsonl, results/biblio/2000/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/test.jsonl
+    jobid: 235
+    benchmark: results/benchmarks/export/biblio/2000/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/test.jsonl; Input files updated by another job: results/biblio/2000/test/decisions.jsonl
+    wildcards: year=2000, chunk=test
+    resources: tmpdir=/tmp
+volume '43' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:44 2026]
+Finished jobid: 235 (Rule: export)
+76 of 101 steps (75%) done
+volume '14' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+volume '32' and page '1' have more than 1000 works; only 1000 are returned
+volume '22' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:45 2026]
+Finished jobid: 137 (Rule: retrieve)
+77 of 101 steps (76%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:45 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2010/test.jsonl, results/prep/2010/test/entries.jsonl, results/biblio/2010/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/test.jsonl
+    jobid: 135
+    benchmark: results/benchmarks/export/biblio/2010/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/test.jsonl; Input files updated by another job: results/biblio/2010/test/decisions.jsonl
+    wildcards: year=2010, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:16:46 2026]
+Finished jobid: 135 (Rule: export)
+78 of 101 steps (77%) done
+volume '2' and page '43' have more than 1000 works; only 1000 are returned
+volume '23' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '17' have more than 1000 works; only 1000 are returned
+volume '1' and page '69' have more than 1000 works; only 1000 are returned
+volume '3' and page '33' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:47 2026]
+Finished jobid: 227 (Rule: retrieve)
+79 of 101 steps (78%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:16:47 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2013/test.jsonl, results/prep/2013/test/entries.jsonl, results/biblio/2013/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/test.jsonl
+    jobid: 225
+    benchmark: results/benchmarks/export/biblio/2013/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/test.jsonl; Input files updated by another job: results/biblio/2013/test/decisions.jsonl
+    wildcards: year=2013, chunk=test
+    resources: tmpdir=/tmp
+volume '14' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:16:47 2026]
+Finished jobid: 225 (Rule: export)
+80 of 101 steps (79%) done
+volume '5' and page '61' have more than 1000 works; only 1000 are returned
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '43' and page '1' have more than 1000 works; only 1000 are returned
+volume '14' and page '1' have more than 1000 works; only 1000 are returned
+volume '16' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '1' have more than 1000 works; only 1000 are returned
+volume '37' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '1' have more than 1000 works; only 1000 are returned
+volume '27' and page '1' have more than 1000 works; only 1000 are returned
+volume '37' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '4' have more than 1000 works; only 1000 are returned
+volume '3' and page '11' have more than 1000 works; only 1000 are returned
+volume '34' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '1' have more than 1000 works; only 1000 are returned
+volume '7' and page '21' have more than 1000 works; only 1000 are returned
+volume '39' and page '1' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '24' and page '1' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '9' and page '27' have more than 1000 works; only 1000 are returned
+volume '1' and page '16' have more than 1000 works; only 1000 are returned
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '24' have more than 1000 works; only 1000 are returned
+volume '8' and page '55' have more than 1000 works; only 1000 are returned
+volume '10' and page '43' have more than 1000 works; only 1000 are returned
+volume '13' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '19' have more than 1000 works; only 1000 are returned
+volume '5' and page '11' have more than 1000 works; only 1000 are returned
+volume '7' and page '6' have more than 1000 works; only 1000 are returned
+volume '1' and page '31' have more than 1000 works; only 1000 are returned
+volume '4' and page '5' have more than 1000 works; only 1000 are returned
+volume '8' and page '30' have more than 1000 works; only 1000 are returned
+volume '1' and page '27' have more than 1000 works; only 1000 are returned
+volume '10' and page '17' have more than 1000 works; only 1000 are returned
+volume '8' and page '67' have more than 1000 works; only 1000 are returned
+volume '2' and page '21' have more than 1000 works; only 1000 are returned
+volume '4' and page '3' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '50' have more than 1000 works; only 1000 are returned
+volume '1' and page '58' have more than 1000 works; only 1000 are returned
+volume '4' and page '51' have more than 1000 works; only 1000 are returned
+volume '4' and page '34' have more than 1000 works; only 1000 are returned
+volume '2' and page '56' have more than 1000 works; only 1000 are returned
+volume '5' and page '32' have more than 1000 works; only 1000 are returned
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '19' have more than 1000 works; only 1000 are returned
+volume '2012' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '13' have more than 1000 works; only 1000 are returned
+volume '7' and page '16' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '81' have more than 1000 works; only 1000 are returned
+volume '3' and page '7' have more than 1000 works; only 1000 are returned
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '5' have more than 1000 works; only 1000 are returned
+volume '1' and page '10' have more than 1000 works; only 1000 are returned
+volume '5' and page '15' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '43' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '27' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '23' have more than 1000 works; only 1000 are returned
+volume '23' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '8' have more than 1000 works; only 1000 are returned
+volume '15' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '29' have more than 1000 works; only 1000 are returned
+volume '17' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '24' have more than 1000 works; only 1000 are returned
+volume '1' and page '9' have more than 1000 works; only 1000 are returned
+volume '4' and page '17' have more than 1000 works; only 1000 are returned
+volume '18' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '41' have more than 1000 works; only 1000 are returned
+volume '2' and page '29' have more than 1000 works; only 1000 are returned
+volume '5' and page '47' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '16' have more than 1000 works; only 1000 are returned
+volume '1' and page '63' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '65' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '12' have more than 1000 works; only 1000 are returned
+volume '5' and page '21' have more than 1000 works; only 1000 are returned
+volume '2' and page '43' have more than 1000 works; only 1000 are returned
+volume '2' and page '3' have more than 1000 works; only 1000 are returned
+volume '2' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '20' have more than 1000 works; only 1000 are returned
+volume '2' and page '59' have more than 1000 works; only 1000 are returned
+volume '6' and page '12' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '2011' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '29' have more than 1000 works; only 1000 are returned
+volume '6' and page '17' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '37' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '14' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '45' have more than 1000 works; only 1000 are returned
+volume '3' and page '15' have more than 1000 works; only 1000 are returned
+volume '4' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '3' have more than 1000 works; only 1000 are returned
+volume '7' and page '13' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:26 2026]
+Finished jobid: 197 (Rule: retrieve)
+81 of 101 steps (80%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:17:26 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2018/test.jsonl, results/prep/2018/test/entries.jsonl, results/biblio/2018/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/test.jsonl
+    jobid: 195
+    benchmark: results/benchmarks/export/biblio/2018/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/test.jsonl; Input files updated by another job: results/biblio/2018/test/decisions.jsonl
+    wildcards: year=2018, chunk=test
+    resources: tmpdir=/tmp
+volume '2' and page '40' have more than 1000 works; only 1000 are returned
+volume '7' and page '42' have more than 1000 works; only 1000 are returned
+volume '4' and page '20' have more than 1000 works; only 1000 are returned
+volume '4' and page '49' have more than 1000 works; only 1000 are returned
+volume '9' and page '53' have more than 1000 works; only 1000 are returned
+volume '4' and page '33' have more than 1000 works; only 1000 are returned
+volume '3' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:28 2026]
+Finished jobid: 195 (Rule: export)
+82 of 101 steps (81%) done
+volume '2' and page '75' have more than 1000 works; only 1000 are returned
+volume '27' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '13' have more than 1000 works; only 1000 are returned
+volume '8' and page '5' have more than 1000 works; only 1000 are returned
+volume '5' and page '19' have more than 1000 works; only 1000 are returned
+volume '15' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '11' have more than 1000 works; only 1000 are returned
+volume '6' and page '17' have more than 1000 works; only 1000 are returned
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '22' have more than 1000 works; only 1000 are returned
+volume '2' and page '26' have more than 1000 works; only 1000 are returned
+volume '5' and page '3' have more than 1000 works; only 1000 are returned
+volume '7' and page '49' have more than 1000 works; only 1000 are returned
+volume '3' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '51' have more than 1000 works; only 1000 are returned
+volume '2' and page '19' have more than 1000 works; only 1000 are returned
+volume '5' and page '11' have more than 1000 works; only 1000 are returned
+volume '1' and page '77' have more than 1000 works; only 1000 are returned
+volume '3' and page '67' have more than 1000 works; only 1000 are returned
+volume '4' and page '18' have more than 1000 works; only 1000 are returned
+volume '3' and page '43' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '7' and page '6' have more than 1000 works; only 1000 are returned
+volume '8' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '24' have more than 1000 works; only 1000 are returned
+volume '18' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '15' have more than 1000 works; only 1000 are returned
+volume '2' and page '9' have more than 1000 works; only 1000 are returned
+volume '5' and page '45' have more than 1000 works; only 1000 are returned
+volume '1' and page '13' have more than 1000 works; only 1000 are returned
+volume '1' and page '57' have more than 1000 works; only 1000 are returned
+volume '62' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '38' have more than 1000 works; only 1000 are returned
+volume '1' and page '17' have more than 1000 works; only 1000 are returned
+volume '4' and page '17' have more than 1000 works; only 1000 are returned
+volume '5' and page '39' have more than 1000 works; only 1000 are returned
+volume '8' and page '9' have more than 1000 works; only 1000 are returned
+volume '1' and page '53' have more than 1000 works; only 1000 are returned
+volume '6' and page '3' have more than 1000 works; only 1000 are returned
+volume '7' and page '61' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '59' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:46 2026]
+Finished jobid: 157 (Rule: retrieve)
+83 of 101 steps (82%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:17:46 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2015/test.jsonl, results/prep/2015/test/entries.jsonl, results/biblio/2015/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/test.jsonl
+    jobid: 155
+    benchmark: results/benchmarks/export/biblio/2015/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/test.jsonl; Input files updated by another job: results/biblio/2015/test/decisions.jsonl
+    wildcards: year=2015, chunk=test
+    resources: tmpdir=/tmp
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '16' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:48 2026]
+Finished jobid: 155 (Rule: export)
+84 of 101 steps (83%) done
+volume '63' and page '1' have more than 1000 works; only 1000 are returned
+volume '113' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '42' have more than 1000 works; only 1000 are returned
+volume '2' and page '75' have more than 1000 works; only 1000 are returned
+volume '7' and page '27' have more than 1000 works; only 1000 are returned
+volume '15' and page '1' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '26' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:50 2026]
+Finished jobid: 77 (Rule: retrieve)
+85 of 101 steps (84%) done
+Select jobs to execute...
+volume '3' and page '8' have more than 1000 works; only 1000 are returned
+Execute 1 jobs...
+
+[Sun Nov  8 21:17:50 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2016/test.jsonl, results/prep/2016/test/entries.jsonl, results/biblio/2016/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/test.jsonl
+    jobid: 75
+    benchmark: results/benchmarks/export/biblio/2016/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/test.jsonl; Input files updated by another job: results/biblio/2016/test/decisions.jsonl
+    wildcards: year=2016, chunk=test
+    resources: tmpdir=/tmp
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '7' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:17:51 2026]
+Finished jobid: 75 (Rule: export)
+86 of 101 steps (85%) done
+volume '2017' and page '5' have more than 1000 works; only 1000 are returned
+volume '10' and page '1' have more than 1000 works; only 1000 are returned
+volume '20' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '7' have more than 1000 works; only 1000 are returned
+volume '4' and page '4' have more than 1000 works; only 1000 are returned
+volume '38' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '31' have more than 1000 works; only 1000 are returned
+volume '1' and page '13' have more than 1000 works; only 1000 are returned
+volume '2015' and page '4' have more than 1000 works; only 1000 are returned
+volume '3' and page '31' have more than 1000 works; only 1000 are returned
+volume '4' and page '16' have more than 1000 works; only 1000 are returned
+volume '8' and page '31' have more than 1000 works; only 1000 are returned
+volume '4' and page '41' have more than 1000 works; only 1000 are returned
+volume '5' and page '33' have more than 1000 works; only 1000 are returned
+volume '6' and page '11' have more than 1000 works; only 1000 are returned
+volume '5' and page '43' have more than 1000 works; only 1000 are returned
+volume '10' and page '9' have more than 1000 works; only 1000 are returned
+volume '5' and page '15' have more than 1000 works; only 1000 are returned
+volume '8' and page '25' have more than 1000 works; only 1000 are returned
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '55' have more than 1000 works; only 1000 are returned
+volume '10' and page '37' have more than 1000 works; only 1000 are returned
+volume '5' and page '47' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '14' have more than 1000 works; only 1000 are returned
+volume '3' and page '3' have more than 1000 works; only 1000 are returned
+volume '2' and page '23' have more than 1000 works; only 1000 are returned
+volume '7' and page '5' have more than 1000 works; only 1000 are returned
+volume '1' and page '35' have more than 1000 works; only 1000 are returned
+volume '24' and page '1' have more than 1000 works; only 1000 are returned
+volume '62' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '3' have more than 1000 works; only 1000 are returned
+volume '3' and page '20' have more than 1000 works; only 1000 are returned
+volume '21' and page '1' have more than 1000 works; only 1000 are returned
+volume '9' and page '9' have more than 1000 works; only 1000 are returned
+volume '4' and page '5' have more than 1000 works; only 1000 are returned
+volume '8' and page '7' have more than 1000 works; only 1000 are returned
+volume '2015' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '43' have more than 1000 works; only 1000 are returned
+volume '8' and page '28' have more than 1000 works; only 1000 are returned
+volume '2021' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '4' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:03 2026]
+Finished jobid: 187 (Rule: retrieve)
+87 of 101 steps (86%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:18:03 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2017/test.jsonl, results/prep/2017/test/entries.jsonl, results/biblio/2017/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/test.jsonl
+    jobid: 185
+    benchmark: results/benchmarks/export/biblio/2017/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/test.jsonl; Input files updated by another job: results/biblio/2017/test/decisions.jsonl
+    wildcards: year=2017, chunk=test
+    resources: tmpdir=/tmp
+volume '5' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '25' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:04 2026]
+Finished jobid: 185 (Rule: export)
+88 of 101 steps (87%) done
+volume '1' and page '8' have more than 1000 works; only 1000 are returned
+volume '2021' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '45' have more than 1000 works; only 1000 are returned
+volume '2013' and page '3' have more than 1000 works; only 1000 are returned
+volume '5' and page '22' have more than 1000 works; only 1000 are returned
+volume '29' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '37' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '6' have more than 1000 works; only 1000 are returned
+volume '2' and page '3' have more than 1000 works; only 1000 are returned
+volume '4' and page '51' have more than 1000 works; only 1000 are returned
+volume '4' and page '17' have more than 1000 works; only 1000 are returned
+volume '4' and page '30' have more than 1000 works; only 1000 are returned
+volume '13' and page '1' have more than 1000 works; only 1000 are returned
+volume '14' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '31' have more than 1000 works; only 1000 are returned
+volume '2021' and page '1' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '2017' and page '3' have more than 1000 works; only 1000 are returned
+volume '6' and page '15' have more than 1000 works; only 1000 are returned
+volume '1' and page '6' have more than 1000 works; only 1000 are returned
+volume '8' and page '69' have more than 1000 works; only 1000 are returned
+volume '3' and page '8' have more than 1000 works; only 1000 are returned
+volume '3' and page '27' have more than 1000 works; only 1000 are returned
+volume '10' and page '13' have more than 1000 works; only 1000 are returned
+volume '12' and page '5' have more than 1000 works; only 1000 are returned
+volume '2016' and page '4' have more than 1000 works; only 1000 are returned
+volume '8' and page '67' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '11' have more than 1000 works; only 1000 are returned
+volume '9' and page '17' have more than 1000 works; only 1000 are returned
+volume '1' and page '12' have more than 1000 works; only 1000 are returned
+volume '3' and page '49' have more than 1000 works; only 1000 are returned
+volume '2' and page '5' have more than 1000 works; only 1000 are returned
+volume '1' and page '53' have more than 1000 works; only 1000 are returned
+volume '2' and page '4' have more than 1000 works; only 1000 are returned
+volume '3' and page '67' have more than 1000 works; only 1000 are returned
+volume '33' and page '1' have more than 1000 works; only 1000 are returned
+volume '4' and page '22' have more than 1000 works; only 1000 are returned
+volume '6' and page '45' have more than 1000 works; only 1000 are returned
+volume '5' and page '9' have more than 1000 works; only 1000 are returned
+volume '23' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '13' have more than 1000 works; only 1000 are returned
+volume '6' and page '20' have more than 1000 works; only 1000 are returned
+volume '2019' and page '1' have more than 1000 works; only 1000 are returned
+volume '5' and page '21' have more than 1000 works; only 1000 are returned
+volume '2' and page '3' have more than 1000 works; only 1000 are returned
+volume '1' and page '29' have more than 1000 works; only 1000 are returned
+volume '50' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '7' have more than 1000 works; only 1000 are returned
+volume '1' and page '81' have more than 1000 works; only 1000 are returned
+volume '51' and page '1' have more than 1000 works; only 1000 are returned
+volume '17' and page '1' have more than 1000 works; only 1000 are returned
+volume '57' and page '1' have more than 1000 works; only 1000 are returned
+volume '11' and page '7' have more than 1000 works; only 1000 are returned
+volume '5' and page '14' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:26 2026]
+Finished jobid: 27 (Rule: retrieve)
+89 of 101 steps (88%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:18:26 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2019/test.jsonl, results/prep/2019/test/entries.jsonl, results/biblio/2019/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/test.jsonl
+    jobid: 25
+    benchmark: results/benchmarks/export/biblio/2019/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/test.jsonl; Input files updated by another job: results/biblio/2019/test/decisions.jsonl
+    wildcards: year=2019, chunk=test
+    resources: tmpdir=/tmp
+volume '11' and page '23' have more than 1000 works; only 1000 are returned
+volume '1' and page '3' have more than 1000 works; only 1000 are returned
+volume '6' and page '6' have more than 1000 works; only 1000 are returned
+volume '3' and page '4' have more than 1000 works; only 1000 are returned
+volume '2' and page '10' have more than 1000 works; only 1000 are returned
+volume '2' and page '85' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:30 2026]
+Finished jobid: 25 (Rule: export)
+90 of 101 steps (89%) done
+volume '3' and page '57' have more than 1000 works; only 1000 are returned
+volume '4' and page '10' have more than 1000 works; only 1000 are returned
+volume '7' and page '31' have more than 1000 works; only 1000 are returned
+volume '7' and page '27' have more than 1000 works; only 1000 are returned
+volume '2' and page '19' have more than 1000 works; only 1000 are returned
+volume '2' and page '6' have more than 1000 works; only 1000 are returned
+volume '5' and page '8' have more than 1000 works; only 1000 are returned
+volume '9' and page '9' have more than 1000 works; only 1000 are returned
+volume '5' and page '5' have more than 1000 works; only 1000 are returned
+volume '7' and page '1' have more than 1000 works; only 1000 are returned
+volume '114' and page '1' have more than 1000 works; only 1000 are returned
+volume '26' and page '1' have more than 1000 works; only 1000 are returned
+volume '9' and page '11' have more than 1000 works; only 1000 are returned
+volume '1' and page '71' have more than 1000 works; only 1000 are returned
+volume '3' and page '37' have more than 1000 works; only 1000 are returned
+volume '2' and page '23' have more than 1000 works; only 1000 are returned
+volume '5' and page '53' have more than 1000 works; only 1000 are returned
+volume '6' and page '33' have more than 1000 works; only 1000 are returned
+volume '6' and page '6' have more than 1000 works; only 1000 are returned
+volume '9' and page '11' have more than 1000 works; only 1000 are returned
+volume '3' and page '34' have more than 1000 works; only 1000 are returned
+volume '3' and page '7' have more than 1000 works; only 1000 are returned
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '30' have more than 1000 works; only 1000 are returned
+volume '13' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '15' have more than 1000 works; only 1000 are returned
+volume '8' and page '39' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '73' have more than 1000 works; only 1000 are returned
+volume '3' and page '24' have more than 1000 works; only 1000 are returned
+volume '1' and page '26' have more than 1000 works; only 1000 are returned
+volume '3' and page '56' have more than 1000 works; only 1000 are returned
+volume '2' and page '56' have more than 1000 works; only 1000 are returned
+volume '20' and page '1' have more than 1000 works; only 1000 are returned
+volume '8' and page '51' have more than 1000 works; only 1000 are returned
+volume '6' and page '59' have more than 1000 works; only 1000 are returned
+volume '27' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '55' have more than 1000 works; only 1000 are returned
+volume '9' and page '10' have more than 1000 works; only 1000 are returned
+volume '6' and page '15' have more than 1000 works; only 1000 are returned
+volume '25' and page '1' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+volume '38' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '3' have more than 1000 works; only 1000 are returned
+volume '52' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '2' have more than 1000 works; only 1000 are returned
+volume '2' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '56' have more than 1000 works; only 1000 are returned
+volume '20' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '16' have more than 1000 works; only 1000 are returned
+volume '16' and page '1' have more than 1000 works; only 1000 are returned
+volume '6' and page '13' have more than 1000 works; only 1000 are returned
+volume '12' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:50 2026]
+Finished jobid: 207 (Rule: retrieve)
+91 of 101 steps (90%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:18:50 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2023/test.jsonl, results/prep/2023/test/entries.jsonl, results/biblio/2023/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/test.jsonl
+    jobid: 205
+    benchmark: results/benchmarks/export/biblio/2023/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/test.jsonl; Input files updated by another job: results/biblio/2023/test/decisions.jsonl
+    wildcards: year=2023, chunk=test
+    resources: tmpdir=/tmp
+volume '7' and page '5' have more than 1000 works; only 1000 are returned
+volume '1' and page '2' have more than 1000 works; only 1000 are returned
+volume '23' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '52' have more than 1000 works; only 1000 are returned
+volume '21' and page '1' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:53 2026]
+Finished jobid: 205 (Rule: export)
+92 of 101 steps (91%) done
+volume '2' and page '3' have more than 1000 works; only 1000 are returned
+volume '17' and page '3' have more than 1000 works; only 1000 are returned
+volume '5' and page '33' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:54 2026]
+Finished jobid: 47 (Rule: retrieve)
+93 of 101 steps (92%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:18:54 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2021/test.jsonl, results/prep/2021/test/entries.jsonl, results/biblio/2021/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/test.jsonl
+    jobid: 45
+    benchmark: results/benchmarks/export/biblio/2021/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/test.jsonl; Input files updated by another job: results/biblio/2021/test/decisions.jsonl
+    wildcards: year=2021, chunk=test
+    resources: tmpdir=/tmp
+volume '16' and page '3' have more than 1000 works; only 1000 are returned
+volume '1' and page '22' have more than 1000 works; only 1000 are returned
+volume '17' and page '3' have more than 1000 works; only 1000 are returned
+volume '1' and page '8' have more than 1000 works; only 1000 are returned
+volume '3' and page '5' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:55 2026]
+Finished jobid: 45 (Rule: export)
+94 of 101 steps (93%) done
+volume '28' and page '1' have more than 1000 works; only 1000 are returned
+volume '12' and page '7' have more than 1000 works; only 1000 are returned
+volume '16' and page '1' have more than 1000 works; only 1000 are returned
+volume '24' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '20' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:18:59 2026]
+Finished jobid: 167 (Rule: retrieve)
+95 of 101 steps (94%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:18:59 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2020/test.jsonl, results/prep/2020/test/entries.jsonl, results/biblio/2020/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/test.jsonl
+    jobid: 165
+    benchmark: results/benchmarks/export/biblio/2020/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/test.jsonl; Input files updated by another job: results/biblio/2020/test/decisions.jsonl
+    wildcards: year=2020, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:19:00 2026]
+Finished jobid: 165 (Rule: export)
+96 of 101 steps (95%) done
+volume '4' and page '14' have more than 1000 works; only 1000 are returned
+volume '12' and page '17' have more than 1000 works; only 1000 are returned
+volume '3' and page '67' have more than 1000 works; only 1000 are returned
+volume '2' and page '75' have more than 1000 works; only 1000 are returned
+volume '6' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '53' have more than 1000 works; only 1000 are returned
+volume '2' and page '25' have more than 1000 works; only 1000 are returned
+volume '8' and page '28' have more than 1000 works; only 1000 are returned
+volume '18' and page '3' have more than 1000 works; only 1000 are returned
+volume '4' and page '61' have more than 1000 works; only 1000 are returned
+volume '9' and page '24' have more than 1000 works; only 1000 are returned
+volume '6' and page '5' have more than 1000 works; only 1000 are returned
+volume '1' and page '71' have more than 1000 works; only 1000 are returned
+volume '9' and page '28' have more than 1000 works; only 1000 are returned
+volume '3' and page '50' have more than 1000 works; only 1000 are returned
+volume '1' and page '1' have more than 1000 works; only 1000 are returned
+volume '10' and page '45' have more than 1000 works; only 1000 are returned
+volume '19' and page '1' have more than 1000 works; only 1000 are returned
+volume '7' and page '7' have more than 1000 works; only 1000 are returned
+volume '22' and page '1' have more than 1000 works; only 1000 are returned
+volume '1' and page '24' have more than 1000 works; only 1000 are returned
+volume '9' and page '47' have more than 1000 works; only 1000 are returned
+volume '1' and page '5' have more than 1000 works; only 1000 are returned
+volume '9' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '28' have more than 1000 works; only 1000 are returned
+volume '8' and page '25' have more than 1000 works; only 1000 are returned
+volume '4' and page '55' have more than 1000 works; only 1000 are returned
+volume '3' and page '5' have more than 1000 works; only 1000 are returned
+volume '4' and page '67' have more than 1000 works; only 1000 are returned
+volume '11' and page '13' have more than 1000 works; only 1000 are returned
+volume '3' and page '19' have more than 1000 works; only 1000 are returned
+volume '5' and page '9' have more than 1000 works; only 1000 are returned
+volume '2' and page '48' have more than 1000 works; only 1000 are returned
+volume '30' and page '1' have more than 1000 works; only 1000 are returned
+volume '49' and page '1' have more than 1000 works; only 1000 are returned
+volume '2' and page '24' have more than 1000 works; only 1000 are returned
+volume '12' and page '9' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:19:27 2026]
+Finished jobid: 107 (Rule: retrieve)
+97 of 101 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:19:27 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2024/test.jsonl, results/prep/2024/test/entries.jsonl, results/biblio/2024/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/test.jsonl
+    jobid: 105
+    benchmark: results/benchmarks/export/biblio/2024/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/test.jsonl; Input files updated by another job: results/biblio/2024/test/decisions.jsonl
+    wildcards: year=2024, chunk=test
+    resources: tmpdir=/tmp
+volume '1' and page '68' have more than 1000 works; only 1000 are returned
+volume '2' and page '29' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:19:29 2026]
+Finished jobid: 105 (Rule: export)
+98 of 101 steps (97%) done
+volume '2' and page '64' have more than 1000 works; only 1000 are returned
+volume '4' and page '47' have more than 1000 works; only 1000 are returned
+volume '3' and page '1' have more than 1000 works; only 1000 are returned
+volume '3' and page '7' have more than 1000 works; only 1000 are returned
+volume '8' and page '35' have more than 1000 works; only 1000 are returned
+volume '6' and page '5' have more than 1000 works; only 1000 are returned
+volume '2' and page '27' have more than 1000 works; only 1000 are returned
+volume '7' and page '10' have more than 1000 works; only 1000 are returned
+volume '11' and page '25' have more than 1000 works; only 1000 are returned
+volume '1' and page '52' have more than 1000 works; only 1000 are returned
+volume '2' and page '71' have more than 1000 works; only 1000 are returned
+volume '1' and page '7' have more than 1000 works; only 1000 are returned
+[Sun Nov  8 21:20:05 2026]
+Finished jobid: 57 (Rule: retrieve)
+99 of 101 steps (98%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:20:05 2026]
+localrule export:
+    input: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in/2022/test.jsonl, results/prep/2022/test/entries.jsonl, results/biblio/2022/test/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/test.jsonl
+    jobid: 55
+    benchmark: results/benchmarks/export/biblio/2022/test.tsv
+    reason: Missing output files: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/test.jsonl; Input files updated by another job: results/biblio/2022/test/decisions.jsonl
+    wildcards: year=2022, chunk=test
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:20:06 2026]
+Finished jobid: 55 (Rule: export)
+100 of 101 steps (99%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 21:20:06 2026]
+localrule all:
+    input: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/n2.jsonl, results/biblio/2008/test/decisions.jsonl, results/biblio/2008/n2/decisions.jsonl, results/biblio/2006/test/decisions.jsonl, results/biblio/2006/n2/decisions.jsonl, results/biblio/2019/test/decisions.jsonl, results/biblio/2019/n2/decisions.jsonl, results/biblio/2004/test/decisions.jsonl, results/biblio/2004/n2/decisions.jsonl, results/biblio/2021/test/decisions.jsonl, results/biblio/2021/n2/decisions.jsonl, results/biblio/2022/test/decisions.jsonl, results/biblio/2022/n2/decisions.jsonl, results/biblio/2007/test/decisions.jsonl, results/biblio/2007/n2/decisions.jsonl, results/biblio/2016/test/decisions.jsonl, results/biblio/2016/n2/decisions.jsonl, results/biblio/2012/test/decisions.jsonl, results/biblio/2012/n2/decisions.jsonl, results/biblio/2003/test/decisions.jsonl, results/biblio/2003/n2/decisions.jsonl, results/biblio/2024/test/decisions.jsonl, results/biblio/2024/n2/decisions.jsonl, results/biblio/2005/test/decisions.jsonl, results/biblio/2005/n2/decisions.jsonl, results/biblio/2014/test/decisions.jsonl, results/biblio/2014/n2/decisions.jsonl, results/biblio/2010/test/decisions.jsonl, results/biblio/2010/n2/decisions.jsonl, results/biblio/2011/test/decisions.jsonl, results/biblio/2011/n2/decisions.jsonl, results/biblio/2015/test/decisions.jsonl, results/biblio/2015/n2/decisions.jsonl, results/biblio/2020/test/decisions.jsonl, results/biblio/2020/n2/decisions.jsonl, results/biblio/2002/test/decisions.jsonl, results/biblio/2002/n2/decisions.jsonl, results/biblio/2017/test/decisions.jsonl, results/biblio/2017/n2/decisions.jsonl, results/biblio/2018/test/decisions.jsonl, results/biblio/2018/n2/decisions.jsonl, results/biblio/2023/test/decisions.jsonl, results/biblio/2023/n2/decisions.jsonl, results/biblio/2001/test/decisions.jsonl, results/biblio/2001/n2/decisions.jsonl, results/biblio/2013/test/decisions.jsonl, results/biblio/2013/n2/decisions.jsonl, results/biblio/2000/test/decisions.jsonl, results/biblio/2000/n2/decisions.jsonl, results/biblio/2009/test/decisions.jsonl, results/biblio/2009/n2/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: results/biblio/2018/test/decisions.jsonl, results/biblio/2006/n2/decisions.jsonl, results/biblio/2010/n2/decisions.jsonl, results/biblio/2012/test/decisions.jsonl, results/biblio/2018/n2/decisions.jsonl, results/biblio/2001/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/n2.jsonl, results/biblio/2024/test/decisions.jsonl, results/biblio/2001/test/decisions.jsonl, results/biblio/2004/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/n2.jsonl, results/biblio/2008/n2/decisions.jsonl, results/biblio/2013/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/n2.jsonl, results/biblio/2022/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2012/n2.jsonl, results/biblio/2024/n2/decisions.jsonl, results/biblio/2015/test/decisions.jsonl, results/biblio/2020/test/decisions.jsonl, results/biblio/2009/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2011/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2021/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/test.jsonl, results/biblio/2002/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2023/test.jsonl, results/biblio/2013/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/n2.jsonl, results/biblio/2020/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2007/n2.jsonl, results/biblio/2021/test/decisions.jsonl, results/biblio/2021/n2/decisions.jsonl, results/biblio/2010/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2024/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/n2.jsonl, results/biblio/2022/n2/decisions.jsonl, results/biblio/2003/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2018/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/n2.jsonl, results/biblio/2019/n2/decisions.jsonl, results/biblio/2023/n2/decisions.jsonl, results/biblio/2011/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2013/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/test.jsonl, results/biblio/2009/n2/decisions.jsonl, results/biblio/2007/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2001/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2008/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2000/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2009/n2.jsonl, results/biblio/2011/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2019/n2.jsonl, results/biblio/2017/n2/decisions.jsonl, results/biblio/2008/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/test.jsonl, results/biblio/2003/n2/decisions.jsonl, results/biblio/2005/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2006/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2020/test.jsonl, results/biblio/2006/test/decisions.jsonl, results/biblio/2017/test/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2005/n2.jsonl, results/biblio/2023/test/decisions.jsonl, results/biblio/2016/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2004/n2.jsonl, results/biblio/2005/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2015/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2003/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/n2.jsonl, results/biblio/2019/test/decisions.jsonl, results/biblio/2000/n2/decisions.jsonl, results/biblio/2015/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2002/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2022/test.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2010/n2.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2017/test.jsonl, results/biblio/2012/n2/decisions.jsonl, results/biblio/2016/test/decisions.jsonl, results/biblio/2000/test/decisions.jsonl, results/biblio/2004/test/decisions.jsonl, results/biblio/2014/test/decisions.jsonl, results/biblio/2014/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2014/test.jsonl, results/biblio/2002/n2/decisions.jsonl, results/biblio/2007/n2/decisions.jsonl, <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run/2016/test.jsonl
+    resources: tmpdir=/tmp
+[Sun Nov  8 21:20:06 2026]
+Finished jobid: 0 (Rule: all)
+101 of 101 steps (100%) done
+Complete log(s): <openalex-root>/run-silverabl-final-JoS43X/.snakemake/log/2026-11-08T211629.971111.snakemake.log
+Elapsed time: 0:03:36.696534

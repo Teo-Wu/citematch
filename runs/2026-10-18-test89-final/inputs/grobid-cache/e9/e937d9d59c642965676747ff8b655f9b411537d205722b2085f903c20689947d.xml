@@ -1,0 +1,39 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Paralaw nets-cross-lingual sentence-level pretraining for legal text processing</title>
+		<author>
+			<persName><forename type="first">Ha-Thanh</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vu</forename><surname>Tran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Phuong</forename><forename type="middle">Minh</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Thi-Hai-Yen</forename><surname>Vuong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Minh</forename><surname>Quan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Chau</forename><forename type="middle">Minh</forename><surname>Bui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Binh</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tran</forename><surname>Dang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Minh</forename><forename type="middle">Le</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ken</forename><surname>Satoh</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

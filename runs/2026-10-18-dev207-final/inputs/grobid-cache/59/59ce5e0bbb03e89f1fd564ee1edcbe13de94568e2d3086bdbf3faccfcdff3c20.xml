@@ -1,0 +1,23 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">A scheme for efficient quantum computation with linear optics</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Knill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Laflamme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Milburn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">409</biblScope>
+			<biblScope unit="issue">6816</biblScope>
+			<biblScope unit="page" from="46" to="52" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>

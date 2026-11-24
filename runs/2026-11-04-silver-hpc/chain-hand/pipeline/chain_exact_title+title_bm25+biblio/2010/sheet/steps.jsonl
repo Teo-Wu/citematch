@@ -1,0 +1,5 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.08048819200485013, "entries_in": 2, "ok": 1, "no_match": 1, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 1.28840038087219e-05, "entries_in": 1, "ok": 0, "no_match": 1, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.06309209899336565, "entries_in": 1, "ok": 0, "no_match": 1, "error": 0}
+{"kind": "entry", "entry_id": "1003.2758#731b9d851326d97c7385527579d68c388ff1b825", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1012.4355#a9ca5fee020324da93b40905d84bcdbdc7f8aedd", "decided_by": null}

@@ -1,0 +1,12 @@
+{"kind": "step", "step": "title_bm25", "seconds": 7.437722185000894, "entries_in": 11, "ok": 6, "no_match": 5, "error": 0}
+{"kind": "entry", "entry_id": "quant-ph/0502106#b7653ccf221133ab77d48216dc25e1c14eb0d3e2", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "quant-ph/0502106#93ca47e3ad5e23d7a9c4479671eb7ce29a56f2c2", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "math/0502253#fc2613e14231e609c9087dab834e2e54b051a6d9", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "quant-ph/0503226#e1d3a89fee5ea5f6ede1117114449df0846a108e", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0504198#11381a1dc17d18f50ea2a930e452374f4343fd51", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "quant-ph/0506201#20041dbbefb3eeed8345451ace3a551ca2c85dc8", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "quant-ph/0506147#2880f425fbddb931dd98d80992ea1fa34a7c91ed", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0506133#11bba5f6e8fb3b4974cbbc4741abd66b917a7a2a", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "quant-ph/0507145#f0c84c00b72895f5f115bbedf8a313f77478b146", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0508218#4a4b82e52834863ad87d8c72342c1772b43dcdc9", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0510194#f92ca689522d092c14c39058dbcb8c10f4490feb", "decided_by": null}

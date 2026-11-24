@@ -1,0 +1,17 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Bob</forename><surname>Coecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Aleks</forename><surname>Kissinger</surname></persName>
+		</author>
+		<title level="m">The Compositional Structure of Multipartite Quantum Entanglement</title>
+		<meeting><address><addrLine>Berlin Heidelberg, Berlin, Heidelberg</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2010">2010</date>
+			<biblScope unit="page" from="297" to="308" />
+		</imprint>
+	</monogr>
+</biblStruct>

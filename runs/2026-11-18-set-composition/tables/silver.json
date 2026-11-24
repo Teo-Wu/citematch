@@ -1,0 +1,684 @@
+{
+  "by_discipline": {
+    "Computer Science": {
+      "all": 7418,
+      "dev/M": 564,
+      "dev/all": 2717,
+      "dev/both": 0,
+      "dev/pool": 2153,
+      "test/M": 1381,
+      "test/all": 4701,
+      "test/both": 0,
+      "test/pool": 3320
+    },
+    "Economics": {
+      "all": 41,
+      "dev/M": 0,
+      "dev/all": 15,
+      "dev/both": 0,
+      "dev/pool": 15,
+      "test/M": 22,
+      "test/all": 26,
+      "test/both": 0,
+      "test/pool": 4
+    },
+    "Electrical Engineering and Systems Science": {
+      "all": 278,
+      "dev/M": 9,
+      "dev/all": 52,
+      "dev/both": 0,
+      "dev/pool": 43,
+      "test/M": 62,
+      "test/all": 226,
+      "test/both": 0,
+      "test/pool": 164
+    },
+    "Mathematics": {
+      "all": 1538,
+      "dev/M": 76,
+      "dev/all": 464,
+      "dev/both": 0,
+      "dev/pool": 388,
+      "test/M": 318,
+      "test/all": 1074,
+      "test/both": 0,
+      "test/pool": 756
+    },
+    "Physics": {
+      "all": 29461,
+      "dev/M": 2771,
+      "dev/all": 7326,
+      "dev/both": 1,
+      "dev/pool": 4554,
+      "test/M": 7709,
+      "test/all": 22135,
+      "test/both": 19,
+      "test/pool": 14407
+    },
+    "Quantitative Biology": {
+      "all": 79,
+      "dev/M": 3,
+      "dev/all": 49,
+      "dev/both": 0,
+      "dev/pool": 46,
+      "test/M": 22,
+      "test/all": 30,
+      "test/both": 0,
+      "test/pool": 8
+    },
+    "Quantitative Finance": {
+      "all": 33,
+      "dev/M": 0,
+      "dev/all": 1,
+      "dev/both": 0,
+      "dev/pool": 1,
+      "test/M": 0,
+      "test/all": 32,
+      "test/both": 0,
+      "test/pool": 32
+    },
+    "Statistics": {
+      "all": 278,
+      "dev/M": 34,
+      "dev/all": 70,
+      "dev/both": 0,
+      "dev/pool": 36,
+      "test/M": 36,
+      "test/all": 208,
+      "test/both": 0,
+      "test/pool": 172
+    }
+  },
+  "by_era_bin": {
+    "2000-2004": {
+      "all": 211,
+      "dev/M": 35,
+      "dev/all": 35,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 176,
+      "test/all": 176,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2005-2009": {
+      "all": 582,
+      "dev/M": 93,
+      "dev/all": 93,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 489,
+      "test/all": 489,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2010-2014": {
+      "all": 1467,
+      "dev/M": 498,
+      "dev/all": 498,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 969,
+      "test/all": 969,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2015-2019": {
+      "all": 11127,
+      "dev/M": 607,
+      "dev/all": 2624,
+      "dev/both": 1,
+      "dev/pool": 2016,
+      "test/M": 1501,
+      "test/all": 8503,
+      "test/both": 19,
+      "test/pool": 6983
+    },
+    "2020-2024": {
+      "all": 25739,
+      "dev/M": 2224,
+      "dev/all": 7444,
+      "dev/both": 0,
+      "dev/pool": 5220,
+      "test/M": 6415,
+      "test/all": 18295,
+      "test/both": 0,
+      "test/pool": 11880
+    }
+  },
+  "by_form": {
+    "author_or_venue_only": {
+      "all": 109,
+      "dev/M": 6,
+      "dev/all": 37,
+      "dev/both": 0,
+      "dev/pool": 31,
+      "test/M": 16,
+      "test/all": 72,
+      "test/both": 0,
+      "test/pool": 56
+    },
+    "id_only": {
+      "all": 1778,
+      "dev/M": 146,
+      "dev/all": 405,
+      "dev/both": 0,
+      "dev/pool": 259,
+      "test/M": 489,
+      "test/all": 1373,
+      "test/both": 1,
+      "test/pool": 883
+    },
+    "multi_reference": {
+      "all": 168,
+      "dev/M": 15,
+      "dev/all": 48,
+      "dev/both": 0,
+      "dev/pool": 33,
+      "test/M": 48,
+      "test/all": 120,
+      "test/both": 0,
+      "test/pool": 72
+    },
+    "titled": {
+      "all": 24246,
+      "dev/M": 1950,
+      "dev/all": 7208,
+      "dev/both": 1,
+      "dev/pool": 5257,
+      "test/M": 5695,
+      "test/all": 17038,
+      "test/both": 0,
+      "test/pool": 11343
+    },
+    "titleless_journal": {
+      "all": 12825,
+      "dev/M": 1340,
+      "dev/all": 2996,
+      "dev/both": 0,
+      "dev/pool": 1656,
+      "test/M": 3302,
+      "test/all": 9829,
+      "test/both": 18,
+      "test/pool": 6509
+    }
+  },
+  "by_identifier": {
+    "arxiv": {
+      "all": 17408,
+      "dev/M": 1106,
+      "dev/all": 4006,
+      "dev/both": 1,
+      "dev/pool": 2899,
+      "test/M": 5355,
+      "test/all": 13402,
+      "test/both": 1,
+      "test/pool": 8046
+    },
+    "both": {
+      "all": 1171,
+      "dev/M": 289,
+      "dev/all": 455,
+      "dev/both": 0,
+      "dev/pool": 166,
+      "test/M": 303,
+      "test/all": 716,
+      "test/both": 0,
+      "test/pool": 413
+    },
+    "doi": {
+      "all": 8693,
+      "dev/M": 1063,
+      "dev/all": 2996,
+      "dev/both": 0,
+      "dev/pool": 1933,
+      "test/M": 1448,
+      "test/all": 5697,
+      "test/both": 0,
+      "test/pool": 4249
+    },
+    "none": {
+      "all": 11828,
+      "dev/M": 998,
+      "dev/all": 3231,
+      "dev/both": 0,
+      "dev/pool": 2233,
+      "test/M": 2443,
+      "test/all": 8597,
+      "test/both": 18,
+      "test/pool": 6136
+    },
+    "url_only": {
+      "all": 26,
+      "dev/M": 1,
+      "dev/all": 6,
+      "dev/both": 0,
+      "dev/pool": 5,
+      "test/M": 1,
+      "test/all": 20,
+      "test/both": 0,
+      "test/pool": 19
+    }
+  },
+  "by_type": {
+    "arXiv preprint": {
+      "all": 12130,
+      "dev/M": 827,
+      "dev/all": 3101,
+      "dev/both": 1,
+      "dev/pool": 2273,
+      "test/M": 3715,
+      "test/all": 9029,
+      "test/both": 1,
+      "test/pool": 5313
+    },
+    "book chapter": {
+      "all": 435,
+      "dev/M": 61,
+      "dev/all": 179,
+      "dev/both": 0,
+      "dev/pool": 118,
+      "test/M": 89,
+      "test/all": 256,
+      "test/both": 0,
+      "test/pool": 167
+    },
+    "conference paper": {
+      "all": 2317,
+      "dev/M": 196,
+      "dev/all": 873,
+      "dev/both": 0,
+      "dev/pool": 677,
+      "test/M": 439,
+      "test/all": 1444,
+      "test/both": 0,
+      "test/pool": 1005
+    },
+    "journal article": {
+      "all": 22404,
+      "dev/M": 2238,
+      "dev/all": 6046,
+      "dev/both": 0,
+      "dev/pool": 3808,
+      "test/M": 4974,
+      "test/all": 16358,
+      "test/both": 18,
+      "test/pool": 11366
+    },
+    "no venue": {
+      "all": 1016,
+      "dev/M": 80,
+      "dev/all": 274,
+      "dev/both": 0,
+      "dev/pool": 194,
+      "test/M": 187,
+      "test/all": 742,
+      "test/both": 0,
+      "test/pool": 555
+    },
+    "report": {
+      "all": 176,
+      "dev/M": 23,
+      "dev/all": 44,
+      "dev/both": 0,
+      "dev/pool": 21,
+      "test/M": 41,
+      "test/all": 132,
+      "test/both": 0,
+      "test/pool": 91
+    },
+    "software/data/web": {
+      "all": 449,
+      "dev/M": 16,
+      "dev/all": 107,
+      "dev/both": 0,
+      "dev/pool": 91,
+      "test/M": 64,
+      "test/all": 342,
+      "test/both": 0,
+      "test/pool": 278
+    },
+    "thesis": {
+      "all": 181,
+      "dev/M": 15,
+      "dev/all": 60,
+      "dev/both": 0,
+      "dev/pool": 45,
+      "test/M": 35,
+      "test/all": 121,
+      "test/both": 0,
+      "test/pool": 86
+    },
+    "unpublished": {
+      "all": 18,
+      "dev/M": 1,
+      "dev/all": 10,
+      "dev/both": 0,
+      "dev/pool": 9,
+      "test/M": 6,
+      "test/all": 8,
+      "test/both": 0,
+      "test/pool": 2
+    }
+  },
+  "by_year": {
+    "2000": {
+      "all": 32,
+      "dev/M": 1,
+      "dev/all": 1,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 31,
+      "test/all": 31,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2001": {
+      "all": 52,
+      "dev/M": 2,
+      "dev/all": 2,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 50,
+      "test/all": 50,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2002": {
+      "all": 57,
+      "dev/M": 0,
+      "dev/all": 0,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 57,
+      "test/all": 57,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2003": {
+      "all": 52,
+      "dev/M": 31,
+      "dev/all": 31,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 21,
+      "test/all": 21,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2004": {
+      "all": 18,
+      "dev/M": 1,
+      "dev/all": 1,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 17,
+      "test/all": 17,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2005": {
+      "all": 89,
+      "dev/M": 6,
+      "dev/all": 6,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 83,
+      "test/all": 83,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2006": {
+      "all": 79,
+      "dev/M": 20,
+      "dev/all": 20,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 59,
+      "test/all": 59,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2007": {
+      "all": 167,
+      "dev/M": 35,
+      "dev/all": 35,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 132,
+      "test/all": 132,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2008": {
+      "all": 68,
+      "dev/M": 8,
+      "dev/all": 8,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 60,
+      "test/all": 60,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2009": {
+      "all": 179,
+      "dev/M": 24,
+      "dev/all": 24,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 155,
+      "test/all": 155,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2010": {
+      "all": 323,
+      "dev/M": 5,
+      "dev/all": 5,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 318,
+      "test/all": 318,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2011": {
+      "all": 152,
+      "dev/M": 1,
+      "dev/all": 1,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 151,
+      "test/all": 151,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2012": {
+      "all": 369,
+      "dev/M": 155,
+      "dev/all": 155,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 214,
+      "test/all": 214,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2013": {
+      "all": 215,
+      "dev/M": 36,
+      "dev/all": 36,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 179,
+      "test/all": 179,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2014": {
+      "all": 408,
+      "dev/M": 301,
+      "dev/all": 301,
+      "dev/both": 0,
+      "dev/pool": 0,
+      "test/M": 107,
+      "test/all": 107,
+      "test/both": 0,
+      "test/pool": 0
+    },
+    "2015": {
+      "all": 1898,
+      "dev/M": 35,
+      "dev/all": 193,
+      "dev/both": 1,
+      "dev/pool": 157,
+      "test/M": 104,
+      "test/all": 1705,
+      "test/both": 0,
+      "test/pool": 1601
+    },
+    "2016": {
+      "all": 1949,
+      "dev/M": 31,
+      "dev/all": 345,
+      "dev/both": 0,
+      "dev/pool": 314,
+      "test/M": 318,
+      "test/all": 1604,
+      "test/both": 0,
+      "test/pool": 1286
+    },
+    "2017": {
+      "all": 2452,
+      "dev/M": 160,
+      "dev/all": 629,
+      "dev/both": 0,
+      "dev/pool": 469,
+      "test/M": 288,
+      "test/all": 1823,
+      "test/both": 0,
+      "test/pool": 1535
+    },
+    "2018": {
+      "all": 1554,
+      "dev/M": 16,
+      "dev/all": 561,
+      "dev/both": 0,
+      "dev/pool": 545,
+      "test/M": 208,
+      "test/all": 993,
+      "test/both": 19,
+      "test/pool": 766
+    },
+    "2019": {
+      "all": 3274,
+      "dev/M": 365,
+      "dev/all": 896,
+      "dev/both": 0,
+      "dev/pool": 531,
+      "test/M": 583,
+      "test/all": 2378,
+      "test/both": 0,
+      "test/pool": 1795
+    },
+    "2020": {
+      "all": 3760,
+      "dev/M": 337,
+      "dev/all": 939,
+      "dev/both": 0,
+      "dev/pool": 602,
+      "test/M": 955,
+      "test/all": 2821,
+      "test/both": 0,
+      "test/pool": 1866
+    },
+    "2021": {
+      "all": 4419,
+      "dev/M": 285,
+      "dev/all": 1376,
+      "dev/both": 0,
+      "dev/pool": 1091,
+      "test/M": 930,
+      "test/all": 3043,
+      "test/both": 0,
+      "test/pool": 2113
+    },
+    "2022": {
+      "all": 6045,
+      "dev/M": 795,
+      "dev/all": 1722,
+      "dev/both": 0,
+      "dev/pool": 927,
+      "test/M": 1785,
+      "test/all": 4323,
+      "test/both": 0,
+      "test/pool": 2538
+    },
+    "2023": {
+      "all": 5036,
+      "dev/M": 317,
+      "dev/all": 1653,
+      "dev/both": 0,
+      "dev/pool": 1336,
+      "test/M": 932,
+      "test/all": 3383,
+      "test/both": 0,
+      "test/pool": 2451
+    },
+    "2024": {
+      "all": 6479,
+      "dev/M": 490,
+      "dev/all": 1754,
+      "dev/both": 0,
+      "dev/pool": 1264,
+      "test/M": 1813,
+      "test/all": 4725,
+      "test/both": 0,
+      "test/pool": 2912
+    }
+  },
+  "papers": {
+    "split_by_role": {
+      "dev": {
+        "M_only": 347,
+        "both": 1,
+        "pool_only": 750
+      },
+      "test": {
+        "M_only": 951,
+        "both": 1,
+        "pool_only": 1671
+      }
+    },
+    "split_total": {
+      "dev": 1098,
+      "test": 2623
+    },
+    "with_kept_reference": {
+      "dev": 668,
+      "test": 1599
+    }
+  },
+  "references": {
+    "by_part": {
+      "dev": 10694,
+      "test": 28432
+    },
+    "by_part_role": {
+      "dev": {
+        "M": 3457,
+        "all": 10694,
+        "both": 1,
+        "pool": 7236
+      },
+      "test": {
+        "M": 9550,
+        "all": 28432,
+        "both": 19,
+        "pool": 18863
+      }
+    },
+    "total": 39126
+  }
+}

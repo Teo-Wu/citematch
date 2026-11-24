@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Text understanding from scratch\",\n  \"authors\": [\n    \"Zhang, Xiang\",\n    \"LeCun, Yann\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2015\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

@@ -1,0 +1,16 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Locality in the Everett interpretation of quantum field theory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Rubin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Found. Phys</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1495" to="1523" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>

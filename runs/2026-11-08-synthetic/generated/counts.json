@@ -1,0 +1,72 @@
+{
+  "arxiv_preprint": {
+    "B0": {
+      "absent": 44,
+      "present": 45
+    },
+    "B1": {
+      "absent": 44,
+      "present": 45
+    }
+  },
+  "book_chapter": {
+    "B0": {
+      "absent": 37,
+      "present": 38
+    },
+    "B1": {
+      "absent": 37,
+      "present": 38
+    }
+  },
+  "conference": {
+    "B0": {
+      "absent": 45,
+      "present": 45
+    },
+    "B1": {
+      "absent": 45,
+      "present": 45
+    }
+  },
+  "journal": {
+    "B0": {
+      "absent": 260,
+      "present": 261
+    },
+    "B1": {
+      "absent": 260,
+      "present": 261
+    }
+  },
+  "report": {
+    "B0": {
+      "absent": 37,
+      "present": 38
+    },
+    "B1": {
+      "absent": 37,
+      "present": 38
+    }
+  },
+  "software_data_web": {
+    "B0": {
+      "absent": 37,
+      "present": 38
+    },
+    "B1": {
+      "absent": 37,
+      "present": 38
+    }
+  },
+  "thesis": {
+    "B0": {
+      "absent": 37,
+      "present": 38
+    },
+    "B1": {
+      "absent": 37,
+      "present": 38
+    }
+  }
+}

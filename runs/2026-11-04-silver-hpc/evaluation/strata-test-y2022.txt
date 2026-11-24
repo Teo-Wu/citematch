@@ -1,0 +1,95 @@
+entries 4404, papers 171
+
+per class
+  arxiv_preprint: n=1682 papers=139 version=0.838 wilson=[0.820, 0.855] boot=[0.681, 0.885] duplicate=0.871 boot=[0.715, 0.917] lenient=0.905 boot=[0.736, 0.955] strict=0.838
+  book_chapter: n=44 papers=24 version=0.682 wilson=[0.534, 0.800] boot=[0.448, 0.824] duplicate=0.773 boot=[0.542, 0.909] lenient=0.841 boot=[0.667, 0.946] strict=0.682
+  conference: n=209 papers=50 version=0.833 wilson=[0.776, 0.877] boot=[0.745, 0.899] duplicate=0.861 boot=[0.767, 0.919] lenient=0.890 boot=[0.803, 0.941] strict=0.833
+  journal: n=2291 papers=81 version=0.682 wilson=[0.663, 0.701] boot=[0.548, 0.801] duplicate=0.686 boot=[0.552, 0.807] lenient=0.712 boot=[0.572, 0.837] strict=0.682
+  no_venue: n=86 papers=29 version=0.651 wilson=[0.546, 0.743] boot=[0.372, 0.849] duplicate=0.663 boot=[0.382, 0.861] lenient=0.698 boot=[0.432, 0.886] strict=0.651
+  report: n=23 papers=8 version=0.783 wilson=[0.581, 0.903] boot=[0.500, 1.000] duplicate=0.826 boot=[0.600, 1.000] lenient=0.957 boot=[0.867, 1.000] strict=0.783
+  software_data_web: n=45 papers=20 version=0.889 wilson=[0.765, 0.952] boot=[0.750, 0.982] duplicate=0.889 boot=[0.750, 0.982] lenient=0.889 boot=[0.750, 0.982] strict=0.889
+  thesis: n=23 papers=13 version=0.783 wilson=[0.581, 0.903] boot=[0.593, 1.000] duplicate=0.870 boot=[0.765, 1.000] lenient=0.957 boot=[0.905, 1.000] strict=0.783
+  unpublished: n=1 papers=1 version=1.000 wilson= boot= duplicate=1.000 boot= lenient=1.000 boot= strict=1.000 (no interval: n < 20)
+
+overall (standardised to the real shares, renormalised to the covered classes; coverage = real share they cover)
+  overall_version: 0.718 [0.599, 0.809]
+  overall_duplicate: 0.734 [0.610, 0.826]
+  overall_lenient: 0.764 [0.638, 0.860]
+  overall_strict: 0.718 [0.599, 0.809]
+  coverage: 1.000 [0.998, 1.000]
+  link_rate_pos: 0.792 [0.668, 0.887]
+  falselink: - 
+  cell_overall_version: 0.689 [0.634, 0.753]
+  cell_coverage: 0.990 [0.978, 0.990]
+  cell_overall_duplicate: 0.705 [0.649, 0.768]
+  cell_overall_lenient: 0.733 [0.679, 0.798]
+  cell_overall_strict: 0.689 [0.634, 0.753]
+
+cells class|form (version / duplicate / lenient / strict)
+  arxiv_preprint|id_only: n=112 real=0.013 0.071 / 0.071 / 0.071 / 0.071
+  arxiv_preprint|multi_reference: n=1 real=0.001 1.000 / 1.000 / 1.000 / 1.000
+  arxiv_preprint|titled: n=1550 real=0.083 0.901 / 0.937 / 0.974 / 0.901
+  arxiv_preprint|titleless_journal: n=19 real=0.007 0.211 / 0.211 / 0.263 / 0.211
+  book_chapter|author_or_venue_only: n=3 real=0.006 0.333 / 0.667 / 0.667 / 0.333
+  book_chapter|id_only: n=2 real=0.000 0.500 / 0.500 / 0.500 / 0.500
+  book_chapter|titled: n=37 real=0.043 0.757 / 0.811 / 0.892 / 0.757
+  book_chapter|titleless_journal: n=2 real=0.002 0.000 / 0.500 / 0.500 / 0.000
+  conference|author_or_venue_only: n=1 real=0.001 0.000 / 0.000 / 0.000 / 0.000
+  conference|id_only: n=2 real=0.000 0.500 / 0.500 / 0.500 / 0.500
+  conference|multi_reference: n=1 real=0.001 1.000 / 1.000 / 1.000 / 1.000
+  conference|titled: n=200 real=0.102 0.850 / 0.880 / 0.910 / 0.850
+  conference|titleless_journal: n=5 real=0.003 0.400 / 0.400 / 0.400 / 0.400
+  journal|multi_reference: n=7 real=0.009 0.857 / 0.857 / 0.857 / 0.857
+  journal|titled: n=1322 real=0.297 0.910 / 0.916 / 0.959 / 0.910
+  journal|titleless_journal: n=962 real=0.309 0.368 / 0.369 / 0.371 / 0.368
+  no_venue|author_or_venue_only: n=5 real=0.008 0.200 / 0.200 / 0.200 / 0.200
+  no_venue|id_only: n=4 real=0.000 0.250 / 0.250 / 0.250 / 0.250
+  no_venue|titled: n=60 real=0.071 0.883 / 0.900 / 0.950 / 0.883
+  no_venue|titleless_journal: n=17 real=0.005 0.059 / 0.059 / 0.059 / 0.059
+  report|titled: n=22 real=0.004 0.773 / 0.818 / 0.955 / 0.773
+  report|titleless_journal: n=1 real=0.000 1.000 / 1.000 / 1.000 / 1.000
+  software_data_web|id_only: n=6 real=0.000 0.833 / 0.833 / 0.833 / 0.833
+  software_data_web|titled: n=38 real=0.015 0.895 / 0.895 / 0.895 / 0.895
+  software_data_web|titleless_journal: n=1 real=0.000 1.000 / 1.000 / 1.000 / 1.000
+  thesis|id_only: n=1 real=0.000 1.000 / 1.000 / 1.000 / 1.000
+  thesis|titled: n=22 real=0.008 0.773 / 0.864 / 0.955 / 0.773
+  unpublished|titled: n=1 real=0.001 1.000 / 1.000 / 1.000 / 1.000
+
+negatives N2: n=0 linked=0 false-link rate=- wilson=
+
+axes (set vs real, pp difference)
+  form
+    author_or_venue_only: set=0.002 real=0.023 diff=-2.1 pp ok
+    body_fragment: set=0.000 real=0.001 diff=-0.1 pp ok
+    id_only: set=0.029 real=0.014 diff=+1.5 pp ok
+    multi_reference: set=0.002 real=0.012 diff=-1.0 pp ok
+    titled: set=0.738 real=0.624 diff=+11.4 pp OUT
+    titleless_journal: set=0.229 real=0.326 diff=-9.7 pp OUT
+  identifier
+    arxiv: set=0.494 real=0.144 diff=+35.0 pp OUT
+    both: set=0.013 real=0.013 diff=-0.0 pp ok
+    doi: set=0.203 real=0.053 diff=+15.0 pp OUT
+    none: set=0.290 real=0.772 diff=-48.2 pp OUT
+    url_only: set=0.000 real=0.019 diff=-1.9 pp ok
+  discipline
+    Computer Science: set=0.116 real=0.229 diff=-11.3 pp OUT
+    Economics: set=0.006 real=0.003 diff=+0.3 pp ok
+    Electrical Engineering and Systems Science: set=0.002 real=0.016 diff=-1.4 pp ok
+    Mathematics: set=0.025 real=0.129 diff=-10.5 pp OUT
+    Physics: set=0.849 real=0.591 diff=+25.7 pp OUT
+    Quantitative Biology: set=0.000 real=0.011 diff=-1.0 pp ok
+    Quantitative Finance: set=0.001 real=0.002 diff=-0.1 pp ok
+    Statistics: set=0.002 real=0.019 diff=-1.7 pp ok
+  rule_target
+    arxiv_preprint: set=0.382 real=0.105 diff=+27.7 pp OUT
+    book_chapter: set=0.010 real=0.052 diff=-4.2 pp ok
+    conference: set=0.047 real=0.107 diff=-5.9 pp OUT
+    journal: set=0.520 real=0.616 diff=-9.6 pp OUT
+    no_venue: set=0.020 real=0.085 diff=-6.6 pp OUT
+    report: set=0.005 real=0.005 diff=-0.0 pp ok
+    software_data_web: set=0.010 real=0.019 diff=-0.9 pp ok
+    thesis: set=0.005 real=0.008 diff=-0.3 pp ok
+    unpublished: set=0.000 real=0.002 diff=-0.2 pp ok
+  era
+    <=2022: set=1.000 real=0.790 diff=+21.0 pp OUT
+    >=2023: set=0.000 real=0.210 diff=-21.0 pp OUT

@@ -1,0 +1,36 @@
+<biblStruct >
+	<analytic>
+		<author>
+			<persName><forename type="first">G</forename><surname>Carleo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cirac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cranmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Daudet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schuld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tishby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Vogt-Maranto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zdeborová</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Machine Learning and the Physical Sciences</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page">45002</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>

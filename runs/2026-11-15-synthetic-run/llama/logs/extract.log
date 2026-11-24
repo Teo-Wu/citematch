@@ -1,0 +1,724 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-16 01:01:26
+  Workflow ID: 725181b1-02e9-4323-a637-442507773968
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 1 --keep-going results/extract/2022/synth-00/extractions.jsonl results/extract/2023/synth-00/extractions.jsonl results/extract/2023/twins-00/extractions.jsonl results/extract/2024/synth-00/extractions.jsonl results/extract/2024/synth-01/extractions.jsonl results/extract/2024/synth-02/extractions.jsonl results/extract/2024/synth-03/extractions.jsonl results/extract/2024/synth-04/extractions.jsonl results/extract/2024/synth-05/extractions.jsonl results/extract/2024/synth-06/extractions.jsonl results/extract/2024/synth-07/extractions.jsonl results/extract/2024/synth-08/extractions.jsonl results/extract/2024/synth-09/extractions.jsonl results/extract/2024/twins-00/extractions.jsonl results/extract/2024/twins-01/extractions.jsonl -d <workroot>/run-synth-llama-extract-1P54k5 --configfile <workroot>/run-synth-llama-extract-1P54k5/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <workroot>/run-synth-llama-extract-1P54k5
+  Config file(s): [PosixPath('<workroot>/run-synth-llama-extract-1P54k5/config.yaml')]
+  Config MD5: d28ed10b17ae34a62017181940877668
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+prep              15
+resolve_ids       15
+extract           15
+total             45
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:26 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-03.jsonl
+    output: results/prep/2024/synth-03/entries.jsonl
+    jobid: 41
+    benchmark: results/benchmarks/prep/2024/synth-03.tsv
+    reason: Missing output files: results/prep/2024/synth-03/entries.jsonl
+    wildcards: year=2024, chunk=synth-03
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:26 2026]
+Finished jobid: 41 (Rule: prep)
+1 of 45 steps (2%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:26 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-09.jsonl
+    output: results/prep/2024/synth-09/entries.jsonl
+    jobid: 35
+    benchmark: results/benchmarks/prep/2024/synth-09.tsv
+    reason: Missing output files: results/prep/2024/synth-09/entries.jsonl
+    wildcards: year=2024, chunk=synth-09
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 35 (Rule: prep)
+2 of 45 steps (4%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-03/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-03/resolved.jsonl
+    jobid: 42
+    benchmark: results/benchmarks/resolve_ids/2024/synth-03.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-03/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-03/entries.jsonl
+    wildcards: year=2024, chunk=synth-03
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 42 (Rule: resolve_ids)
+3 of 45 steps (7%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-04.jsonl
+    output: results/prep/2024/synth-04/entries.jsonl
+    jobid: 44
+    benchmark: results/benchmarks/prep/2024/synth-04.tsv
+    reason: Missing output files: results/prep/2024/synth-04/entries.jsonl
+    wildcards: year=2024, chunk=synth-04
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 44 (Rule: prep)
+4 of 45 steps (9%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-04/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-04/resolved.jsonl
+    jobid: 45
+    benchmark: results/benchmarks/resolve_ids/2024/synth-04.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-04/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-04/entries.jsonl
+    wildcards: year=2024, chunk=synth-04
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 45 (Rule: resolve_ids)
+5 of 45 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-03/entries.jsonl, results/resolve_ids/2024/synth-03/resolved.jsonl
+    output: results/extract/2024/synth-03/extractions.jsonl
+    jobid: 40
+    benchmark: results/benchmarks/extract/2024/synth-03.tsv
+    reason: Missing output files: results/extract/2024/synth-03/extractions.jsonl; Input files updated by another job: results/prep/2024/synth-03/entries.jsonl, results/resolve_ids/2024/synth-03/resolved.jsonl
+    wildcards: year=2024, chunk=synth-03
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 40 (Rule: extract)
+6 of 45 steps (13%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-05.jsonl
+    output: results/prep/2024/synth-05/entries.jsonl
+    jobid: 29
+    benchmark: results/benchmarks/prep/2024/synth-05.tsv
+    reason: Missing output files: results/prep/2024/synth-05/entries.jsonl
+    wildcards: year=2024, chunk=synth-05
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 29 (Rule: prep)
+7 of 45 steps (16%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-00.jsonl
+    output: results/prep/2024/synth-00/entries.jsonl
+    jobid: 47
+    benchmark: results/benchmarks/prep/2024/synth-00.tsv
+    reason: Missing output files: results/prep/2024/synth-00/entries.jsonl
+    wildcards: year=2024, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:27 2026]
+Finished jobid: 47 (Rule: prep)
+8 of 45 steps (18%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:27 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-00/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-00/resolved.jsonl
+    jobid: 48
+    benchmark: results/benchmarks/resolve_ids/2024/synth-00.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-00/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-00/entries.jsonl
+    wildcards: year=2024, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:28 2026]
+Finished jobid: 48 (Rule: resolve_ids)
+9 of 45 steps (20%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:28 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-00/entries.jsonl, results/resolve_ids/2024/synth-00/resolved.jsonl
+    output: results/extract/2024/synth-00/extractions.jsonl
+    jobid: 46
+    benchmark: results/benchmarks/extract/2024/synth-00.tsv
+    reason: Missing output files: results/extract/2024/synth-00/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-00/resolved.jsonl, results/prep/2024/synth-00/entries.jsonl
+    wildcards: year=2024, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:28 2026]
+Finished jobid: 46 (Rule: extract)
+10 of 45 steps (22%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:28 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-09/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-09/resolved.jsonl
+    jobid: 36
+    benchmark: results/benchmarks/resolve_ids/2024/synth-09.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-09/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-09/entries.jsonl
+    wildcards: year=2024, chunk=synth-09
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:28 2026]
+Finished jobid: 36 (Rule: resolve_ids)
+11 of 45 steps (24%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:28 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-09/entries.jsonl, results/resolve_ids/2024/synth-09/resolved.jsonl
+    output: results/extract/2024/synth-09/extractions.jsonl
+    jobid: 34
+    benchmark: results/benchmarks/extract/2024/synth-09.tsv
+    reason: Missing output files: results/extract/2024/synth-09/extractions.jsonl; Input files updated by another job: results/prep/2024/synth-09/entries.jsonl, results/resolve_ids/2024/synth-09/resolved.jsonl
+    wildcards: year=2024, chunk=synth-09
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 34 (Rule: extract)
+12 of 45 steps (27%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2022/synth-00.jsonl
+    output: results/prep/2022/synth-00/entries.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/prep/2022/synth-00.tsv
+    reason: Missing output files: results/prep/2022/synth-00/entries.jsonl
+    wildcards: year=2022, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 17 (Rule: prep)
+13 of 45 steps (29%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-08.jsonl
+    output: results/prep/2024/synth-08/entries.jsonl
+    jobid: 11
+    benchmark: results/benchmarks/prep/2024/synth-08.tsv
+    reason: Missing output files: results/prep/2024/synth-08/entries.jsonl
+    wildcards: year=2024, chunk=synth-08
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 11 (Rule: prep)
+14 of 45 steps (31%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-08/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-08/resolved.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/resolve_ids/2024/synth-08.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-08/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-08/entries.jsonl
+    wildcards: year=2024, chunk=synth-08
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 12 (Rule: resolve_ids)
+15 of 45 steps (33%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-05/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-05/resolved.jsonl
+    jobid: 30
+    benchmark: results/benchmarks/resolve_ids/2024/synth-05.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-05/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-05/entries.jsonl
+    wildcards: year=2024, chunk=synth-05
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 30 (Rule: resolve_ids)
+16 of 45 steps (36%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-05/entries.jsonl, results/resolve_ids/2024/synth-05/resolved.jsonl
+    output: results/extract/2024/synth-05/extractions.jsonl
+    jobid: 28
+    benchmark: results/benchmarks/extract/2024/synth-05.tsv
+    reason: Missing output files: results/extract/2024/synth-05/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-05/resolved.jsonl, results/prep/2024/synth-05/entries.jsonl
+    wildcards: year=2024, chunk=synth-05
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 28 (Rule: extract)
+17 of 45 steps (38%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/twins-01.jsonl
+    output: results/prep/2024/twins-01/entries.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/prep/2024/twins-01.tsv
+    reason: Missing output files: results/prep/2024/twins-01/entries.jsonl
+    wildcards: year=2024, chunk=twins-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:29 2026]
+Finished jobid: 1 (Rule: prep)
+18 of 45 steps (40%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:29 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-02.jsonl
+    output: results/prep/2024/synth-02/entries.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/prep/2024/synth-02.tsv
+    reason: Missing output files: results/prep/2024/synth-02/entries.jsonl
+    wildcards: year=2024, chunk=synth-02
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:30 2026]
+Finished jobid: 20 (Rule: prep)
+19 of 45 steps (42%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:30 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-02/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-02/resolved.jsonl
+    jobid: 21
+    benchmark: results/benchmarks/resolve_ids/2024/synth-02.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-02/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-02/entries.jsonl
+    wildcards: year=2024, chunk=synth-02
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:30 2026]
+Finished jobid: 21 (Rule: resolve_ids)
+20 of 45 steps (44%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:30 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-07.jsonl
+    output: results/prep/2024/synth-07/entries.jsonl
+    jobid: 26
+    benchmark: results/benchmarks/prep/2024/synth-07.tsv
+    reason: Missing output files: results/prep/2024/synth-07/entries.jsonl
+    wildcards: year=2024, chunk=synth-07
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:30 2026]
+Finished jobid: 26 (Rule: prep)
+21 of 45 steps (47%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:30 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-07/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-07/resolved.jsonl
+    jobid: 27
+    benchmark: results/benchmarks/resolve_ids/2024/synth-07.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-07/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-07/entries.jsonl
+    wildcards: year=2024, chunk=synth-07
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:30 2026]
+Finished jobid: 27 (Rule: resolve_ids)
+22 of 45 steps (49%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:30 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-07/entries.jsonl, results/resolve_ids/2024/synth-07/resolved.jsonl
+    output: results/extract/2024/synth-07/extractions.jsonl
+    jobid: 25
+    benchmark: results/benchmarks/extract/2024/synth-07.tsv
+    reason: Missing output files: results/extract/2024/synth-07/extractions.jsonl; Input files updated by another job: results/prep/2024/synth-07/entries.jsonl, results/resolve_ids/2024/synth-07/resolved.jsonl
+    wildcards: year=2024, chunk=synth-07
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:30 2026]
+Finished jobid: 25 (Rule: extract)
+23 of 45 steps (51%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:30 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-08/entries.jsonl, results/resolve_ids/2024/synth-08/resolved.jsonl
+    output: results/extract/2024/synth-08/extractions.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/extract/2024/synth-08.tsv
+    reason: Missing output files: results/extract/2024/synth-08/extractions.jsonl; Input files updated by another job: results/prep/2024/synth-08/entries.jsonl, results/resolve_ids/2024/synth-08/resolved.jsonl
+    wildcards: year=2024, chunk=synth-08
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:31 2026]
+Finished jobid: 10 (Rule: extract)
+24 of 45 steps (53%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:31 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-06.jsonl
+    output: results/prep/2024/synth-06/entries.jsonl
+    jobid: 14
+    benchmark: results/benchmarks/prep/2024/synth-06.tsv
+    reason: Missing output files: results/prep/2024/synth-06/entries.jsonl
+    wildcards: year=2024, chunk=synth-06
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:31 2026]
+Finished jobid: 14 (Rule: prep)
+25 of 45 steps (56%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:31 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-06/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-06/resolved.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/resolve_ids/2024/synth-06.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-06/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-06/entries.jsonl
+    wildcards: year=2024, chunk=synth-06
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:31 2026]
+Finished jobid: 15 (Rule: resolve_ids)
+26 of 45 steps (58%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:31 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-06/entries.jsonl, results/resolve_ids/2024/synth-06/resolved.jsonl
+    output: results/extract/2024/synth-06/extractions.jsonl
+    jobid: 13
+    benchmark: results/benchmarks/extract/2024/synth-06.tsv
+    reason: Missing output files: results/extract/2024/synth-06/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-06/resolved.jsonl, results/prep/2024/synth-06/entries.jsonl
+    wildcards: year=2024, chunk=synth-06
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:31 2026]
+Finished jobid: 13 (Rule: extract)
+27 of 45 steps (60%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:31 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/twins-01/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/twins-01/resolved.jsonl
+    jobid: 2
+    benchmark: results/benchmarks/resolve_ids/2024/twins-01.tsv
+    reason: Missing output files: results/resolve_ids/2024/twins-01/resolved.jsonl; Input files updated by another job: results/prep/2024/twins-01/entries.jsonl
+    wildcards: year=2024, chunk=twins-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:31 2026]
+Finished jobid: 2 (Rule: resolve_ids)
+28 of 45 steps (62%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:31 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2023/twins-00.jsonl
+    output: results/prep/2023/twins-00/entries.jsonl
+    jobid: 38
+    benchmark: results/benchmarks/prep/2023/twins-00.tsv
+    reason: Missing output files: results/prep/2023/twins-00/entries.jsonl
+    wildcards: year=2023, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:32 2026]
+Finished jobid: 38 (Rule: prep)
+29 of 45 steps (64%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:32 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2023/twins-00/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2023/twins-00/resolved.jsonl
+    jobid: 39
+    benchmark: results/benchmarks/resolve_ids/2023/twins-00.tsv
+    reason: Missing output files: results/resolve_ids/2023/twins-00/resolved.jsonl; Input files updated by another job: results/prep/2023/twins-00/entries.jsonl
+    wildcards: year=2023, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:01:32 2026]
+Finished jobid: 39 (Rule: resolve_ids)
+30 of 45 steps (67%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:32 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/twins-01/entries.jsonl, results/resolve_ids/2024/twins-01/resolved.jsonl
+    output: results/extract/2024/twins-01/extractions.jsonl
+    jobid: 0
+    benchmark: results/benchmarks/extract/2024/twins-01.tsv
+    reason: Missing output files: results/extract/2024/twins-01/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/twins-01/resolved.jsonl, results/prep/2024/twins-01/entries.jsonl
+    wildcards: year=2024, chunk=twins-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+model service APITimeoutError, retry 1 of 8 in 2.0 s
+model service APITimeoutError, retry 1 of 8 in 1.7 s
+model service APITimeoutError, retry 2 of 8 in 2.3 s
+model service APITimeoutError, retry 2 of 8 in 3.7 s
+model service APITimeoutError, retry 3 of 8 in 4.8 s
+model service APITimeoutError, retry 3 of 8 in 7.8 s
+model service APITimeoutError, retry 4 of 8 in 11.9 s
+model service APITimeoutError, retry 4 of 8 in 15.7 s
+model service APITimeoutError, retry 5 of 8 in 29.7 s
+model service APITimeoutError, retry 5 of 8 in 30.0 s
+model service APITimeoutError, retry 6 of 8 in 41.7 s
+model service APITimeoutError, retry 6 of 8 in 57.3 s
+model service APITimeoutError, retry 7 of 8 in 44.8 s
+model service APITimeoutError, retry 7 of 8 in 45.9 s
+model service APITimeoutError, retry 8 of 8 in 46.1 s
+model service APITimeoutError, retry 8 of 8 in 47.4 s
+[Mon Nov 16 01:31:45 2026]
+Finished jobid: 0 (Rule: extract)
+31 of 45 steps (69%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:46 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-02/entries.jsonl, results/resolve_ids/2024/synth-02/resolved.jsonl
+    output: results/extract/2024/synth-02/extractions.jsonl
+    jobid: 19
+    benchmark: results/benchmarks/extract/2024/synth-02.tsv
+    reason: Missing output files: results/extract/2024/synth-02/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-02/resolved.jsonl, results/prep/2024/synth-02/entries.jsonl
+    wildcards: year=2024, chunk=synth-02
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:47 2026]
+Finished jobid: 19 (Rule: extract)
+32 of 45 steps (71%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:47 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2023/synth-00.jsonl
+    output: results/prep/2023/synth-00/entries.jsonl
+    jobid: 23
+    benchmark: results/benchmarks/prep/2023/synth-00.tsv
+    reason: Missing output files: results/prep/2023/synth-00/entries.jsonl
+    wildcards: year=2023, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:47 2026]
+Finished jobid: 23 (Rule: prep)
+33 of 45 steps (73%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:47 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2022/synth-00/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2022/synth-00/resolved.jsonl
+    jobid: 18
+    benchmark: results/benchmarks/resolve_ids/2022/synth-00.tsv
+    reason: Missing output files: results/resolve_ids/2022/synth-00/resolved.jsonl; Input files updated by another job: results/prep/2022/synth-00/entries.jsonl
+    wildcards: year=2022, chunk=synth-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:47 2026]
+Finished jobid: 18 (Rule: resolve_ids)
+34 of 45 steps (76%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:47 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2022/synth-00/entries.jsonl, results/resolve_ids/2022/synth-00/resolved.jsonl
+    output: results/extract/2022/synth-00/extractions.jsonl
+    jobid: 16
+    benchmark: results/benchmarks/extract/2022/synth-00.tsv
+    reason: Missing output files: results/extract/2022/synth-00/extractions.jsonl; Input files updated by another job: results/resolve_ids/2022/synth-00/resolved.jsonl, results/prep/2022/synth-00/entries.jsonl
+    wildcards: year=2022, chunk=synth-00
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:31:48 2026]
+Finished jobid: 16 (Rule: extract)
+35 of 45 steps (78%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:48 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/twins-00.jsonl
+    output: results/prep/2024/twins-00/entries.jsonl
+    jobid: 32
+    benchmark: results/benchmarks/prep/2024/twins-00.tsv
+    reason: Missing output files: results/prep/2024/twins-00/entries.jsonl
+    wildcards: year=2024, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:48 2026]
+Finished jobid: 32 (Rule: prep)
+36 of 45 steps (80%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:48 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/twins-00/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/twins-00/resolved.jsonl
+    jobid: 33
+    benchmark: results/benchmarks/resolve_ids/2024/twins-00.tsv
+    reason: Missing output files: results/resolve_ids/2024/twins-00/resolved.jsonl; Input files updated by another job: results/prep/2024/twins-00/entries.jsonl
+    wildcards: year=2024, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:48 2026]
+Finished jobid: 33 (Rule: resolve_ids)
+37 of 45 steps (82%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:48 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/twins-00/entries.jsonl, results/resolve_ids/2024/twins-00/resolved.jsonl
+    output: results/extract/2024/twins-00/extractions.jsonl
+    jobid: 31
+    benchmark: results/benchmarks/extract/2024/twins-00.tsv
+    reason: Missing output files: results/extract/2024/twins-00/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/twins-00/resolved.jsonl, results/prep/2024/twins-00/entries.jsonl
+    wildcards: year=2024, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:49 2026]
+Finished jobid: 31 (Rule: extract)
+38 of 45 steps (84%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:49 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2023/twins-00/entries.jsonl, results/resolve_ids/2023/twins-00/resolved.jsonl
+    output: results/extract/2023/twins-00/extractions.jsonl
+    jobid: 37
+    benchmark: results/benchmarks/extract/2023/twins-00.tsv
+    reason: Missing output files: results/extract/2023/twins-00/extractions.jsonl; Input files updated by another job: results/resolve_ids/2023/twins-00/resolved.jsonl, results/prep/2023/twins-00/entries.jsonl
+    wildcards: year=2023, chunk=twins-00
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:50 2026]
+Finished jobid: 37 (Rule: extract)
+39 of 45 steps (87%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:50 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-04/entries.jsonl, results/resolve_ids/2024/synth-04/resolved.jsonl
+    output: results/extract/2024/synth-04/extractions.jsonl
+    jobid: 43
+    benchmark: results/benchmarks/extract/2024/synth-04.tsv
+    reason: Missing output files: results/extract/2024/synth-04/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-04/resolved.jsonl, results/prep/2024/synth-04/entries.jsonl
+    wildcards: year=2024, chunk=synth-04
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:50 2026]
+Finished jobid: 43 (Rule: extract)
+40 of 45 steps (89%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:50 2026]
+localrule prep:
+    input: <workroot>/run-synth-llama-extract-1P54k5/in/2024/synth-01.jsonl
+    output: results/prep/2024/synth-01/entries.jsonl
+    jobid: 8
+    benchmark: results/benchmarks/prep/2024/synth-01.tsv
+    reason: Missing output files: results/prep/2024/synth-01/entries.jsonl
+    wildcards: year=2024, chunk=synth-01
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:31:50 2026]
+Finished jobid: 8 (Rule: prep)
+41 of 45 steps (91%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:50 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2023/synth-00/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2023/synth-00/resolved.jsonl
+    jobid: 24
+    benchmark: results/benchmarks/resolve_ids/2023/synth-00.tsv
+    reason: Missing output files: results/resolve_ids/2023/synth-00/resolved.jsonl; Input files updated by another job: results/prep/2023/synth-00/entries.jsonl
+    wildcards: year=2023, chunk=synth-00
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:31:51 2026]
+Finished jobid: 24 (Rule: resolve_ids)
+42 of 45 steps (93%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:51 2026]
+localrule resolve_ids:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-01/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2024/synth-01/resolved.jsonl
+    jobid: 9
+    benchmark: results/benchmarks/resolve_ids/2024/synth-01.tsv
+    reason: Missing output files: results/resolve_ids/2024/synth-01/resolved.jsonl; Input files updated by another job: results/prep/2024/synth-01/entries.jsonl
+    wildcards: year=2024, chunk=synth-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:51 2026]
+Finished jobid: 9 (Rule: resolve_ids)
+43 of 45 steps (96%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:51 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2024/synth-01/entries.jsonl, results/resolve_ids/2024/synth-01/resolved.jsonl
+    output: results/extract/2024/synth-01/extractions.jsonl
+    jobid: 7
+    benchmark: results/benchmarks/extract/2024/synth-01.tsv
+    reason: Missing output files: results/extract/2024/synth-01/extractions.jsonl; Input files updated by another job: results/resolve_ids/2024/synth-01/resolved.jsonl, results/prep/2024/synth-01/entries.jsonl
+    wildcards: year=2024, chunk=synth-01
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Mon Nov 16 01:31:51 2026]
+Finished jobid: 7 (Rule: extract)
+44 of 45 steps (98%) done
+Execute 1 jobs...
+
+[Mon Nov 16 01:31:51 2026]
+localrule extract:
+    input: <workroot>/run-synth-llama-extract-1P54k5/config.yaml, results/prep/2023/synth-00/entries.jsonl, results/resolve_ids/2023/synth-00/resolved.jsonl
+    output: results/extract/2023/synth-00/extractions.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/extract/2023/synth-00.tsv
+    reason: Missing output files: results/extract/2023/synth-00/extractions.jsonl; Input files updated by another job: results/prep/2023/synth-00/entries.jsonl, results/resolve_ids/2023/synth-00/resolved.jsonl
+    wildcards: year=2023, chunk=synth-00
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:31:52 2026]
+Finished jobid: 22 (Rule: extract)
+45 of 45 steps (100%) done
+Complete log(s): <workroot>/run-synth-llama-extract-1P54k5/.snakemake/log/2026-11-16T010126.674855.snakemake.log
+Elapsed time: 0:30:25.878880

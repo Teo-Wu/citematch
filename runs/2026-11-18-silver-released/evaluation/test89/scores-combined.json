@@ -1,0 +1,46 @@
+{
+  "label": "test89, release 2024, layer combined",
+  "scores": {
+    "all": {
+      "n": 89,
+      "released": {
+        "correct": 76,
+        "wrong": 3,
+        "unlinked": 10,
+        "strict_correct": 71,
+        "accuracy": {
+          "value": 0.8539325842696629,
+          "low": 0.7659707561062306,
+          "high": 0.9126053972658603
+        }
+      },
+      "citematch": {
+        "correct": 75,
+        "wrong": 4,
+        "unlinked": 10,
+        "strict_correct": 68,
+        "accuracy": {
+          "value": 0.8426966292134831,
+          "low": 0.7531121499312459,
+          "high": 0.9039219033337944
+        }
+      },
+      "paired": {
+        "both_correct": 66,
+        "only_citematch": 9,
+        "only_released": 10,
+        "neither": 4
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 89,
+      "joined": 89,
+      "joined_share": 1.0,
+      "status": {
+        "found": 89
+      }
+    }
+  }
+}

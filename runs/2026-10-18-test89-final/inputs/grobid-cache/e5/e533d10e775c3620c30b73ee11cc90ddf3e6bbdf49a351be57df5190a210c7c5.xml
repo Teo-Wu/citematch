@@ -1,0 +1,20 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Beyond heat baths II: framework for generalized thermodynamic resource theories</title>
+		<author>
+			<persName><forename type="first">Nicole</forename><surname>Yunger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Halpern</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Physics A: Mathematical and Theoretical</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">94001</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>

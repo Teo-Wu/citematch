@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Five-dimensional supersymmetric Yang-Mills theories and random plane partitions</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakatsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tamakoshi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JHEP</title>
+		<imprint>
+			<biblScope unit="issue">0503</biblScope>
+			<biblScope unit="page">56</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,6 @@
+{"entry_id": "cond-mat/0512717#3d7d650c8a9947e6fd0adb3a14ab5e00e6e7ebcc", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "hep-ph/0501129#e2696dd037e187fa4f8f3f4f395db4c3cac86749", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "hep-ph/0501281#f681fb271bf16403dbe8b042451ef256f7532ee6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "hep-ph/0501281#00b325e95221547da9b21f3d37aa236d63fe0340", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3037790494"}, "candidates": [], "candidate_summary": [{"work_id": "W3037790494", "score": 1.0}], "error": null}
+{"entry_id": "hep-th/0512309#44fac1abbcef3991c15adda68e97f13a5c310ac5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "math/0512628#124682de8daeb0438782b044bc95eaa980e06346", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1522546683"}, "candidates": [], "candidate_summary": [{"work_id": "W1522546683", "score": 1.0}], "error": null}

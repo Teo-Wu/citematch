@@ -1,0 +1,82 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 16:56:52
+  Workflow ID: cb233336-7882-43dd-83cb-deed3582d837
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/extract/2005/test89/extractions.jsonl results/extract/2012/test89/extractions.jsonl results/extract/2018/test89/extractions.jsonl results/extract/2022/test89/extractions.jsonl -d <openalex-root>/run-rw4test-v88Ljw/llama --configfile runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-rw4test-v88Ljw/llama
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml')]
+  Config MD5: 05e2a666e90e17bdd7cb835dd14029ec
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+extract        4
+total          4
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sun Nov  8 16:56:52 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2005/test89/entries.jsonl, results/resolve_ids/2005/test89/resolved.jsonl
+    output: results/extract/2005/test89/extractions.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/extract/2005/test89.tsv
+    reason: Missing output files: results/extract/2005/test89/extractions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:52 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2012/test89/entries.jsonl, results/resolve_ids/2012/test89/resolved.jsonl
+    output: results/extract/2012/test89/extractions.jsonl
+    jobid: 7
+    benchmark: results/benchmarks/extract/2012/test89.tsv
+    reason: Missing output files: results/extract/2012/test89/extractions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:52 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2022/test89/entries.jsonl, results/resolve_ids/2022/test89/resolved.jsonl
+    output: results/extract/2022/test89/extractions.jsonl
+    jobid: 13
+    benchmark: results/benchmarks/extract/2022/test89.tsv
+    reason: Missing output files: results/extract/2022/test89/extractions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:52 2026]
+localrule extract:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2018/test89/entries.jsonl, results/resolve_ids/2018/test89/resolved.jsonl
+    output: results/extract/2018/test89/extractions.jsonl
+    jobid: 0
+    benchmark: results/benchmarks/extract/2018/test89.tsv
+    reason: Missing output files: results/extract/2018/test89/extractions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:53 2026]
+Finished jobid: 7 (Rule: extract)
+1 of 4 steps (25%) done
+[Sun Nov  8 16:56:53 2026]
+Finished jobid: 0 (Rule: extract)
+2 of 4 steps (50%) done
+[Sun Nov  8 16:56:53 2026]
+Finished jobid: 10 (Rule: extract)
+3 of 4 steps (75%) done
+[Sun Nov  8 16:56:53 2026]
+Finished jobid: 13 (Rule: extract)
+4 of 4 steps (100%) done
+Complete log(s): <openalex-root>/run-rw4test-v88Ljw/llama/.snakemake/log/2026-11-08T165652.689572.snakemake.log
+Elapsed time: 0:00:00.510570

@@ -1,0 +1,5 @@
+{"entry_id": "1004.5332#d1c085b9308fc7ccb3500243e053ace2e4275eed", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2101991559"}, "candidates": [], "candidate_summary": [{"work_id": "W2101991559", "score": 1.0}], "error": null}
+{"entry_id": "1005.0151#3143d32de9cfdecb5ab22eacd7b9f13f8a499e59", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1992800992"}, "candidates": [], "candidate_summary": [{"work_id": "W1992800992", "score": 1.0}], "error": null}
+{"entry_id": "1005.0151#5daa27fda292fd73b62c6ff9c5db798c90bb5352", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2068214905"}, "candidates": [], "candidate_summary": [{"work_id": "W2068214905", "score": 1.0}, {"work_id": "W2950218654", "score": 1.0}], "error": null}
+{"entry_id": "1007.4682#38ec485da449b9785f696b1fcdce782791611fbe", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1012.0851#004a98c23620db8bf1f6a755c96c277ffbb26372", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}

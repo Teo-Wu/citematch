@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"R. Raussendorf\",\n    \"J. Harrington\",\n    \"K. Goyal\"\n  ],\n  \"venue\": \"New J. Phys.\",\n  \"year\": 2007\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

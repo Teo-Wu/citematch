@@ -1,0 +1,37 @@
+{
+  "arxiv_preprint": {
+    "unbinned": {
+      "present": 27
+    }
+  },
+  "book_chapter": {
+    "unbinned": {
+      "present": 23
+    }
+  },
+  "conference": {
+    "unbinned": {
+      "present": 27
+    }
+  },
+  "journal": {
+    "unbinned": {
+      "present": 156
+    }
+  },
+  "report": {
+    "unbinned": {
+      "present": 23
+    }
+  },
+  "software_data_web": {
+    "unbinned": {
+      "present": 22
+    }
+  },
+  "thesis": {
+    "unbinned": {
+      "present": 22
+    }
+  }
+}

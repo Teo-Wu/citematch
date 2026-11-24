@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Incorporating copying mechanism in sequence-to-sequence learning\",\n  \"authors\": [\n    \"Jiatao Gu\",\n    \"Zhengdong Lu\",\n    \"Hang Li\",\n    \"Victor OK Li\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

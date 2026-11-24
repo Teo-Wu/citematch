@@ -1,0 +1,11 @@
+test kept 28432
+from the index: 303 subset works replaced, 314 dropped
+subset 14450, candidates outside the subset 117815, other referenced works outside the subset 8312, added 126127, not in the index 0
+entries 28432, without candidates 7130
+recall@1: version_aware 19598 (68.9%)  strict 19499 (68.6%)
+recall@5: version_aware 20472 (72.0%)  strict 20426 (71.8%)
+recall@10: version_aware 20548 (72.3%)  strict 20502 (72.1%)
+recall@20: version_aware 20578 (72.4%)  strict 20531 (72.2%)
+recall@50: version_aware 20624 (72.5%)  strict 20578 (72.4%)
+recall@all: version_aware 20627 (72.5%)  strict 20581 (72.4%)
+gold retrieved 20627, correct among them 19462, correct without it 0

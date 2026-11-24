@@ -1,0 +1,11 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.14305501499620732, "entries_in": 8, "ok": 2, "no_match": 6, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 3.655899490695447e-05, "entries_in": 6, "ok": 0, "no_match": 6, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.12762089700845536, "entries_in": 6, "ok": 3, "no_match": 3, "error": 0}
+{"kind": "entry", "entry_id": "astro-ph/0007193#4988f6a4c17e0b9d5ed6410309e7094064072dcf", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "astro-ph/0007193#0486603c7696c9e140081eedaba93d1ebdd6e7a8", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0008353#480e703fea5747072278a3da060f1dbf607a886d", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "hep-ph/0008133#16e2716785d02cb6927a062a2b5f35536b7f7961", "decided_by": null}
+{"kind": "entry", "entry_id": "nlin/0008015#853f412e1614cd6c2a30f2eb9b1358a22bf1733f", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "nlin/0008015#fa36f31432e6c51faa1c855a13d413962b919cf5", "decided_by": null}
+{"kind": "entry", "entry_id": "physics/0005036#7b29390401336417adb84b16f9761e337479dd98", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "quant-ph/0011031#040b21e12cb0feb26d60af2bec14ebbc13514047", "decided_by": "biblio"}

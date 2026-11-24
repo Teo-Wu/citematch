@@ -1,0 +1,91 @@
+from the index: 0 subset works replaced, 0 dropped
+subset 0, candidates outside the subset 455, other referenced works outside the subset 65, added 469, not in the index 51
+not in the index: W6929562566
+not in the index: W6948311787
+not in the index: W6966918640
+not in the index: W6929262041
+not in the index: W6910557972
+not in the index: W6891977675
+not in the index: W6910344145
+not in the index: W6891651712
+not in the index: W6948087769
+not in the index: W1612983369
+not in the index: W6929035053
+not in the index: W2950291785
+not in the index: W4299507142
+not in the index: W2951235573
+not in the index: W6910479300
+not in the index: W1637614433
+not in the index: W2949660254
+not in the index: W6910559927
+not in the index: W6929005608
+not in the index: W4299912061
+not in the index: W2949965342
+not in the index: W4301482246
+not in the index: W6929592800
+not in the index: W6966955000
+not in the index: W2611029360
+not in the index: W2172140247
+not in the index: W4310692169
+not in the index: W6929249690
+not in the index: W4291486806
+not in the index: W4298031530
+not in the index: W4384648741
+not in the index: W6947999490
+not in the index: W3047517563
+not in the index: W6966958487
+not in the index: W3135681147
+not in the index: W4287722952
+not in the index: W4226220377
+not in the index: W2034912118
+not in the index: W6929208525
+not in the index: W6891783951
+not in the index: W4320199163
+not in the index: W2951941802
+not in the index: W6947872641
+not in the index: W6906530622
+not in the index: W2963343509
+not in the index: W6929751999
+not in the index: W6910388592
+not in the index: W2962964385
+not in the index: W4300551577
+not in the index: W6948323042
+not in the index: W6929414713
+entries 89, without candidates 10
+recall@1: version_aware 75 (84.3%)  strict 69 (77.5%)
+recall@5: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@10: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@20: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@50: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@all: version_aware 77 (86.5%)  strict 74 (83.1%)
+gold retrieved 77, correct among them 75, correct without it 0
+entries 89, without candidates 17
+recall@1: version_aware 70 (78.7%)  strict 65 (73.0%)
+recall@5: version_aware 72 (80.9%)  strict 69 (77.5%)
+recall@10: version_aware 72 (80.9%)  strict 69 (77.5%)
+recall@20: version_aware 72 (80.9%)  strict 69 (77.5%)
+recall@50: version_aware 72 (80.9%)  strict 69 (77.5%)
+recall@all: version_aware 72 (80.9%)  strict 69 (77.5%)
+gold retrieved 72, correct among them 70, correct without it 0
+entries 89, without candidates 15
+recall@1: version_aware 72 (80.9%)  strict 66 (74.2%)
+recall@5: version_aware 73 (82.0%)  strict 70 (78.7%)
+recall@10: version_aware 73 (82.0%)  strict 70 (78.7%)
+recall@20: version_aware 73 (82.0%)  strict 70 (78.7%)
+recall@50: version_aware 73 (82.0%)  strict 70 (78.7%)
+recall@all: version_aware 73 (82.0%)  strict 70 (78.7%)
+gold retrieved 73, correct among them 72, correct without it 0
+entries 89, without candidates 10
+recall@1: version_aware 75 (84.3%)  strict 69 (77.5%)
+recall@5: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@10: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@20: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@50: version_aware 77 (86.5%)  strict 74 (83.1%)
+recall@all: version_aware 77 (86.5%)  strict 74 (83.1%)
+gold retrieved 77, correct among them 75, correct without it 0
+| step | alone_resolved | alone_correct | alone_wrong | alone_not_linked | alone_error | alone_seconds | alone_ms_per_entry | chain_decided | chain_correct | chain_wrong | chain_error | chain_entries_in | chain_seconds | chain_ms_per_entry | chain_left |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| exact_title | 72 | 70 | 2 | 17 | 0 | 0.06 | 0.63 | 72 | 70 | 2 | 0 | 89 | 0.05 | 0.57 | 17 |
+| title_bm25 | 76 | 72 | 4 | 13 | 0 | 88.63 | 995.88 | 4 | 3 | 1 | 0 | 17 | 4.70 | 276.64 | 13 |
+| biblio | 15 | 14 | 1 | 74 | 0 | 1.16 | 13.04 | 3 | 2 | 1 | 0 | 13 | 0.19 | 14.74 | 10 |
+| chain | 79 | 75 | 4 | 10 | 0 | 4.95 | 55.57 | 79 | 75 | 4 | 0 | 89 | 4.95 | 55.57 | 10 |

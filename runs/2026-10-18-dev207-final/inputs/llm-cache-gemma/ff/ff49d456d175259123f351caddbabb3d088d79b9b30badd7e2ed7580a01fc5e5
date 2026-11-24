@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"T. K. Chuan\",\n    \"J. Maillard\",\n    \"K. Modi\",\n    \"T. Paterek\",\n    \"M. Paternostro\",\n    \"M. Piani\"\n  ],\n  \"venue\": null,\n  \"year\": 2012\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

@@ -1,0 +1,156 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-10-18 10:54:43
+  Workflow ID: c5599885-d74c-4ee2-ab55-041fe6c4f4e2
+  Platform: Linux-7.0.0-38-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.13.16 | packaged by conda-forge | (main, Oct 13 2026, 16:57:20) [GCC 15.3.0]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 all -d <openalex-root>/run-devfinal-cxElsu/gemma --configfile runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-devfinal-cxElsu/gemma
+  Config file(s): [PosixPath('<repo>/runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml')]
+  Config MD5: 745179f111c362b7a6cf7cd270cfe4b8
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+retrieve        4
+export          4
+all             1
+total           9
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sun Oct 18 10:54:43 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml, results/prep/2018/dev207/entries.jsonl, results/extract/2018/dev207/extractions.jsonl, results/resolve_ids/2018/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/title_bm25/2018/dev207/decisions.jsonl, results/title_bm25/2018/dev207/steps.jsonl, results/title_bm25/2018/dev207/retrievals.jsonl
+    jobid: 21
+    benchmark: results/benchmarks/retrieve/title_bm25/2018/dev207.tsv
+    reason: Missing output files: results/title_bm25/2018/dev207/decisions.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:54:43 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml, results/prep/2005/dev207/entries.jsonl, results/extract/2005/dev207/extractions.jsonl, results/resolve_ids/2005/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/title_bm25/2005/dev207/decisions.jsonl, results/title_bm25/2005/dev207/steps.jsonl, results/title_bm25/2005/dev207/retrievals.jsonl
+    jobid: 16
+    benchmark: results/benchmarks/retrieve/title_bm25/2005/dev207.tsv
+    reason: Missing output files: results/title_bm25/2005/dev207/decisions.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:54:43 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml, results/prep/2022/dev207/entries.jsonl, results/extract/2022/dev207/extractions.jsonl, results/resolve_ids/2022/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/title_bm25/2022/dev207/decisions.jsonl, results/title_bm25/2022/dev207/steps.jsonl, results/title_bm25/2022/dev207/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/title_bm25/2022/dev207.tsv
+    reason: Missing output files: results/title_bm25/2022/dev207/decisions.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:54:43 2026]
+localrule retrieve:
+    input: <repo>/runs/2026-10-18-dev207-final/config/gemma-title_bm25.yaml, results/prep/2012/dev207/entries.jsonl, results/extract/2012/dev207/extractions.jsonl, results/resolve_ids/2012/dev207/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/title_bm25/2012/dev207/decisions.jsonl, results/title_bm25/2012/dev207/steps.jsonl, results/title_bm25/2012/dev207/retrievals.jsonl
+    jobid: 11
+    benchmark: results/benchmarks/retrieve/title_bm25/2012/dev207.tsv
+    reason: Missing output files: results/title_bm25/2012/dev207/decisions.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:00 2026]
+Finished jobid: 16 (Rule: retrieve)
+1 of 9 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Oct 18 10:55:00 2026]
+localrule export:
+    input: <repo>/data/dev207/in/2005/dev207.jsonl, results/prep/2005/dev207/entries.jsonl, results/title_bm25/2005/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2005/dev207.jsonl
+    jobid: 14
+    benchmark: results/benchmarks/export/title_bm25/2005/dev207.tsv
+    reason: Missing output files: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2005/dev207.jsonl; Input files updated by another job: results/title_bm25/2005/dev207/decisions.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:00 2026]
+Finished jobid: 14 (Rule: export)
+2 of 9 steps (22%) done
+[Sun Oct 18 10:55:31 2026]
+Finished jobid: 11 (Rule: retrieve)
+3 of 9 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Oct 18 10:55:31 2026]
+localrule export:
+    input: <repo>/data/dev207/in/2012/dev207.jsonl, results/prep/2012/dev207/entries.jsonl, results/title_bm25/2012/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2012/dev207.jsonl
+    jobid: 9
+    benchmark: results/benchmarks/export/title_bm25/2012/dev207.tsv
+    reason: Missing output files: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2012/dev207.jsonl; Input files updated by another job: results/title_bm25/2012/dev207/decisions.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:31 2026]
+Finished jobid: 9 (Rule: export)
+4 of 9 steps (44%) done
+[Sun Oct 18 10:55:43 2026]
+Finished jobid: 21 (Rule: retrieve)
+5 of 9 steps (56%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Oct 18 10:55:43 2026]
+localrule export:
+    input: <repo>/data/dev207/in/2018/dev207.jsonl, results/prep/2018/dev207/entries.jsonl, results/title_bm25/2018/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2018/dev207.jsonl
+    jobid: 19
+    benchmark: results/benchmarks/export/title_bm25/2018/dev207.tsv
+    reason: Missing output files: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2018/dev207.jsonl; Input files updated by another job: results/title_bm25/2018/dev207/decisions.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:43 2026]
+Finished jobid: 19 (Rule: export)
+6 of 9 steps (67%) done
+[Sun Oct 18 10:55:57 2026]
+Finished jobid: 3 (Rule: retrieve)
+7 of 9 steps (78%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Oct 18 10:55:57 2026]
+localrule export:
+    input: <repo>/data/dev207/in/2022/dev207.jsonl, results/prep/2022/dev207/entries.jsonl, results/title_bm25/2022/dev207/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2022/dev207.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/title_bm25/2022/dev207.tsv
+    reason: Missing output files: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2022/dev207.jsonl; Input files updated by another job: results/title_bm25/2022/dev207/decisions.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:57 2026]
+Finished jobid: 1 (Rule: export)
+8 of 9 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Oct 18 10:55:57 2026]
+localrule all:
+    input: <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2022/dev207.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2012/dev207.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2005/dev207.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2018/dev207.jsonl, results/title_bm25/2022/dev207/decisions.jsonl, results/title_bm25/2012/dev207/decisions.jsonl, results/title_bm25/2005/dev207/decisions.jsonl, results/title_bm25/2018/dev207/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: results/title_bm25/2018/dev207/decisions.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2018/dev207.jsonl, results/title_bm25/2005/dev207/decisions.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2005/dev207.jsonl, results/title_bm25/2012/dev207/decisions.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2012/dev207.jsonl, <openalex-root>/run-devfinal-cxElsu/gemma/out/title_bm25/run/2022/dev207.jsonl, results/title_bm25/2022/dev207/decisions.jsonl
+    resources: tmpdir=/tmp
+[Sun Oct 18 10:55:57 2026]
+Finished jobid: 0 (Rule: all)
+9 of 9 steps (100%) done
+Complete log(s): <openalex-root>/run-devfinal-cxElsu/gemma/.snakemake/log/2026-10-18T105443.755529.snakemake.log
+Elapsed time: 0:01:13.681733

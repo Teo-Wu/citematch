@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Gravitational effects in macroscopic quantum systems: A first-principles analysis</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Anastopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lagouvardos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Savvidou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Classical and Quantum Gravity</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page">155012</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>

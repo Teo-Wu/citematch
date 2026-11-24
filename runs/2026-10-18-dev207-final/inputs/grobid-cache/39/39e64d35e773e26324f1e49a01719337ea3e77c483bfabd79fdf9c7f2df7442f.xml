@@ -1,0 +1,14 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Comparing concepts of quantum and classical neural network models for image classification task</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Potempa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Porebski</surname></persName>
+		</author>
+		<imprint>
+			<biblScope unit="page">2021</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>

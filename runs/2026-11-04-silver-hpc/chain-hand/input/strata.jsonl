@@ -1,0 +1,248 @@
+{"entry_id": "0705.3399#7a076a76174abe2aa2936bf5bbf481439fe805b5", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "0706.3429#8064776f5d62db36b23c1e2b35c7bdcf00e92539", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0706.4075#7901b685a8de6dbb04b9d09be21895ec62b3946f", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0709.1323#2703e0cb8a208137241e7d011df127ca48191fd7", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0709.1323#830d23cdaa23efa6eec5f03041c5c4721cffbf97", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0710.5827#bfef9316626d3b856995aaa3f0c2200f9a662156", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "0712.2748#badf3fa980feea643ea1336a763176010b695093", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "0801.0990#b1446fe02d82310451039b0e2a1e4d85e08c7c1e", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0807.1493#1304d537b52c711490a4bc55ff52729ddba5a326", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0807.3359#72f5113fd03f1e9ff49e256c48f1ae3f53dfd285", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0809.2895#2d826f5be36cca895677a7435c267ac0800a9b0b", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0809.2895#7d19d3610a9d37269b209ff037d9ce861c8c7f34", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0809.2895#83344b9e591369d20038bce798751f510d553fbd", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0810.0003#3cfeccd752bea705722e4c63966d62089eceddec", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0810.0003#58e4ee78c5680bb2e0bc920158968c60a63adbab", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0810.1960#a0daf7addb5abb9681ee5ec98b4e85729ee55da2", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0812.1642#846a9cfd4447aba23a67f257ad8e8170fd874d39", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "0812.3264#5bb22ab65a71436d2622b5b20d816b8d96e7582b", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0901.1634#3b7414218378629ee51f24166dac460085502cdd", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0901.1634#4f7dd53632a21420c03ff8872775ddb562e412f6", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0904.0907#920571fb4d38a3f03e370e3ddf887e7461ea6fd3", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "author_or_venue_only"}}
+{"entry_id": "0908.0496#d792e9395423be866150cab8c3fe8ffeb53f6666", "class": "report", "axes": {"flag": "report", "form": "titleless_journal"}}
+{"entry_id": "0908.1476#f0321410e4bb54250e381cbc9c69e0261ba2ed78", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "0909.0733#bbd8bb8319671dbe902c3d0ecf5063d8149b1259", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "author_or_venue_only"}}
+{"entry_id": "0909.2331#e4c3bc7e57355505bb6aee2f2f06d9b759601fc8", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "0912.2431#4cd478735095726b09113ebf9dc028e13bf604d0", "class": "report", "axes": {"flag": "report", "form": "titleless_journal"}}
+{"entry_id": "0912.2431#545e122d2a2d81490835c3c44b005366ac22d910", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1012.4355#a9ca5fee020324da93b40905d84bcdbdc7f8aedd", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1110.3303#9db64981b1c65e40b6e6e1f645ca9acf57f690eb", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1112.3375#7bb38547e73a0a36086223da1ff6e8075699f64d", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1203.3303#01f91f90666a8de773e98642c5e8f58ed4eff233", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1204.4846#61a80ad9a1cb7d2fbe5b87ebf26cc5608b6390d3", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1210.7815#e82a67695e1b504e91812f4b52c500168c467302", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1301.1403#46a90271093c2dc842ca8ea77c829f06b670ae71", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1302.4342#1e2b0b97138d432f51b1688316bd530fa13ceaab", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1311.3197#6fde21a6addb16d2a6cd63bfcc9b5ca57bbae70e", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1405.5166#e89ba840c5268544617cfcaadbdcc58c68b11027", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1503.01691#564c317da4ddd7ccba89c39eb807cddeaf325526", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "1503.03517#47af1e74a65b19a5b778799d6ba6eae4d5e3e7f2", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "1505.00021#b740560b0119d6c0b699379e2ee6faea50aed8ef", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1505.05063#bc4be034094ddd4cff6beca91be938b2eb196913", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1506.03559#951cbaac830a6185119c2d97786d05f024e27a35", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1506.08495#43873a3b2cfe65fca2d1e9055727810564ee5d77", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1507.06238#6c4caa44dd2a99a40bd3ab618d0aa4028d60e7c3", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1509.04920#81ff99be6a97326468d4b74fdbdbac25d8a8a80b", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1509.07720#42c2a08212fe0e76253c0c64ad85d6451074f7b9", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1509.07720#d54f423cceea6bb9ddbdb751d1addae177a56335", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1510.08573#5c4c039a203d980b32f8424e85ed847b147e694c", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1512.02812#c9d7d1c8f099a02a49288dc038b5f267f83c3656", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1603.02333#4a556c3a296b1c64059946033cb27f2d58578670", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1603.09140#9508ce51f9f6e1fe2593747c5ee034842ffcab35", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1604.08454#1cf19d23d45557103c88ebedef6112bf26d0f6df", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1604.08540#3441e48d57e78e1d9dcd566b2db8002d8f790df5", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "1605.01257#542ac58b4e2b23cdae4cf8c90c0a57bbfa83c3b8", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titleless_journal"}}
+{"entry_id": "1605.04563#4b4acd4d94800c80664b3fa99e533e081fed50a8", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "1606.00862#4935e8079bf6aa7f57dcd3d9a4f16c8166c28fa4", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1606.06791#9a04e39e625fee1cf3fa397039ba7907b6ea7a60", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1607.03912#74019e6ae4803774ec8170bc3ee3e3e708ed2834", "class": "report", "axes": {"flag": "report", "form": "titleless_journal"}}
+{"entry_id": "1607.04927#f02303c3ca30130e41a2fac823a6a14d01289deb", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1607.07450#25c8cfec8810a908dd43d8aef4f1832feee38c61", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1610.04613#bbe2707e90f31bf09b7a2afbbb7b5484f9f94725", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1612.00449#ba1cb8014fbf99045aef0ff5c717a9f6224ddaee", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1612.00449#d39cdb8fc6c5b3a217c41b01ac6f02f2cbcba243", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1612.04672#1b6b54b92971eb2c16ad7d12078260507b8eae8c", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1702.05024#039cc9ba18cae24d662711c1bdab00f29d5e306d", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1703.07318#3dbc38efe41d91bd147908ae8616520930f3fcb4", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1705.06420#127ef1d2a7dd50f65440c42473919561500cd647", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1706.03531#521dab96f11994a0dcbda1a69fbb1bc2ebae249b", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1706.03531#dc5950a2ca7d9b63f19c3abe4de2ec92f87e5482", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1708.02917#722a4f78a081957f318a72e3b1f808c5edbe1cff", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1712.04499#3e1efe942f6155f2aba3ef5f34ff08df43361771", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1712.10166#23a2ac052a47e77903a53762e68d6e9e5bcd26ca", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1802.00874#09a9ad09ab91c8554bcb52902cdd0fdbc62f3934", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1805.03406#aafb65518dbafa6897929d0ed34d109825ebc830", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1805.12149#6134ebe3d11887246c80e34b32c6a3e5baad846d", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "1806.05893#6f8871f59ca40b7b382a0cb3332b0624498ab8e4", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "1806.07557#187be4686b0e385f5defca9084e63073f7092be8", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1807.03931#e29fb8ebcfe835c62b0184326716e29446789c27", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1807.04303#74a499f769de1988c372a26f67cf5cb406d50da8", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1808.07909#8c54e1cfce9af66fc84e3645007c1a07c6b6f65b", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1809.11148#628fdbc74761b26c329ead778580fc6a0e6a5cd4", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1901.04134#36a4655d78de922e59a96a2dfeb2a587a605961c", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1903.02159#a0fdf92ea5db0230b26ba58cf0e8ff78ea0bdf73", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "1903.07952#b2bbb86de7cee5802bd72b214e700d82d1eec6c7", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1904.08712#9676755fbb5f71bdbbd3e830f110304970f0da30", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1904.08730#c9654f4e3d33b44c86fb8f6d82bfd494d23ccd58", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1905.02592#9a5bac3d2a4287eb1c16ea7ea4dd754e15007325", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "1905.05085#a5a24d1c387e0077926daf4d50d8aa79f4ca1b0d", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "1910.07651#35d15c7c57b7cd45a459d0ba62bbb210438d134b", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1910.12858#927da0cf66d4a0b6e0b9a8cd23d1aa25d89bcf00", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "1912.00693#de5deefb6a15a95790ef4baaf7661ec68adb7252", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "1912.12954#8bde6f72962a3aa21b4160132d4f9688a1067420", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2002.12381#43684f9a8351d287c9eb366f88fcbf3e3bc62dfb", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2003.06981#c8605d5099dec9785a5a08b0c617bfeca593b9c9", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2007.07751#22c3d740ccf022faf334099fb44ec7c97fd22414", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2007.07751#949baba024e954b23fa830a54fb691588c008b0c", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2008.11156#fa3fb04a3d08e096b945a8c818acc4c1f391b8fd", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2008.13051#440ba95411b6e755e13e60a28b1ee68518eb2ae5", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2011.03924#73ac98faab2cfbf26b484063446a852e927060ec", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2012.01914#021d41a389be3b7404556a5ed58e69dcc2ff4835", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2012.01914#94f05a52d89c14e50889f78ee2ddf41d8444c521", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2012.01914#c319056f9a142bfc0e1c18945929760b5d9c7797", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2012.04624#fb709603aef2ea8ca1c2b68687eca1f68140eec2", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2103.05116#b80a768b39cca6141b8eeded66d3d655c8e5ac15", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2104.14208#aaf88a4a7880df33eec2e351dc682f4433ad960e", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2105.00018#116810653fa91388ac0ba5a892bfea0549eb1350", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2106.07121#648f52c47a248d734095456f897b8db1b98392d1", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2111.10759#19b4972c1da255c270bbc949d1ac0b6797f7d531", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2203.15635#2b29b34dff30396eb8e74defb892b35e17cdcb00", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2204.04501#999618b6f0e76c5cf9f631416cd47fa7c22e2647", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2207.07619#f023ae509861ec5dd6b54d192dc9cabc0cfad8c7", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2209.15101#752407fdaa06cd4de0ed1bcb7c296e243c107771", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2209.15101#76714494e6ad8c0d4c9a7994e6e103dc2470bd4e", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2210.06279#dd37816469907782eb6e6637a3eac5d37e8a44e7", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2210.07266#c2f0a456e0eeac1b9a7ab6ec7db1997daa032b3b", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2210.14466#43a6a1a8fcd093e1276c79a2730daf3de7c4e121", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2301.02502#e2d5992f7e3302c081676e66ddc69c23dd4e44b2", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2301.05883#b8c297692dda042c78cd3047b7d4de96930994b6", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2302.12483#5e0c9ddb29eff2b4feb3292be09f91755dbaec97", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2302.13341#09be93495a9d819b957e3a9ccbcd87563f986d06", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2303.07357#53dbe3175123c5f96454178521bfdb1e30bee37d", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2303.07357#81926e6654d5fd1e35babe2641c5bf4b07a6774d", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2303.07445#b52d9275a4441b25963775a3d6483e87eb042f3a", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2303.07445#fb956591c38d34e46cd93eff2fd510f23643d569", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2304.11977#bb22002d9c9860345de52f36251b1fa9c634a9ac", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2305.03328#5dd47f864889b3097c358b8990f28997d274d0f9", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2305.06023#4e720549328536bfc6c5d703f48d05d6b8eda8d5", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2306.00190#d7238380288e884dfc3fa7310f103785b6343420", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2306.09195#b271762642c66e4b2a1300d6b6c1f8e03c2670f6", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2306.15282#b72f76c60088b6cd0082970e7be90f49ef2b019a", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2306.15720#3cd6517ebacead06a096204951d7e2655357ae67", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2307.01819#289dd4bc2bd272bb4760ebbfb13e7fd012e90044", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2308.01838#6ce226635f8ccc24c8a75267d8aaaff2ef599845", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2308.01838#820b055d8a505d7409a5d4b613281d29c8947eca", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2308.01983#2e3adcbf42e9fca69c2c68d94df9d789d783e7b0", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2308.02731#f2c834aa17332bac38f84ed752dd5cea456e3317", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "2308.05875#7cdeed5d96acea4f23aa0f2e58a355028d7147d9", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2308.05875#c2e75595f5df777912ae1ae2de070b1ed44458e2", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2308.05875#e4ae5881cee09213116bcc216381e1178554f30d", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2308.14984#d8fad0213d4301936feb33d05a8e04928f7a8874", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2309.12163#270faa9de3fc0fc5fe7b04add3220ec16b74754f", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "2309.15660#bda9249c95f0b7e4a313b518633b5bb54e0cc6d9", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2309.16398#76a1f0c1a385744e1da67575359081d9e6401bd8", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2310.00158#29fd74bd1707cc30972ff288871047bedbaa32c0", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2310.00158#916be85875379da6976b913cf6ab7eb196ff6370", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2310.00872#c4db44e11b4f799417f1554859bd97425f35dd4c", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2310.03413#f339548600bc02034c33ba069dbd31f22f6ae5c7", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2310.04049#20c8be61e89a35e490b910ff33c1caa0a59837f5", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2310.04049#78acb3979021c7d80746f2bd1d8e3cddee498a2f", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2310.04049#7f0ed2099eb2fe0bf42f9002916f6ede836e61a1", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2310.07894#a23cde04a5f4013d43ef55489d2d6bb9c1c18f57", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2310.17727#ff061e797b579e4d2efe0cc55bbe740032f94633", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "titled"}}
+{"entry_id": "2312.05027#f9085d6b9a80558a127234ffa8cced57c775633e", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2312.06109#9914cd4d7f4ccd93927d0486ec9db84438ede076", "class": "report", "axes": {"flag": "report", "form": "author_or_venue_only"}}
+{"entry_id": "2312.14695#46d025bb340ed3ac5c35d082ddc167ea822bae46", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2312.15188#2a8ffaa57d0bf5a6e13e3146136778dbd7e7b7f2", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2312.15188#af5213acf9c6afe52eb8ac3b5a375ddb92ca2284", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2312.15188#cd9266eae3f0175d79008bc36f6d7e16eb24cab9", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2401.00333#b23fa6e71d11549d57472990e2f994975948c272", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2401.05162#15fae3574aaebf5dcae666d2c716cdf9612a20f3", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2401.05162#760a35ef2526d378157e4ab1a0dc2ade6ced9e66", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2401.11506#0d75fa6ae43fb5f4ee4d190167f4485057cc5b40", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2401.12340#1628d800980985736b21ed46f766496a7e571e1c", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2402.13992#589a45e1ef98b33c654aaf1d878e5f6862114bae", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2403.09893#b588350de831f4248201c07e0300f066ba3dd9b0", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2403.10128#a1fde43ef077a6b00bc0001e1ac1d55747230eff", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2403.10128#f5b546bfe994ffc9506776984aa99b3c7593b7a1", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2403.10594#b9cba562b40e3bd5e96207679ea22e281ad337a2", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2403.10695#c00b96143e5291b3f960497478c5cff117aaee27", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2403.16234#c62274751aa913c15edcbb0be7a343d86440b342", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2403.16234#fb12460f85a2e84b3e74786507a8f2f2009fb6d4", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2404.01700#d96f9ca4333063d92b2d666dab412a1808acb301", "class": "report", "axes": {"flag": "report", "form": "author_or_venue_only"}}
+{"entry_id": "2404.04600#e89f5a2a49a62015d08444ab0fb510fd3024ae96", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2404.09646#0ed4bf7605cee29c181c268d07934bef4964b067", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2404.16406#3274c9fc2b752751b34526c57fab054c27d8fea0", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2405.00283#51fca518f288c9da3a672e55dc06878014f09246", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2405.04339#243d8820c0cec9318bddca10559a708b849acc95", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2405.14221#200cc8b0c74e146dd418036612bbecf538830719", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2405.14221#cc30f4437d134b77f04017115d1a336486bb33a2", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2406.01806#059c8c6039301a47f17724dd1487715217111941", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2406.12626#ed227625ad5d0495288e0fed86a384a4f998c780", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "2407.01454#446dba854cedd31c45957a0242b488fb02929777", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2407.10964#0b53db034002843f7cf870b321c346487137133b", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2407.15500#fd38277dfcbc32f9b73dae1f19e206c93b4d8ceb", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "2407.17853#4f01af52a2e179e8ebf43a7a45577e6f7dbcd989", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2407.17853#bfef1c4eb1ac9991d3ec6e5615d624010a54d88c", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2408.05975#1b9de1d70e5735fc009fd605090d23a0d39e7a04", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2408.05975#2f2e9841544b008ecacbfef0af906501e2005f7f", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2408.08928#d5b14ed59a96f2b136e62e38e1b1bc967270896f", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "2409.09551#9c8210af97401f022d86fabf37d3ef3050759646", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2409.17561#66837bd45c6f4be31e01fc97e1611f910cf76354", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2410.02849#6d420e08b2c80041dcf3d75282b76fd64484ea77", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2411.08309#be451cde4dffb7e6a1e83643fed83a567c0f2b2a", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "2412.05923#828ed5de29c2bca556b0bbed3b03c2a86d0066cd", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.05923#b6f0d552df73222920c6209cf4df754a7dd84749", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.05923#ca5ca894215ce30339316d22f0d9237f666fbdb2", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.11194#15d5f1701d72c41cc80a1ead29f874cbfcdfbfcd", "class": "web", "axes": {"flag": "web", "form": "titled"}}
+{"entry_id": "2412.14262#1ef96aa0349a4c18388c048661311301885f4a00", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.14262#c5b88c1e3ee227e6d69e11d3959df9b4d6289a6d", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.14262#f2fff53186e9afe0b5120fb3e716cc6835f7ef1d", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "2412.18045#a72daeb0dc2703952412596b169c3d5dcf619675", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0007193#4988f6a4c17e0b9d5ed6410309e7094064072dcf", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0106200#712c030b28889bd41e183b9ac8ab66f7350123f3", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0205371#a0f9ec1298786e2c2746bd56df1ef2769053d045", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "astro-ph/0212380#82ae5f1496361515958b8b393dab07a311ebf88f", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0212380#c81d619bc938fc60b57808683c8b4987351a7781", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0212380#d816aa44dd564811cc28855b2109e45b1918d297", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "astro-ph/0306502#18cb567efc468fcd32e70d6a3516343fb18ae1f4", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0308381#77864d6512a210f350f211877ec9e93c56064dae", "class": "negative_cue", "axes": {"flag": "negative_cue", "form": "author_or_venue_only"}}
+{"entry_id": "astro-ph/0407642#560a87b715522b6eab1fa04cff4af90cc8adbd60", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0409640#a751108b1b4bfb26abc6251cf24447c6af86204a", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "astro-ph/0409640#c32807de168eb5096bdc0fec6d5a4060b691649b", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "astro-ph/0411498#3dd9c310dc2d20cdcf272cfbb3c355e2d6931e40", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "astro-ph/0603408#283fdad4dc103df47a2f49dd36608032a0ae72d2", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "astro-ph/0609585#c66a0939eb6a426fd9e61cbe337240ab589611d4", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "cond-mat/0008353#480e703fea5747072278a3da060f1dbf607a886d", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "cond-mat/0106402#addf9ba7387cc0c87723ce0deeb8574f0bb001fc", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "cond-mat/0112494#d1f5ca91eef8693e5b6c3a482bf0723d159baec7", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "cond-mat/0206226#d291f58049ca5c241a85e9f12e2b448a7cebd2b7", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "cond-mat/0206226#fb01b3675a16f6406c6d56c612f34d77205a5206", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "cond-mat/0307164#3db24da0fc4f9116425c9675427b071025058219", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "cond-mat/0307164#e220be81f4637b1666648eaa01f4978cb8bb0b7d", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "cond-mat/0307700#893e731c4468e1112f6eecbf8981389cf5b803c9", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "cond-mat/0403488#ae29352bf59ef5496fab587b97597989d854fc28", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "cond-mat/0406111#efe0b046b1d50d2e92c8a9221b05f5a1203de9ab", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "cond-mat/0512717#3d7d650c8a9947e6fd0adb3a14ab5e00e6e7ebcc", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "hep-ph/0008133#16e2716785d02cb6927a062a2b5f35536b7f7961", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0207295#b02b1a777e7331ca71dc8c35edb16d4c07bc3ada", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "hep-ph/0210132#2cde15f2adb48a9e4db6397b8110558ac5393541", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0210132#82e2a650bf764f11bcee578f447745cd36f5c345", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0404060#0c68efcbc8a1a53579d94b7264564d56d601fc1d", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0501129#e2696dd037e187fa4f8f3f4f395db4c3cac86749", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0501281#f681fb271bf16403dbe8b042451ef256f7532ee6", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0602121#9365066c367265e2e5139bc7642732e08738de9a", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-ph/0602121#aa102d460f5738560f94891a7d741af44678a055", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "hep-th/0512309#44fac1abbcef3991c15adda68e97f13a5c310ac5", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "math/0512628#124682de8daeb0438782b044bc95eaa980e06346", "class": "book_chapter", "axes": {"flag": "book_chapter", "form": "titled"}}
+{"entry_id": "math/0601699#2774a7e686362c2dbdd43e4b0551b2e295f6846d", "class": "report", "axes": {"flag": "report", "form": "titled"}}
+{"entry_id": "math/0601699#dd328bd6a765c1f165c7aa44f51cffd082f91df7", "class": "thesis", "axes": {"flag": "thesis", "form": "titled"}}
+{"entry_id": "math/0601699#f7ecf0076b5c9cad238b56c104f78ec180e5ef87", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "nlin/0008015#853f412e1614cd6c2a30f2eb9b1358a22bf1733f", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "nlin/0008015#fa36f31432e6c51faa1c855a13d413962b919cf5", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "nucl-th/0207067#071e77845598f4043fff9dec1ec0c45d9bdf5f59", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "physics/0005036#7b29390401336417adb84b16f9761e337479dd98", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "physics/0104033#e75d2bfe68398b39495dcc281541c574732b7581", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "physics/0104033#ef1a87ae98de616d51909af4b64ea1ab96e4df43", "class": "N2", "axes": {"verification": "judged"}}
+{"entry_id": "quant-ph/0011031#040b21e12cb0feb26d60af2bec14ebbc13514047", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}
+{"entry_id": "quant-ph/0307061#c2267404c03e70e5992b4c903cb40b074c490016", "class": "old_style", "axes": {"flag": "old_style", "form": "titleless_journal"}}

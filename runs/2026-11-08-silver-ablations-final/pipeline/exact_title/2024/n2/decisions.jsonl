@@ -1,0 +1,11 @@
+{"entry_id": "2401.06079#61f0ef71f1c46cb1882e440de7fbf226d1c8d1e9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2403.09893#b588350de831f4248201c07e0300f066ba3dd9b0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2403.20160#ccc2c727827bd85e9c5a8bd5a52873f17ed67074", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2404.13828#cd82b31ab34991508ffe0c28cddf5c503a93b82c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2405.00283#51fca518f288c9da3a672e55dc06878014f09246", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2405.04339#268c341a5d5ee43f3af4bf88fcb56a2948658a8b", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4400497078"}, "candidates": [], "candidate_summary": [{"work_id": "W4400497078", "score": 1.0}], "error": null}
+{"entry_id": "2407.01454#446dba854cedd31c45957a0242b488fb02929777", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2410.02849#6d420e08b2c80041dcf3d75282b76fd64484ea77", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2411.08309#be451cde4dffb7e6a1e83643fed83a567c0f2b2a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "2412.07319#6380029993413f0a56ea732554dce7bce8e87da4", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3210382140"}, "candidates": [], "candidate_summary": [{"work_id": "W3210382140", "score": 1.0}], "error": null}
+{"entry_id": "2412.07319#6f7c5b65fdb50a94d0895b62a75add99505c9676", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4414408213"}, "candidates": [], "candidate_summary": [{"work_id": "W4414408213", "score": 1.0}], "error": null}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Security of quantum key distribution with imperfect devices\",\n  \"authors\": [\n    \"D. Gottesman\",\n    \"H.-K. Lo\",\n    \"N. Lütkenhaus\",\n    \"J. Preskill\"\n  ],\n  \"venue\": \"Quantum Information and Computation\",\n  \"year\": 2004\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

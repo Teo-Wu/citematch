@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Can neural machine translation do simultaneous translation?\",\n  \"authors\": [\n    \"Kyunghyun Cho\",\n    \"Masha Esipova\"\n  ],\n  \"venue\": \"CoRR\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.31.0-f0427dc5"}

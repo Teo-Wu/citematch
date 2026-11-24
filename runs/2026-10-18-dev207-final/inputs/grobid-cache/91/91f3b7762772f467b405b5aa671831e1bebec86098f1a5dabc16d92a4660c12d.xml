@@ -1,0 +1,16 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Hypergeometric solutions of the quantum differential equation of the cotangent bundle of a partial flag variety</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Tarasov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Varchenko</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="page" from="1" to="19" />
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint</note>
+</biblStruct>

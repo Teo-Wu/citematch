@@ -1,0 +1,18 @@
+<biblStruct >
+	<analytic>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Milburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Milburn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Lorentz invariant intrinsic decoherence</title>
+		<imprint>
+			<date type="published" when="1991">1991. 2003</date>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="5401" to="5406" />
+		</imprint>
+	</monogr>
+</biblStruct>

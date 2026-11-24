@@ -1,0 +1,118 @@
+{
+  "classes": {
+    "arxiv_preprint": {
+      "eligible": 662,
+      "factor": 3.71,
+      "fetched": 718,
+      "filter": "type:preprint,cited_by_count:>0,primary_topic.field.id:<field>,primary_location.source.id:S4306400194",
+      "present": 661,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 178,
+      "twin_dropped": 56,
+      "wrong_type": 0
+    },
+    "book_chapter": {
+      "eligible": 610,
+      "factor": 4.07,
+      "fetched": 610,
+      "filter": "type:book|book-chapter,cited_by_count:>0,primary_topic.field.id:<field>",
+      "present": 610,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 150,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    },
+    "conference": {
+      "eligible": 726,
+      "factor": 4.03,
+      "fetched": 726,
+      "filter": "type:article|review|letter,cited_by_count:>0,primary_topic.field.id:<field>,primary_location.source.type:conference",
+      "present": 726,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 180,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    },
+    "journal": {
+      "eligible": 4170,
+      "factor": 4.0,
+      "fetched": 4170,
+      "filter": "type:article|review|letter,cited_by_count:>0,primary_topic.field.id:<field>,primary_location.source.type:journal",
+      "present": 4169,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 1042,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    },
+    "report": {
+      "eligible": 610,
+      "factor": 4.07,
+      "fetched": 610,
+      "filter": "type:report|standard,cited_by_count:>0,primary_topic.field.id:<field>",
+      "present": 610,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 150,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    },
+    "software_data_web": {
+      "eligible": 610,
+      "factor": 3.81,
+      "fetched": 610,
+      "filter": "type:dataset|software,cited_by_count:>0,primary_topic.field.id:<field>",
+      "present": 571,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 150,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    },
+    "thesis": {
+      "eligible": 610,
+      "factor": 4.07,
+      "fetched": 610,
+      "filter": "type:dissertation,cited_by_count:>0,primary_topic.field.id:<field>",
+      "present": 610,
+      "rounds": 1,
+      "seeds": [
+        42
+      ],
+      "shortfall": 0,
+      "target": 150,
+      "twin_dropped": 0,
+      "wrong_type": 0
+    }
+  },
+  "extra_rounds": 3,
+  "label_files": [
+    "runs/2026-11-04-silver-hpc/silver/dev/gold/labels.jsonl",
+    "runs/2026-11-04-silver-hpc/silver/test/gold/labels.jsonl"
+  ],
+  "min_present_factor": 2,
+  "oversample": 4,
+  "requests": 121,
+  "seed": 42
+}

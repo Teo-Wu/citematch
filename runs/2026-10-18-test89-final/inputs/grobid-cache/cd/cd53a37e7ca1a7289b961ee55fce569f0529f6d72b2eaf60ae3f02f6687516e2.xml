@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Consequences and limits of nonlocal strategies</title>
+		<author>
+			<persName><forename type="first">Richard</forename><surname>Cleve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Peter</forename><surname>Hoyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ben</forename><surname>Toner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">John</forename><surname>Watrous</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 19th IEEE Annual Conference on Computational Complexity, CCC &apos;04</title>
+		<meeting>the 19th IEEE Annual Conference on Computational Complexity, CCC &apos;04</meeting>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="page" from="236" to="249" />
+		</imprint>
+	</monogr>
+</biblStruct>

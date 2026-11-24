@@ -1,0 +1,43 @@
+Correct links, version-aware and strict: silver test part, kept positives
+
+variant                      type                       n   version-aware          strict
+exact_title                  all                   28,432  13,886  48.84 %  13,808  48.56 %
+exact_title                  arxiv_preprint         9,029   5,652  62.60 %   5,599  62.01 %
+exact_title                  book_chapter             256     164  64.06 %     164  64.06 %
+exact_title                  conference             1,444   1,092  75.62 %   1,090  75.48 %
+exact_title                  journal               16,358   6,048  36.97 %   6,031  36.87 %
+exact_title                  no_venue                 742     459  61.86 %     456  61.46 %
+exact_title                  report                   132      87  65.91 %      86  65.15 %
+exact_title                  software_data_web        342     283  82.75 %     283  82.75 %
+exact_title                  thesis                   121      99  81.82 %      97  80.17 %
+exact_title                  unpublished                8       2  25.00 %       2  25.00 %
+title_bm25                   all                   28,432  15,194  53.44 %  15,099  53.11 %
+title_bm25                   arxiv_preprint         9,029   6,259  69.32 %   6,199  68.66 %
+title_bm25                   book_chapter             256     159  62.11 %     159  62.11 %
+title_bm25                   conference             1,444   1,150  79.64 %   1,147  79.43 %
+title_bm25                   journal               16,358   6,641  40.60 %   6,615  40.44 %
+title_bm25                   no_venue                 742     495  66.71 %     492  66.31 %
+title_bm25                   report                   132      91  68.94 %      90  68.18 %
+title_bm25                   software_data_web        342     295  86.26 %     295  86.26 %
+title_bm25                   thesis                   121     100  82.64 %      98  80.99 %
+title_bm25                   unpublished                8       4  50.00 %       4  50.00 %
+biblio                       all                   28,432   8,853  31.14 %   8,821  31.02 %
+biblio                       arxiv_preprint         9,029   1,002  11.10 %     994  11.01 %
+biblio                       book_chapter             256       2   0.78 %       2   0.78 %
+biblio                       conference             1,444     124   8.59 %     124   8.59 %
+biblio                       journal               16,358   7,431  45.43 %   7,407  45.28 %
+biblio                       no_venue                 742     163  21.97 %     163  21.97 %
+biblio                       report                   132      26  19.70 %      26  19.70 %
+biblio                       software_data_web        342      78  22.81 %      78  22.81 %
+biblio                       thesis                   121      27  22.31 %      27  22.31 %
+biblio                       unpublished                8       0   0.00 %       0   0.00 %
+production                   all                   28,432  19,462  68.45 %  19,349  68.05 %
+production                   arxiv_preprint         9,029   6,490  71.88 %   6,430  71.21 %
+production                   book_chapter             256     168  65.62 %     168  65.62 %
+production                   conference             1,444   1,182  81.86 %   1,179  81.65 %
+production                   journal               16,358  10,573  64.64 %  10,529  64.37 %
+production                   no_venue                 742     535  72.10 %     532  71.70 %
+production                   report                   132     103  78.03 %     102  77.27 %
+production                   software_data_web        342     305  89.18 %     305  89.18 %
+production                   thesis                   121     102  84.30 %     100  82.64 %
+production                   unpublished                8       4  50.00 %       4  50.00 %

@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"S. Pappalardi\",\n    \"A. Russomanno\",\n    \"B. Žunkovič\",\n    \"F. Iemini\",\n    \"A. Silva\",\n    \"R. Fazio\"\n  ],\n  \"venue\": null,\n  \"year\": null\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-a2f15034"}

@@ -1,0 +1,46 @@
+{
+  "label": "test89, release 2024, layer identifiers",
+  "scores": {
+    "all": {
+      "n": 89,
+      "released": {
+        "correct": 57,
+        "wrong": 2,
+        "unlinked": 30,
+        "strict_correct": 54,
+        "accuracy": {
+          "value": 0.6404494382022472,
+          "low": 0.5368541183779016,
+          "high": 0.7324221329602296
+        }
+      },
+      "citematch": {
+        "correct": 75,
+        "wrong": 4,
+        "unlinked": 10,
+        "strict_correct": 68,
+        "accuracy": {
+          "value": 0.8426966292134831,
+          "low": 0.7531121499312459,
+          "high": 0.9039219033337944
+        }
+      },
+      "paired": {
+        "both_correct": 47,
+        "only_citematch": 28,
+        "only_released": 10,
+        "neither": 4
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 89,
+      "joined": 89,
+      "joined_share": 1.0,
+      "status": {
+        "found": 89
+      }
+    }
+  }
+}

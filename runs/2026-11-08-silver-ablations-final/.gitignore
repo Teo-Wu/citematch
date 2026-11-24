@@ -1,0 +1,4 @@
+# Regenerable with run.sh: the union corpus (evaluate, as in F5c) and the
+# retrievals of title_bm25 alone (chain; about 500 MB, too large to commit).
+evaluation/works-extended.jsonl.gz
+pipeline/title_bm25/*/*/retrievals.jsonl

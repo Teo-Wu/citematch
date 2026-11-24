@@ -1,0 +1,17 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Anti-pluricanonical systems on Fano varieties</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Birkar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. of Math</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="345" to="463" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,11 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.051722091011470184, "entries_in": 8, "ok": 0, "no_match": 8, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 1.9873216030100593, "entries_in": 8, "ok": 1, "no_match": 7, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.20180590399832, "entries_in": 7, "ok": 1, "no_match": 6, "error": 0}
+{"kind": "entry", "entry_id": "astro-ph/0306502#18cb567efc468fcd32e70d6a3516343fb18ae1f4", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0308381#77864d6512a210f350f211877ec9e93c56064dae", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0307164#3db24da0fc4f9116425c9675427b071025058219", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0307164#e220be81f4637b1666648eaa01f4978cb8bb0b7d", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0307700#893e731c4468e1112f6eecbf8981389cf5b803c9", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "hep-ex/0308017#e8a3d9f6852754084bc3354425248a74482101a6", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "nucl-th/0307075#8c01cd2cf4be210c5746c4778e542c0c03c709df", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0307061#c2267404c03e70e5992b4c903cb40b074c490016", "decided_by": null}

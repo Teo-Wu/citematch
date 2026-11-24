@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Unsupervised text style transfer using language models as discriminators\", \"authors\": [\"Zichao Yang\", \"Zhiting Hu\", \"Chris Dyer\", \"Eric P Xing\", \"Taylor Berg-Kirkpatrick\"], \"venue\": \"arXiv preprint\", \"year\": 2018}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

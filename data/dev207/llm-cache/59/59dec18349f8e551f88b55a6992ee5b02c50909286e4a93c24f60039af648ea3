@@ -1,0 +1,1 @@
+{"text": "{\n\"title\": \"Scaling out-of-distribution detection for real-world settings\",\n\"authors\": [\"Dan Hendrycks\", \"Steven Basart\", \"Mantas Mazeika\", \"Mohammadreza Mostajabi\", \"Jacob Steinhardt\", \"Dawn Song\"],\n\"venue\": \"arXiv preprint\",\n\"year\": 2019\n}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

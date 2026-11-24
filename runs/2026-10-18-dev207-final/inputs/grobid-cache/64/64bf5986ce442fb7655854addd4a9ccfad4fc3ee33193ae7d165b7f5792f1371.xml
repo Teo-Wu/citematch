@@ -1,0 +1,23 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">How multilingual is multilingual BERT?</title>
+		<author>
+			<persName><forename type="first">Telmo</forename><surname>Pires</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eva</forename><surname>Schlinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dan</forename><surname>Garrette</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics</title>
+		<meeting>the 57th Annual Meeting of the Association for Computational Linguistics<address><addrLine>Florence, Italy</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="2019-07">July 2019</date>
+			<biblScope unit="page" from="4996" to="5001" />
+		</imprint>
+	</monogr>
+</biblStruct>

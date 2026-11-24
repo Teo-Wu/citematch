@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Neural machine translation by jointly learning to align and translate\",\n  \"authors\": [\n    \"Dzmitry Bahdanau\",\n    \"Kyunghyun Cho\",\n    \"Yoshua Bengio\"\n  ],\n  \"venue\": \"CoRR\",\n  \"year\": 2014\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.31.0-f0427dc5"}

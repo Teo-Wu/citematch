@@ -1,0 +1,33 @@
+Correct links, version-aware and strict: silver test part, kept positives
+
+variant                      type                       n   version-aware          strict
+gemma                        all                   28,432  19,462  68.45 %  19,349  68.05 %
+gemma                        arxiv_preprint         9,029   6,490  71.88 %   6,430  71.21 %
+gemma                        book_chapter             256     168  65.62 %     168  65.62 %
+gemma                        conference             1,444   1,182  81.86 %   1,179  81.65 %
+gemma                        journal               16,358  10,573  64.64 %  10,529  64.37 %
+gemma                        no_venue                 742     535  72.10 %     532  71.70 %
+gemma                        report                   132     103  78.03 %     102  77.27 %
+gemma                        software_data_web        342     305  89.18 %     305  89.18 %
+gemma                        thesis                   121     102  84.30 %     100  82.64 %
+gemma                        unpublished                8       4  50.00 %       4  50.00 %
+llama                        all                   28,432  18,315  64.42 %  18,209  64.04 %
+llama                        arxiv_preprint         9,029   6,436  71.28 %   6,374  70.59 %
+llama                        book_chapter             256     167  65.23 %     167  65.23 %
+llama                        conference             1,444   1,178  81.58 %   1,175  81.37 %
+llama                        journal               16,358   9,502  58.09 %   9,467  57.87 %
+llama                        no_venue                 742     529  71.29 %     526  70.89 %
+llama                        report                   132      97  73.48 %      96  72.73 %
+llama                        software_data_web        342     302  88.30 %     302  88.30 %
+llama                        thesis                   121     101  83.47 %      99  81.82 %
+llama                        unpublished                8       3  37.50 %       3  37.50 %
+grobid                       all                   28,432  19,313  67.93 %  19,191  67.50 %
+grobid                       arxiv_preprint         9,029   6,320  70.00 %   6,259  69.32 %
+grobid                       book_chapter             256     148  57.81 %     148  57.81 %
+grobid                       conference             1,444   1,159  80.26 %   1,156  80.06 %
+grobid                       journal               16,358  10,687  65.33 %  10,635  65.01 %
+grobid                       no_venue                 742     512  69.00 %     508  68.46 %
+grobid                       report                   132      90  68.18 %      90  68.18 %
+grobid                       software_data_web        342     291  85.09 %     291  85.09 %
+grobid                       thesis                   121     102  84.30 %     100  82.64 %
+grobid                       unpublished                8       4  50.00 %       4  50.00 %

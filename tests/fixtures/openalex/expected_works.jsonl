@@ -1,0 +1,16 @@
+{"work_id": "W1", "title": "Title 1", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.1000/abc1", "arxiv_id": null, "pubmed_id": "123456", "pmc_id": "PMC777", "cited_by_count": 5}
+{"work_id": "W2", "title": "Title 2", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.48550/arxiv.1809.10617v2", "arxiv_id": "1809.10617", "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W3", "title": "Title 3", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.48550/arxiv.hep-th/9901001", "arxiv_id": "hep-th/9901001", "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W4", "title": "Title 4", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": null, "arxiv_id": "1706.03762", "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W5", "title": "Title 5", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": null, "arxiv_id": "1706.03762", "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W6", "title": "Title 6", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.48550/arxiv.1111.2222", "arxiv_id": "1111.2222", "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W7", "title": null, "authors": null, "venue": null, "year": null, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": null}
+{"work_id": "W8", "title": null, "authors": null, "venue": null, "year": null, "doi": null, "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": null}
+{"work_id": "W9", "title": "Shown", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.1000/abc9", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W10", "title": "Title 10", "authors": ["Z", "A"], "venue": "Journal X", "year": 2019, "doi": "10.1000/abc10", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W11", "title": "Title 11", "authors": null, "venue": "Journal X", "year": 2019, "doi": "10.1000/abc11", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W12", "title": "Title 12", "authors": ["Ann Lee", "Bo Chen"], "venue": "Conf Y", "year": 2019, "doi": "10.1000/abc12", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W13", "title": "Title 13", "authors": ["Ann Lee", "Bo Chen"], "venue": null, "year": 2019, "doi": "10.1000/abc13", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W14", "title": "Title 14", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": 2019, "doi": "10.1000/abc14", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W15", "title": "Title 15", "authors": ["Ann Lee", "Bo Chen"], "venue": null, "year": 2019, "doi": "10.1000/abc15", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 5}
+{"work_id": "W16", "title": "Title 16", "authors": ["Ann Lee", "Bo Chen"], "venue": "Journal X", "year": null, "doi": "10.1000/abc16", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": null}

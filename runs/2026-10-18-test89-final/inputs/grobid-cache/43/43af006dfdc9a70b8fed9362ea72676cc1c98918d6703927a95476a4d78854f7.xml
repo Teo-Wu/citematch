@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">E</forename><surname>Farhi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Goldstone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gutmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Neven</surname></persName>
+		</author>
+		<title level="m">Quantum algorithms for fixed qubit architectures</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

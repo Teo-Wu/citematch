@@ -1,0 +1,25 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Resonant Hypergeometric Systems and Mirror Symmetry, in: Integrable Systems and Algebraic Geometry</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stienstra</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Taniguchi Symposium</title>
+		<editor>
+			<persName><forename type="first">Y</forename><surname>Saito</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><surname>Shimizu</surname></persName>
+		</editor>
+		<editor>
+			<persName><surname>Ueno</surname></persName>
+		</editor>
+		<meeting>the Taniguchi Symposium<address><addrLine>Singapore</addrLine></address></meeting>
+		<imprint>
+			<publisher>World Scientific</publisher>
+			<date type="published" when="1997">1997. 1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,51 @@
+{
+  "identifier": {
+    "arxiv": 176,
+    "doi": 31
+  },
+  "no_usable_title": {
+    "gemma": {
+      "count": 41,
+      "share": 0.1981
+    },
+    "grobid": {
+      "count": 40,
+      "share": 0.1932
+    },
+    "llama": {
+      "count": 38,
+      "share": 0.1836
+    },
+    "record_list": {
+      "count": 38,
+      "share": 0.1836
+    }
+  },
+  "references": 207,
+  "rule_form": {
+    "id_only": 26,
+    "multi_reference": 5,
+    "titled": 165,
+    "titleless_journal": 11
+  },
+  "rule_form_without_title": {
+    "count": 37,
+    "share": 0.1787
+  },
+  "type": {
+    "arXiv preprint": 142,
+    "book chapter": 8,
+    "conference paper": 9,
+    "journal article": 38,
+    "no venue": 4,
+    "software/data/web": 3,
+    "thesis": 2,
+    "unpublished": 1
+  },
+  "year": {
+    "2005": 26,
+    "2012": 47,
+    "2018": 65,
+    "2022": 69
+  }
+}

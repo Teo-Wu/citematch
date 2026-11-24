@@ -1,0 +1,17 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">How language-neutral is multilingual bert?</title>
+		<author>
+			<persName><forename type="first">Jindrich</forename><surname>Libovický</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rudolf</forename><surname>Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alexander</forename><surname>Fraser</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>

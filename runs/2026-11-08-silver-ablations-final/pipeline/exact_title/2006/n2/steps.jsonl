@@ -1,0 +1,7 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.030270070001279237, "entries_in": 6, "ok": 2, "no_match": 4, "error": 0}
+{"kind": "entry", "entry_id": "cond-mat/0605571#c438c92f05798502d4ac3463ce93bb6068335322", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0602121#609946d777658fe51b66be6c01de328d72d55131", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0602121#aa102d460f5738560f94891a7d741af44678a055", "decided_by": null}
+{"kind": "entry", "entry_id": "math-ph/0612027#c7a2c16244ff6d0660e369051d7ad44379f19b52", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "math/0601699#b3e5414d8d9341c1c008257d06d432cf12ecca94", "decided_by": null}
+{"kind": "entry", "entry_id": "math/0601699#c37a1ec9d56b8bcd1177a60c46c3f5d76d67a37f", "decided_by": "exact_title"}

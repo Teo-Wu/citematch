@@ -1,0 +1,4 @@
+# Regenerable with run.sh (MakeScored.py, evaluate), as in F5c: the scored
+# entries of each arm and the union corpus of the evaluation.
+*/scored/
+evaluation/works-extended.jsonl.gz

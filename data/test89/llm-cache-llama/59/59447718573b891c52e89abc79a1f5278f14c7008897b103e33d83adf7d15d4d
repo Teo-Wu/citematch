@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"MultiWOZ 2.1: Multi-domain dialogue state corrections and state tracking baselines\", \"authors\": [\"Mihail Eric\", \"Rahul Goel\", \"Shachi Paul\", \"Abhishek Sethi\", \"Sanchit Agarwal\", \"Shuyang Gao\", \"Dilek Hakkani-Tür\"], \"venue\": null, \"year\": 2019}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

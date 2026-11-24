@@ -1,0 +1,8 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.011498195002786815, "entries_in": 5, "ok": 0, "no_match": 5, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 14.404134992000763, "entries_in": 5, "ok": 1, "no_match": 4, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.0003337039961479604, "entries_in": 4, "ok": 0, "no_match": 4, "error": 0}
+{"kind": "entry", "entry_id": "astro-ph/0205371#c6a1bf7cd2ed7cb9963c5adb62958940142c8a9b", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "astro-ph/0212380#82ae5f1496361515958b8b393dab07a311ebf88f", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0210132#2cde15f2adb48a9e4db6397b8110558ac5393541", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0210132#82e2a650bf764f11bcee578f447745cd36f5c345", "decided_by": null}
+{"kind": "entry", "entry_id": "nucl-th/0207067#071e77845598f4043fff9dec1ec0c45d9bdf5f59", "decided_by": null}

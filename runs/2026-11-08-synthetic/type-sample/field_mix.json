@@ -1,0 +1,53 @@
+{
+  "fields": {
+    "16": {
+      "name": "Chemistry",
+      "share": 0.0034
+    },
+    "17": {
+      "name": "Computer Science",
+      "share": 0.1443
+    },
+    "19": {
+      "name": "Earth and Planetary Sciences",
+      "share": 0.0034
+    },
+    "20": {
+      "name": "Economics, Econometrics and Finance",
+      "share": 0.0067
+    },
+    "22": {
+      "name": "Engineering",
+      "share": 0.0268
+    },
+    "25": {
+      "name": "Materials Science",
+      "share": 0.0168
+    },
+    "26": {
+      "name": "Mathematics",
+      "share": 0.0973
+    },
+    "27": {
+      "name": "Medicine",
+      "share": 0.0067
+    },
+    "28": {
+      "name": "Neuroscience",
+      "share": 0.0034
+    },
+    "31": {
+      "name": "Physics and Astronomy",
+      "share": 0.6745
+    },
+    "32": {
+      "name": "Psychology",
+      "share": 0.0034
+    },
+    "33": {
+      "name": "Social Sciences",
+      "share": 0.0134
+    }
+  },
+  "works": 300
+}

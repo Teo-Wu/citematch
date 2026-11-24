@@ -1,0 +1,185 @@
+{
+  "set": "synthetic set, present references",
+  "variants": {
+    "gemma": {
+      "all": {
+        "n": 1006,
+        "strict": 787,
+        "strict_pct": 78.23,
+        "version_aware": 787,
+        "version_aware_pct": 78.23
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 90,
+          "strict": 77,
+          "strict_pct": 85.56,
+          "version_aware": 77,
+          "version_aware_pct": 85.56
+        },
+        "book_chapter": {
+          "n": 76,
+          "strict": 64,
+          "strict_pct": 84.21,
+          "version_aware": 64,
+          "version_aware_pct": 84.21
+        },
+        "conference": {
+          "n": 90,
+          "strict": 77,
+          "strict_pct": 85.56,
+          "version_aware": 77,
+          "version_aware_pct": 85.56
+        },
+        "journal": {
+          "n": 522,
+          "strict": 378,
+          "strict_pct": 72.41,
+          "version_aware": 378,
+          "version_aware_pct": 72.41
+        },
+        "report": {
+          "n": 76,
+          "strict": 58,
+          "strict_pct": 76.32,
+          "version_aware": 58,
+          "version_aware_pct": 76.32
+        },
+        "software_data_web": {
+          "n": 76,
+          "strict": 58,
+          "strict_pct": 76.32,
+          "version_aware": 58,
+          "version_aware_pct": 76.32
+        },
+        "thesis": {
+          "n": 76,
+          "strict": 75,
+          "strict_pct": 98.68,
+          "version_aware": 75,
+          "version_aware_pct": 98.68
+        }
+      }
+    },
+    "grobid": {
+      "all": {
+        "n": 1006,
+        "strict": 767,
+        "strict_pct": 76.24,
+        "version_aware": 767,
+        "version_aware_pct": 76.24
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 90,
+          "strict": 75,
+          "strict_pct": 83.33,
+          "version_aware": 75,
+          "version_aware_pct": 83.33
+        },
+        "book_chapter": {
+          "n": 76,
+          "strict": 60,
+          "strict_pct": 78.95,
+          "version_aware": 60,
+          "version_aware_pct": 78.95
+        },
+        "conference": {
+          "n": 90,
+          "strict": 76,
+          "strict_pct": 84.44,
+          "version_aware": 76,
+          "version_aware_pct": 84.44
+        },
+        "journal": {
+          "n": 522,
+          "strict": 372,
+          "strict_pct": 71.26,
+          "version_aware": 372,
+          "version_aware_pct": 71.26
+        },
+        "report": {
+          "n": 76,
+          "strict": 54,
+          "strict_pct": 71.05,
+          "version_aware": 54,
+          "version_aware_pct": 71.05
+        },
+        "software_data_web": {
+          "n": 76,
+          "strict": 55,
+          "strict_pct": 72.37,
+          "version_aware": 55,
+          "version_aware_pct": 72.37
+        },
+        "thesis": {
+          "n": 76,
+          "strict": 75,
+          "strict_pct": 98.68,
+          "version_aware": 75,
+          "version_aware_pct": 98.68
+        }
+      }
+    },
+    "llama": {
+      "all": {
+        "n": 1006,
+        "strict": 758,
+        "strict_pct": 75.35,
+        "version_aware": 758,
+        "version_aware_pct": 75.35
+      },
+      "types": {
+        "arxiv_preprint": {
+          "n": 90,
+          "strict": 76,
+          "strict_pct": 84.44,
+          "version_aware": 76,
+          "version_aware_pct": 84.44
+        },
+        "book_chapter": {
+          "n": 76,
+          "strict": 64,
+          "strict_pct": 84.21,
+          "version_aware": 64,
+          "version_aware_pct": 84.21
+        },
+        "conference": {
+          "n": 90,
+          "strict": 77,
+          "strict_pct": 85.56,
+          "version_aware": 77,
+          "version_aware_pct": 85.56
+        },
+        "journal": {
+          "n": 522,
+          "strict": 352,
+          "strict_pct": 67.43,
+          "version_aware": 352,
+          "version_aware_pct": 67.43
+        },
+        "report": {
+          "n": 76,
+          "strict": 58,
+          "strict_pct": 76.32,
+          "version_aware": 58,
+          "version_aware_pct": 76.32
+        },
+        "software_data_web": {
+          "n": 76,
+          "strict": 56,
+          "strict_pct": 73.68,
+          "version_aware": 56,
+          "version_aware_pct": 73.68
+        },
+        "thesis": {
+          "n": 76,
+          "strict": 75,
+          "strict_pct": 98.68,
+          "version_aware": 75,
+          "version_aware_pct": 98.68
+        }
+      }
+    }
+  }
+}

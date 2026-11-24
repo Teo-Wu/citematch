@@ -1,0 +1,22 @@
+only gemma correct: 1262
+kind	all	2000-2014	2015-2022	2023+
+venue as title	350	20	279	51
+note instead of title	336	22	268	46
+title not in the reference	196	12	157	27
+other text of the reference	174	11	139	24
+no title from either	139	7	106	26
+other title	49	5	33	11
+author list as title	11	1	8	2
+title dropped by the title check	4	3	1	0
+no title from Llama	2	0	1	1
+extraction error	1	0	0	1
+class	only gemma correct
+journal	1166
+arxiv_preprint	67
+conference	9
+report	7
+no_venue	6
+software_data_web	4
+thesis	1
+unpublished	1
+book_chapter	1

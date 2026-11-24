@@ -1,0 +1,12 @@
+{
+  "release": "2026-10-14",
+  "works": 464765485,
+  "phases": [
+    {"name": "download and projection", "seconds": 8526, "exact": false},
+    {"name": "corpus hash", "seconds": 10.45, "exact": true},
+    {"name": "index documents", "seconds": 3115.6, "exact": false},
+    {"name": "builder pass 1", "seconds": 102.6, "exact": true},
+    {"name": "builder pass 2 (indexing)", "seconds": 1895.2, "exact": true},
+    {"name": "commit and final merges", "seconds": 704.0, "exact": true}
+  ]
+}

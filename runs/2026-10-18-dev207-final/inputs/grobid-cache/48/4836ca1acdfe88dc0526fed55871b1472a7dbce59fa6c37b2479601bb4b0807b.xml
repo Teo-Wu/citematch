@@ -1,0 +1,19 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hurdin</surname></persName>
+		</author>
+		<title level="m">To appear in 50th IEEE CDC</title>
+		<meeting><address><addrLine>Orlando, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2011-12">Dec. 2011</date>
+		</imprint>
+	</monogr>
+	<note>available at</note>
+</biblStruct>

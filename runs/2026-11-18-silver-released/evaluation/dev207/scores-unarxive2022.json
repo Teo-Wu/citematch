@@ -1,0 +1,46 @@
+{
+  "label": "dev207, release 2024, layer unarxive2022",
+  "scores": {
+    "all": {
+      "n": 207,
+      "released": {
+        "correct": 106,
+        "wrong": 4,
+        "unlinked": 97,
+        "strict_correct": 83,
+        "accuracy": {
+          "value": 0.5120772946859904,
+          "low": 0.4443864802225056,
+          "high": 0.5793280208436825
+        }
+      },
+      "citematch": {
+        "correct": 164,
+        "wrong": 11,
+        "unlinked": 32,
+        "strict_correct": 147,
+        "accuracy": {
+          "value": 0.7922705314009661,
+          "low": 0.7319281045562942,
+          "high": 0.8419628212454571
+        }
+      },
+      "paired": {
+        "both_correct": 95,
+        "only_citematch": 69,
+        "only_released": 11,
+        "neither": 32
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 207,
+      "joined": 207,
+      "joined_share": 1.0,
+      "status": {
+        "found": 207
+      }
+    }
+  }
+}

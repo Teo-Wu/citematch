@@ -1,0 +1,17 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Gorenstein toric fano varieties</title>
+		<author>
+			<persName><forename type="first">Benjamin</forename><surname>Nill</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Manuscripta Math</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="183" to="210" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>

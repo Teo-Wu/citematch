@@ -1,0 +1,84 @@
+{
+  "n": 28432,
+  "runs": {
+    "production": {
+      "version_correct": 19462,
+      "low": 0.6790841361582848,
+      "high": 0.6898868336367877
+    },
+    "exact_title": {
+      "version_correct": 13886,
+      "low": 0.4825850360024736,
+      "high": 0.49420481911907166
+    },
+    "title_bm25": {
+      "version_correct": 15194,
+      "low": 0.52859552418601,
+      "high": 0.5401909051810471
+    },
+    "biblio": {
+      "version_correct": 8853,
+      "low": 0.30601787419355,
+      "high": 0.31678210464538004
+    }
+  },
+  "version_groups_sha256": "6d87bd9d6d7f1d2c708a651a153c6f2963474fe82bbe4d4218f5f2ff80180f4e",
+  "compare": [
+    {
+      "first": "production",
+      "second": "exact_title",
+      "only_first": 5576,
+      "only_second": 0,
+      "p": 0.0
+    },
+    {
+      "first": "production",
+      "second": "title_bm25",
+      "only_first": 4286,
+      "only_second": 18,
+      "p": 0.0
+    },
+    {
+      "first": "production",
+      "second": "biblio",
+      "only_first": 10786,
+      "only_second": 177,
+      "p": 0.0
+    }
+  ],
+  "contrast": [
+    {
+      "runs": [
+        "production",
+        "exact_title",
+        "exact_title",
+        "exact_title"
+      ],
+      "observed": 5576,
+      "low": 4842,
+      "high": 6357
+    },
+    {
+      "runs": [
+        "production",
+        "title_bm25",
+        "title_bm25",
+        "title_bm25"
+      ],
+      "observed": 4268,
+      "low": 3589,
+      "high": 5007
+    },
+    {
+      "runs": [
+        "production",
+        "biblio",
+        "biblio",
+        "biblio"
+      ],
+      "observed": 10609,
+      "low": 9143,
+      "high": 12531
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "n": 207,
+  "runs": {
+    "gemma_chain": {
+      "version_correct": 164,
+      "low": 0.7319281045562942,
+      "high": 0.8419628212454571
+    },
+    "gemma_exact": {
+      "version_correct": 145,
+      "low": 0.6348953507362549,
+      "high": 0.7587653669624672
+    },
+    "gemma_bm25": {
+      "version_correct": 158,
+      "low": 0.7009124034133886,
+      "high": 0.8160637198295114
+    },
+    "gemma_biblio": {
+      "version_correct": 25,
+      "low": 0.08315787547015893,
+      "high": 0.17220679105153544
+    },
+    "llama_chain": {
+      "version_correct": 165,
+      "low": 0.7371358221725307,
+      "high": 0.8462409040556959
+    },
+    "grobid_chain": {
+      "version_correct": 159,
+      "low": 0.7060554781912152,
+      "high": 0.8204064454781601
+    },
+    "released_mapped": {
+      "version_correct": 103,
+      "low": 0.43013922036487384,
+      "high": 0.5651178794218885
+    }
+  },
+  "compare": [
+    {
+      "first": "gemma_chain",
+      "second": "gemma_exact",
+      "only_first": 19,
+      "only_second": 0,
+      "p": 3.814697265625e-06
+    },
+    {
+      "first": "gemma_chain",
+      "second": "gemma_bm25",
+      "only_first": 6,
+      "only_second": 0,
+      "p": 0.03125
+    },
+    {
+      "first": "gemma_chain",
+      "second": "gemma_biblio",
+      "only_first": 139,
+      "only_second": 0,
+      "p": 2.8698592549372254e-42
+    },
+    {
+      "first": "llama_chain",
+      "second": "gemma_chain",
+      "only_first": 1,
+      "only_second": 0,
+      "p": 1.0
+    },
+    {
+      "first": "llama_chain",
+      "second": "grobid_chain",
+      "only_first": 6,
+      "only_second": 0,
+      "p": 0.03125
+    },
+    {
+      "first": "gemma_chain",
+      "second": "released_mapped",
+      "only_first": 72,
+      "only_second": 11,
+      "p": 3.918121146030225e-12
+    }
+  ],
+  "contrast": [
+    {
+      "runs": [
+        "gemma_chain",
+        "gemma_exact",
+        "gemma_exact",
+        "gemma_exact"
+      ],
+      "observed": 19,
+      "low": 11,
+      "high": 28
+    },
+    {
+      "runs": [
+        "gemma_chain",
+        "gemma_bm25",
+        "gemma_bm25",
+        "gemma_bm25"
+      ],
+      "observed": 6,
+      "low": 1,
+      "high": 12
+    },
+    {
+      "runs": [
+        "llama_chain",
+        "gemma_chain",
+        "gemma_chain",
+        "gemma_chain"
+      ],
+      "observed": 1,
+      "low": 0,
+      "high": 3
+    },
+    {
+      "runs": [
+        "llama_chain",
+        "grobid_chain",
+        "grobid_chain",
+        "grobid_chain"
+      ],
+      "observed": 6,
+      "low": 2,
+      "high": 11
+    },
+    {
+      "runs": [
+        "gemma_chain",
+        "released_mapped",
+        "released_mapped",
+        "released_mapped"
+      ],
+      "observed": 61,
+      "low": 45,
+      "high": 77
+    }
+  ]
+}

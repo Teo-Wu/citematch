@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"SEGA: semantic guided attention on visual prototype for few-shot learning\",\n  \"authors\": [\n    \"Fengyuan Yang\",\n    \"Ruiping Wang\",\n    \"Xilin Chen\"\n  ],\n  \"venue\": \"CoRR\",\n  \"year\": 2021\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.31.0-f0427dc5"}

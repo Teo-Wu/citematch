@@ -1,0 +1,3 @@
+{"entry_id": "astro-ph/0007193#4988f6a4c17e0b9d5ed6410309e7094064072dcf", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "hep-ph/0008133#16e2716785d02cb6927a062a2b5f35536b7f7961", "status": "skipped", "candidates": [], "error": null}
+{"entry_id": "math/0007091#7b4aa653d62e98f2e27fc7dcdbf7dac82af488f8", "status": "ok", "candidates": [{"work": {"work_id": "W4230845469", "title": "A lattice invariant for modules. II", "authors": ["Barbara L. Osofsky"], "venue": "Contemporary mathematics - American Mathematical Society", "year": 2000, "doi": "10.1090/conm/259/04112", "arxiv_id": null, "pubmed_id": null, "pmc_id": null, "cited_by_count": 1, "volume": null, "first_page": "431", "last_page": "437", "issn_l": "0271-4132"}, "score": 1.0}], "error": null}

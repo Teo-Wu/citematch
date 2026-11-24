@@ -1,0 +1,127 @@
+Silver label check (dev207 automatic rule), 39686 entries
+pass = validated; fail = mapping_suspicious; unassessable = signals too weak to decide
+
+validated             39045  98.4%
+unassessable            619   1.6%
+mapping_suspicious       22   0.1%
+
+By class x era
+group                                             n    pass  unassess  suspicious
+arxiv_preprint | <=2022                        8571   98.1%      1.8%        0.0%
+arxiv_preprint | >=2023                        3752   98.3%      1.6%        0.0%
+book_chapter | <=2022                           320   98.4%      1.6%        0.0%
+book_chapter | >=2023                           140   99.3%      0.7%        0.0%
+conference | <=2022                            1344   98.6%      1.3%        0.1%
+conference | >=2023                            1024   99.4%      0.6%        0.0%
+journal | <=2022                              16677   98.3%      1.6%        0.1%
+journal | >=2023                               6001   98.9%      1.1%        0.0%
+no_venue | <=2022                               697   98.4%      1.3%        0.3%
+no_venue | >=2023                               326   96.9%      3.1%        0.0%
+report | <=2022                                 114   96.5%      3.5%        0.0%
+report | >=2023                                  67  100.0%      0.0%        0.0%
+software_data_web | <=2022                      259   98.5%      1.5%        0.0%
+software_data_web | >=2023                      192   96.4%      3.1%        0.5%
+thesis | <=2022                                 100   98.0%      2.0%        0.0%
+thesis | >=2023                                  83  100.0%      0.0%        0.0%
+unpublished | <=2022                             18   94.4%      5.6%        0.0%
+unpublished | >=2023                              1  100.0%      0.0%        0.0%
+
+By class
+group                                             n    pass  unassess  suspicious
+arxiv_preprint                                12323   98.2%      1.8%        0.0%
+book_chapter                                    460   98.7%      1.3%        0.0%
+conference                                     2368   98.9%      1.0%        0.0%
+journal                                       22678   98.5%      1.5%        0.1%
+no_venue                                       1023   97.9%      1.9%        0.2%
+report                                          181   97.8%      2.2%        0.0%
+software_data_web                               451   97.6%      2.2%        0.2%
+thesis                                          183   98.9%      1.1%        0.0%
+unpublished                                      19   94.7%      5.3%        0.0%
+
+By era
+group                                             n    pass  unassess  suspicious
+<=2022                                        28100   98.3%      1.7%        0.1%
+>=2023                                        11586   98.7%      1.3%        0.0%
+
+By split
+group                                             n    pass  unassess  suspicious
+dev                                           10829   98.6%      1.3%        0.1%
+test                                          28857   98.3%      1.6%        0.1%
+
+By label source
+group                                             n    pass  unassess  suspicious
+contained_arxiv                                3010   98.0%      1.9%        0.1%
+contained_doi                                 21962   98.8%      1.2%        0.0%
+raw_arxiv                                     11267   97.7%      2.3%        0.0%
+raw_doi                                        3447   98.6%      1.2%        0.1%
+
+By citing-paper year
+group                                             n    pass  unassess  suspicious
+2000                                             35   97.1%      2.9%        0.0%
+2001                                             55   90.9%      9.1%        0.0%
+2002                                             61   96.7%      3.3%        0.0%
+2003                                             56   98.2%      1.8%        0.0%
+2004                                             21   90.5%      9.5%        0.0%
+2005                                            104   88.5%     11.5%        0.0%
+2006                                             81   97.5%      2.5%        0.0%
+2007                                            180   94.4%      5.6%        0.0%
+2008                                             74   93.2%      6.8%        0.0%
+2009                                            192   92.7%      7.3%        0.0%
+2010                                            324   98.5%      1.2%        0.3%
+2011                                            157   98.7%      1.3%        0.0%
+2012                                            381   98.2%      1.6%        0.3%
+2013                                            239   96.2%      3.8%        0.0%
+2014                                            408   98.8%      1.2%        0.0%
+2015                                           1927   98.7%      1.2%        0.1%
+2016                                           2019   97.0%      2.9%        0.1%
+2017                                           2501   98.7%      1.3%        0.0%
+2018                                           1566   98.1%      1.9%        0.0%
+2019                                           3296   98.1%      1.7%        0.2%
+2020                                           3806   98.4%      1.6%        0.1%
+2021                                           4467   98.3%      1.7%        0.1%
+2022                                           6150   99.1%      0.9%        0.0%
+2023                                           5063   98.9%      1.1%        0.0%
+2024                                           6523   98.5%      1.4%        0.1%
+
+Failure modes (non-validated entries)
+  no_strong_signal_year_far           296  46.2% of failures
+  weak_signals_year_equal             267  41.7% of failures
+  weak_signals_year_close              41   6.4% of failures
+  all_signals_mismatch                 22   3.4% of failures
+  weak_signals_year_missing            14   2.2% of failures
+  no_gold_metadata                      1   0.2% of failures
+
+Failure modes by class
+  arxiv_preprint: no_strong_signal_year_far=125, weak_signals_year_equal=67, weak_signals_year_close=14, weak_signals_year_missing=11, all_signals_mismatch=5
+  book_chapter: no_strong_signal_year_far=6
+  conference: no_strong_signal_year_far=18, weak_signals_year_equal=3, weak_signals_year_close=3, all_signals_mismatch=1
+  journal: weak_signals_year_equal=187, no_strong_signal_year_far=128, weak_signals_year_close=19, all_signals_mismatch=13, no_gold_metadata=1, weak_signals_year_missing=1
+  no_venue: no_strong_signal_year_far=9, weak_signals_year_equal=7, weak_signals_year_close=3, all_signals_mismatch=2
+  report: no_strong_signal_year_far=3, weak_signals_year_equal=1
+  software_data_web: no_strong_signal_year_far=6, weak_signals_year_close=2, weak_signals_year_missing=1, weak_signals_year_equal=1, all_signals_mismatch=1
+  thesis: weak_signals_year_missing=1, weak_signals_year_equal=1
+  unpublished: no_strong_signal_year_far=1
+
+Signals over all entries (surname_hit, year_check)
+  (False, 'close'): 88
+  (False, 'equal'): 519
+  (False, 'far'): 56
+  (False, 'missing'): 46
+  (True, 'close'): 3189
+  (True, 'equal'): 32934
+  (True, 'far'): 969
+  (True, 'missing'): 1885
+
+Notes
+- Rule: port of the dev207 gold-target QC (surname hit, title overlap over gold
+  title tokens longer than 4 characters, year check; thresholds 0.20 and 0.50).
+  Input is the masked silver string. Script: CheckSilverLabels.py; per-entry
+  result: results.jsonl.gz. Gold work metadata from the full OpenAlex index.
+- The rule is a consistency check, not proof of correctness: a surname hit is a
+  substring test, so a wrong work by the same first author passes. The pass
+  rate is an upper bound on label correctness; the hand-judged sample
+  (judges/silvercheck100) measures the real error rate.
+- "no_strong_signal_year_far" (296): 234 have a surname hit but title overlap
+  below 0.20 and a year gap above 1; the cause (titleless strings, reprints,
+  preprint/journal pairs) was not examined. Only the 22 "all_signals_mismatch"
+  entries are suspected wrong links.

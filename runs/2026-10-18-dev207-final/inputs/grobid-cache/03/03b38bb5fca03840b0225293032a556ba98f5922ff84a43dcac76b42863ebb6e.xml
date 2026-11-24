@@ -1,0 +1,20 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Distributing probability over non-determinism</title>
+		<author>
+			<persName><forename type="first">Daniele</forename><surname>Varacca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Glynn</forename><surname>Winskel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mathematical Structures in Computer Science</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="87" to="113" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>

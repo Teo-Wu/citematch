@@ -1,0 +1,21 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-10-18 10:57:48
+  Workflow ID: 83ab00bd-e2b8-4e12-98e1-ab2843ae6f15
+  Platform: Linux-7.0.0-38-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.13.16 | packaged by conda-forge | (main, Oct 13 2026, 16:57:20) [GCC 15.3.0]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/index results/prep/2005/test89/entries.jsonl results/resolve_ids/2005/test89/resolved.jsonl results/prep/2012/test89/entries.jsonl results/resolve_ids/2012/test89/resolved.jsonl results/prep/2018/test89/entries.jsonl results/resolve_ids/2018/test89/resolved.jsonl results/prep/2022/test89/entries.jsonl results/resolve_ids/2022/test89/resolved.jsonl -d <openalex-root>/run-test89final-s2mdn4/gemma --configfile runs/2026-10-18-test89-final/config/gemma-title_bm25.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-test89final-s2mdn4/gemma
+  Config file(s): [PosixPath('<repo>/runs/2026-10-18-test89-final/config/gemma-title_bm25.yaml')]
+  Config MD5: 2298e845ac028cb33beea860d90061e8
+
+Building DAG of jobs...
+Nothing to be done (all requested files are present and up to date).

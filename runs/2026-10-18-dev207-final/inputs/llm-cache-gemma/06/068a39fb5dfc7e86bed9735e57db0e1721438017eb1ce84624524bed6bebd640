@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"A scheme for efficient quantum computation with linear optics\",\n  \"authors\": [\n    \"Knill, E.\",\n    \"Laflamme, R.\",\n    \"Milburn, G.J.\"\n  ],\n  \"venue\": \"Nature\",\n  \"year\": 2001\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

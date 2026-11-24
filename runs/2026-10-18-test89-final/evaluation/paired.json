@@ -1,0 +1,25 @@
+{
+  "n": 89,
+  "runs": {
+    "H1": {
+      "version_correct": 75,
+      "low": 0.7531121499312459,
+      "high": 0.9039219033337944
+    },
+    "H2": {
+      "version_correct": 70,
+      "low": 0.690471517751574,
+      "high": 0.8588520349782139
+    }
+  },
+  "compare": [
+    {
+      "first": "H1",
+      "second": "H2",
+      "only_first": 5,
+      "only_second": 0,
+      "p": 0.0625
+    }
+  ],
+  "contrast": []
+}

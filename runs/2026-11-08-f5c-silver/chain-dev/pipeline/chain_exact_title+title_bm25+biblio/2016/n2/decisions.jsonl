@@ -1,0 +1,10 @@
+{"entry_id": "1603.01799#1aa5ac636cfeecb4d47640b618f7fd46db8e5ded", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2409117471"}, "candidates": [], "candidate_summary": [{"work_id": "W2409117471", "score": 1.0}, {"work_id": "W6904929223", "score": 1.0}], "error": null}
+{"entry_id": "1604.03771#9371ffd58a90afee763f822b93823bc02e54c9af", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1605.02593#6a933869631b91a55b0a39c66032dec7ca1636ca", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2473931445"}, "candidates": [], "candidate_summary": [{"work_id": "W2473931445", "score": 1.0}], "error": null}
+{"entry_id": "1605.04548#9836167ed1939af918b4816c240f0172426a4b2e", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1529695076"}, "candidates": [], "candidate_summary": [{"work_id": "W1529695076", "score": 1.0}, {"work_id": "W7099392210", "score": 1.0}], "error": null}
+{"entry_id": "1606.04080#b86d07a49d9cfe131ca1bc7cdf974c0792ee4542", "status": "ok", "work_id": {"scheme": "openalex", "value": "W7098993703"}, "candidates": [], "candidate_summary": [{"work_id": "W7098993703", "score": 1.0}], "error": null}
+{"entry_id": "1607.02900#258c42ab6e9769479450fdf0d8e758fac2274dc5", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1607.02900#6ad99b107c8ccda34cdef48b217e189e0caf4eaa", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1608.03994#235f5312b692dd431fdf48c82beadbce54c460ad", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1521258297"}, "candidates": [], "candidate_summary": [{"work_id": "W1521258297", "score": 1.0}, {"work_id": "W7096261696", "score": 1.0}], "error": null}
+{"entry_id": "1608.04163#80b64d81fe5ebbe12cbc03ae080d2bf8267f98f6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1608.06895#86d6f7cb7616b5eb238de0777fe2bc1afdb6fe76", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}

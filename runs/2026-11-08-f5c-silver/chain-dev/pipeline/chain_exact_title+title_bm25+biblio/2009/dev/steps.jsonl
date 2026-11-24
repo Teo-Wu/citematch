@@ -1,0 +1,33 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.08676268400085974, "entries_in": 30, "ok": 7, "no_match": 23, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 5.8076959409991105, "entries_in": 23, "ok": 1, "no_match": 22, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 2.481822131001536, "entries_in": 22, "ok": 8, "no_match": 14, "error": 0}
+{"kind": "entry", "entry_id": "0903.0490#1f4eb0e52ef2683363a71af53ea580c9df86a2c7", "decided_by": null}
+{"kind": "entry", "entry_id": "0903.0490#3549ed770443e180fd2365e7e1dbdb8300f8e52a", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0903.0490#3ccf20ba0b806c42d6fb9126dff51834ff7b9382", "decided_by": null}
+{"kind": "entry", "entry_id": "0903.0490#79831c55036435672dcb0989d8a2169be5510eab", "decided_by": null}
+{"kind": "entry", "entry_id": "0903.0490#bfa5d672eaa8b1005802ab765be0681a3ed43d64", "decided_by": null}
+{"kind": "entry", "entry_id": "0903.0490#c8d8b2ac88f55526f0af373c3b7a28c9180ffb6d", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0903.0490#ceef8892d111229d4c1ce99131decb429a7fb2d1", "decided_by": null}
+{"kind": "entry", "entry_id": "0905.2054#0aeaebd057b96a74d30fb32e546d95e34a0662bc", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#0c5ec513cff6a1e4e38e1ba28bbcc6b6fda61a01", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#48cd87a2982755d040146c993845902b44b5e9d1", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#ab526ec83f045bf0113bebcc500b9d6ae67bf4b4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#bc4cc55a0db0ea2a04b97367a95bafb2f6b9b8ca", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#c2de6995c9eae02ac565da0ad332b4c7b92d422a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2054#e492befa82ca2e2f6e4b1cd5eed2592f38177345", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "0905.2901#133ea046eaaef6e8569bb8c497a67fad7b91c40f", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0905.2901#19a228092ec34224c7b3ba69d38d52cb89dd78ef", "decided_by": null}
+{"kind": "entry", "entry_id": "0905.2901#3937ceffeb247019471baa9b52ae01a4901cc32f", "decided_by": null}
+{"kind": "entry", "entry_id": "0905.2901#95722b702241b505cf925697dae12bf2ed7c87b8", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0905.2901#9dd01ac76f1de8b98aa16764f5aeee10287175e4", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0905.2901#b7ce92d05b518d69e22130b8fddebd90bc0e2f72", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0905.2901#c5d93eb88afd718f0556f0a269d5067a18360294", "decided_by": null}
+{"kind": "entry", "entry_id": "0905.2901#d20f920feec3317b2d0aa498b1640769f4080890", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0905.2901#e05e5766f1c4b6f9e22a3a3bd5849c92172f7491", "decided_by": null}
+{"kind": "entry", "entry_id": "0906.1237#1a7b7187a5caaeb906c332365155f0d0bce24acb", "decided_by": null}
+{"kind": "entry", "entry_id": "0906.1237#d127c07e342bfbc57657cdbe4d9bc264f6cb525a", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "0906.1237#e36225f4f77609410d4c2826e9b0a8a61938c8ab", "decided_by": null}
+{"kind": "entry", "entry_id": "0906.1237#faf4b3d6b38d2fafd8351f2241317545c7db34a2", "decided_by": null}
+{"kind": "entry", "entry_id": "0912.2512#4334027f1861dd1c1e3fd53b7351a53c7ec89653", "decided_by": null}
+{"kind": "entry", "entry_id": "0912.2512#e7d01b1c168915d3446ef86962bdea5f9f35719a", "decided_by": null}
+{"kind": "entry", "entry_id": "0912.2512#eaf3fa28144edfe12c0d73c8025bd64cf0ef31b3", "decided_by": "title_bm25"}

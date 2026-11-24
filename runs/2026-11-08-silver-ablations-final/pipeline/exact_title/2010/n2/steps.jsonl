@@ -1,0 +1,4 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.0445798869986902, "entries_in": 3, "ok": 3, "no_match": 0, "error": 0}
+{"kind": "entry", "entry_id": "1007.0677#8ab2094f4fe7b0fdce78cdfc9dd0048f745cd9b2", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1007.0677#beb9a18df5a0c52b7dea70cc4d580c49f2aa570a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1007.3244#e8a94469861e4261994f3c23a7a162ec2ccf2f62", "decided_by": "exact_title"}

@@ -1,0 +1,11 @@
+dev kept 10694
+from the index: 303 subset works replaced, 314 dropped
+subset 14450, candidates outside the subset 45842, other referenced works outside the subset 2919, added 48761, not in the index 0
+entries 10694, without candidates 2222
+recall@1: version_aware 7773 (72.7%)  strict 7741 (72.4%)
+recall@5: version_aware 8109 (75.8%)  strict 8097 (75.7%)
+recall@10: version_aware 8136 (76.1%)  strict 8124 (76.0%)
+recall@20: version_aware 8152 (76.2%)  strict 8142 (76.1%)
+recall@50: version_aware 8167 (76.4%)  strict 8157 (76.3%)
+recall@all: version_aware 8168 (76.4%)  strict 8158 (76.3%)
+gold retrieved 8168, correct among them 7739, correct without it 0

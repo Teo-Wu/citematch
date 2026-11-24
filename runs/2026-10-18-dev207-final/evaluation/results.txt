@@ -1,0 +1,10 @@
+| run | correct (VA) | strict | wrong | not_linked | error | linked | steps: decided per step |
+|---|---|---|---|---|---|---|---|
+| gemma-chain | 164 | 147 | 11 | 32 | 0 | 175 | exact_title 152, title_bm25 14, biblio 9 |
+| gemma-exact_title | 145 | 130 | 7 | 55 | 0 | 152 |  |
+| gemma-title_bm25 | 158 | 141 | 8 | 41 | 0 | 166 |  |
+| gemma-biblio | 25 | 24 | 3 | 179 | 0 | 28 |  |
+| llama-chain | 165 | 149 | 12 | 30 | 0 | 177 | exact_title 156, title_bm25 13, biblio 8 |
+| grobid-chain | 159 | 144 | 16 | 32 | 0 | 175 | exact_title 142, title_bm25 25, biblio 8 |
+| released-mapped | 103 | 83 | 7 | 97 | 0 | 110 |  |
+| released-raw | 95 | 75 | 15 | 97 | 0 | 110 |  |

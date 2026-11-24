@@ -1,0 +1,21 @@
+# gemma production chain on the HPC judged stratum. Live extraction:
+# the key comes from SCADS_API_KEY; answers are cached in llm-cache.
+in_dir: <repo>/runs/2026-11-04-silver-hpc/chain-hand/input/in
+out_dir: <openalex-root>/run-hpchand-zGsuhy/out/chain_exact_title+title_bm25+biblio/run
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: <repo>/runs/2026-11-04-silver-hpc/chain-hand/llm-cache
+  cache_store: sqlite
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.0
+keep_top_k: true
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15
+steps:
+  - retrieval: exact_title
+  - retrieval: title_bm25
+  - retrieval: biblio

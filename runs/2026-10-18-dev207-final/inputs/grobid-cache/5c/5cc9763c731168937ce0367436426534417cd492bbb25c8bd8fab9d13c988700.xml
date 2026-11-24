@@ -1,0 +1,18 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Polar codes for private classical communication</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Wilde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Renes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 2012 International Symposium on Information Theory and its Applications</title>
+		<meeting>the 2012 International Symposium on Information Theory and its Applications<address><addrLine>Honolulu, Hawaii, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2012-10">October 2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>

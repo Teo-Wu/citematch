@@ -1,0 +1,23 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Navascués</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Cooney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pérez-García</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Villanueva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Foundations of Physics</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Stefano</forename><surname>Pirandola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Stefano</forename><surname>Mancini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">David</forename><surname>Vitali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Paolo</forename><surname>Tombesi</surname></persName>
+		</author>
+		<title level="m">Generating Continuous Variable Quantum Codewords In The Near-Field Atomic Lithography</title>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">e-print</note>
+</biblStruct>

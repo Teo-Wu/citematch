@@ -1,0 +1,30 @@
+entries 248, papers 204
+
+per class
+  N2: n=84 papers=69
+  book_chapter: n=29 papers=28 version=0.517 wilson=[0.344, 0.686] boot=[0.333, 0.700] duplicate=0.552 boot=[0.357, 0.739] lenient=0.897 boot=[0.765, 1.000] strict=0.517
+  negative_cue: n=9 papers=9 version=0.778 wilson= boot= duplicate=0.778 boot= lenient=0.778 boot= strict=0.778 (no interval: n < 20)
+  old_style: n=80 papers=65 version=0.588 wilson=[0.478, 0.689] boot=[0.457, 0.713] duplicate=0.588 boot=[0.457, 0.713] lenient=0.588 boot=[0.457, 0.713] strict=0.588
+  report: n=13 papers=13 version=0.846 wilson= boot= duplicate=0.846 boot= lenient=1.000 boot= strict=0.846 (no interval: n < 20)
+  thesis: n=18 papers=17 version=0.889 wilson= boot= duplicate=0.889 boot= lenient=1.000 boot= strict=0.889 (no interval: n < 20)
+  web: n=15 papers=13 version=0.733 wilson= boot= duplicate=0.733 boot= lenient=0.733 boot= strict=0.733 (no interval: n < 20)
+
+overall (standardised to the real shares, renormalised to the covered classes; coverage = real share they cover)
+  overall_version: 0.652 [0.574, 0.729]
+  overall_duplicate: 0.659 [0.578, 0.736]
+  overall_lenient: 0.744 [0.670, 0.811]
+  overall_strict: 0.652 [0.574, 0.729]
+  coverage: 1.000 [1.000, 1.000]
+  link_rate_pos: 0.780 [0.713, 0.844]
+  falselink: 0.440 [0.322, 0.558]
+
+negatives N2: n=84 linked=37 false-link rate=0.440 wilson=[0.339, 0.547]
+
+axes (set vs real, pp difference)
+  flag
+    book_chapter: set=0.177 real=0.177 diff=+0.0 pp ok
+    negative_cue: set=0.055 real=0.055 diff=+0.0 pp ok
+    old_style: set=0.488 real=0.488 diff=+0.0 pp ok
+    report: set=0.079 real=0.079 diff=+0.0 pp ok
+    thesis: set=0.110 real=0.110 diff=+0.0 pp ok
+    web: set=0.091 real=0.091 diff=+0.0 pp ok

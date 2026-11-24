@@ -1,0 +1,64 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 18:49:04
+  Workflow ID: 4e3023b0-9e4d-4d97-bc72-4422d67ee042
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/index -d <openalex-root>/run-f5csilver-test-uMHifb --configfile runs/2026-11-08-f5c-silver/chain-test/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-f5csilver-test-uMHifb
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-f5c-silver/chain-test/config.yaml')]
+  Config MD5: 2b06cbf538241eca8353452f60f7f699
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+corpus_hash        1
+index              1
+total              2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 18:49:05 2026]
+localrule corpus_hash:
+    input: <openalex-root>/works-v6
+    output: results/corpus_hash.txt
+    jobid: 2
+    benchmark: results/benchmarks/corpus_hash.tsv
+    reason: Missing output files: results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+[Sun Nov  8 18:49:23 2026]
+Finished jobid: 2 (Rule: corpus_hash)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 18:49:24 2026]
+localrule index:
+    input: <openalex-root>/works-v6, results/corpus_hash.txt, <repo>/tools/index-builder/target/release/index-builder, <repo>/tools/index-builder/Cargo.toml
+    output: results/index
+    jobid: 0
+    benchmark: results/benchmarks/index.tsv
+    reason: Missing output files: results/index; Input files updated by another job: results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+index: builder tantivy-0.26.2+builder-1, corpus 90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b
+index: hit
+[Sun Nov  8 18:49:24 2026]
+Finished jobid: 0 (Rule: index)
+2 of 2 steps (100%) done
+Complete log(s): <openalex-root>/run-f5csilver-test-uMHifb/.snakemake/log/2026-11-08T184904.888453.snakemake.log
+Elapsed time: 0:00:19.588933

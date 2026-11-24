@@ -1,0 +1,22 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.0003743010020116344, "entries_in": 19, "ok": 0, "no_match": 19, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 0.0002672100090421736, "entries_in": 19, "ok": 0, "no_match": 19, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.12087171399616636, "entries_in": 19, "ok": 0, "no_match": 19, "error": 0}
+{"kind": "entry", "entry_id": "astro-ph/0404520#0b46991912c0fe73b686e3baab84023f1d8cde75", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0404520#3532c411b1f8d31aaa10ba31c77a998d2e689163", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0404520#b5834f14b49d045a8d1878c4ed5ffbcfdf114809", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0407642#fac2411a1318fd5bd1636e7011ccb64f35844c7c", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0409640#0ecc20a274b214c92ccef39152f1aba134badd78", "decided_by": null}
+{"kind": "entry", "entry_id": "astro-ph/0409640#7cb3e2098917095ff8549c5551f038ddf4bca6b0", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0408264#bbc2e76b5a39e942f8c3e355b8e70991b343245b", "decided_by": null}
+{"kind": "entry", "entry_id": "cond-mat/0408264#bf20c089992a4fdb75bad8a3d65bdf1625c58eb9", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ex/0411001#95d61b6eb3fc009311886df631050863066dc852", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0404060#44a0f1684ea0f6b333a5fdbc1a28de71e80b9d97", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0404060#e1729c5cc65852d8a43d12dcb465f26cf7ea3929", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#228cd5365f4907e0fa9e62f96251c5da77d77efe", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#95197bc4ad2cd07ed11f1574a19a1deb445ff027", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#98d3264c948a815d4e6157cb78eac0f60d566d41", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#bdad32acbbb068a70e35bb960e93fe0ffc5da8e6", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#cdef6cb79dcf44b18c3ec6b8afc392794d186aa2", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#cf9d1effa5b39c8a7ee0ec321261d79dc5b21218", "decided_by": null}
+{"kind": "entry", "entry_id": "hep-ph/0408333#f0597026a64f64d140dcf2ca86c1d9ab18ea6a03", "decided_by": null}
+{"kind": "entry", "entry_id": "quant-ph/0411007#1f422899eaef17f890f4c312e0a9c2cc13c7a570", "decided_by": null}

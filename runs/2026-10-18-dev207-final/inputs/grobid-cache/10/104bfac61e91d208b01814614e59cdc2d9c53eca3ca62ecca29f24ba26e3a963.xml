@@ -1,0 +1,16 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">F</forename><surname>Battaglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Prato</surname></persName>
+		</author>
+		<title level="m">Nonrational polytopes and fans in toric geometry</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="page">17</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">preprint</note>
+</biblStruct>

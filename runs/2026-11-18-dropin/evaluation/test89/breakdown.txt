@@ -1,0 +1,28 @@
+Drop-in breakdown of test89, n = 89
+
+Drop-in outcome by deciding step:
+  step           correct     wrong  unlinked
+  resolve_ids         76         0         0
+  exact_title         13         0         0
+  title_bm25           0         0         0
+  biblio               0         0         0
+  undecided            0         0         0
+  total               89         0         0
+
+Masked outcome by deciding step:
+  step           correct     wrong  unlinked
+  resolve_ids          0         0         0
+  exact_title         70         2         0
+  title_bm25           3         1         0
+  biblio               2         1         0
+  undecided            0         0        10
+  total               75         4        10
+
+Paired, all entries: {'both_correct': 75, 'only_dropin': 14, 'only_masked': 0, 'neither': 0}
+Entries resolve_ids did not decide (drop-in): 13
+  paired: {'both_correct': 13, 'only_dropin': 0, 'only_masked': 0, 'neither': 0}
+  drop-in outcome (rows) by masked outcome (columns):
+               correct     wrong  unlinked
+  correct           13         0         0
+  wrong              0         0         0
+  unlinked           0         0         0

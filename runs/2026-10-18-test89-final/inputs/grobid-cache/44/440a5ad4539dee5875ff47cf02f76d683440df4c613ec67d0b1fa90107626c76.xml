@@ -1,0 +1,20 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">On flat generators and Matlis duality for quasicoherent sheaves</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Slávik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Šťovíček</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bulletin of the London Math. Soc</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="63" to="74" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>

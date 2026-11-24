@@ -1,0 +1,313 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-18 17:53:26
+  Workflow ID: 5883416f-9eb8-49e6-8615-5ff60ff2ac40
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile -c 15 results/index results/prep/2005/dev207/entries.jsonl results/resolve_ids/2005/dev207/resolved.jsonl results/prep/2012/dev207/entries.jsonl results/resolve_ids/2012/dev207/resolved.jsonl results/prep/2018/dev207/entries.jsonl results/resolve_ids/2018/dev207/resolved.jsonl results/prep/2022/dev207/entries.jsonl results/resolve_ids/2022/dev207/resolved.jsonl -d <work>/dev207 --configfile <work>/dev207.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <work>/dev207
+  Config file(s): [PosixPath('<work>/dev207.yaml')]
+  Config MD5: 03bbf23f1b6c3ab70de0e4f6bd53cde1
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job              count
+-------------  -------
+corpus_hash          1
+index_builder        1
+prep                 4
+index                1
+resolve_ids          4
+total               11
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:53:26 2026]
+localrule corpus_hash:
+    input: <openalex-root>/works-v6
+    output: results/corpus_hash.txt
+    jobid: 4
+    benchmark: results/benchmarks/corpus_hash.tsv
+    reason: Missing output files: results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Nov 18 17:53:37 2026]
+Finished jobid: 4 (Rule: corpus_hash)
+1 of 11 steps (9%) done
+Execute 5 jobs...
+
+[Wed Nov 18 17:53:37 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2012/dev207.jsonl
+    output: results/prep/2012/dev207/entries.jsonl
+    jobid: 8
+    benchmark: results/benchmarks/prep/2012/dev207.tsv
+    reason: Missing output files: results/prep/2012/dev207/entries.jsonl
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:53:37 2026]
+localrule index_builder:
+    input: <repo>/tools/index-builder/Cargo.toml, <repo>/tools/index-builder/Cargo.lock, <repo>/tools/index-builder/src/main.rs
+    output: <repo>/tools/index-builder/target/release/index-builder
+    jobid: 5
+    reason: Missing output files: <repo>/tools/index-builder/target/release/index-builder
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:53:37 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2005/dev207.jsonl
+    output: results/prep/2005/dev207/entries.jsonl
+    jobid: 6
+    benchmark: results/benchmarks/prep/2005/dev207.tsv
+    reason: Missing output files: results/prep/2005/dev207/entries.jsonl
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:53:37 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2018/dev207.jsonl
+    output: results/prep/2018/dev207/entries.jsonl
+    jobid: 11
+    benchmark: results/benchmarks/prep/2018/dev207.tsv
+    reason: Missing output files: results/prep/2018/dev207/entries.jsonl
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:53:37 2026]
+localrule prep:
+    input: <repo>/runs/2026-11-18-dropin/inputs/dev207/in/2022/dev207.jsonl
+    output: results/prep/2022/dev207/entries.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/prep/2022/dev207.tsv
+    reason: Missing output files: results/prep/2022/dev207/entries.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:53:37 2026]
+Finished jobid: 11 (Rule: prep)
+2 of 11 steps (18%) done
+[Wed Nov 18 17:53:37 2026]
+Finished jobid: 8 (Rule: prep)
+3 of 11 steps (27%) done
+[Wed Nov 18 17:53:37 2026]
+Finished jobid: 1 (Rule: prep)
+4 of 11 steps (36%) done
+[Wed Nov 18 17:53:37 2026]
+Finished jobid: 6 (Rule: prep)
+5 of 11 steps (45%) done
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling libc v0.2.190
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling find-msvc-tools v0.1.14
+   Compiling shlex v2.0.1
+   Compiling pkg-config v0.3.34
+   Compiling crossbeam-utils v0.8.23
+   Compiling crunchy v0.2.4
+   Compiling num-conv v0.2.2
+   Compiling ident_case v1.0.1
+   Compiling strsim v0.11.1
+   Compiling powerfmt v0.2.1
+   Compiling autocfg v1.5.1
+   Compiling byteorder v1.5.0
+   Compiling cfg-if v1.0.5
+   Compiling regex-syntax v0.8.11
+   Compiling stable_deref_trait v1.2.1
+   Compiling time-core v0.1.9
+   Compiling crossbeam-epoch v0.9.21
+   Compiling zstd-safe v7.3.0
+   Compiling ownedbytes v0.9.0
+   Compiling prettyplease v0.3.0
+   Compiling either v1.19.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling memchr v2.8.3
+   Compiling typeid v1.0.3
+   Compiling rustix v1.1.5
+   Compiling zmij v1.0.23
+   Compiling getrandom v0.4.3
+   Compiling bitpacking v0.9.3
+   Compiling num-traits v0.2.19
+   Compiling erased-serde v0.4.10
+   Compiling pin-project-lite v0.2.17
+   Compiling crc32fast v1.5.2
+   Compiling utf8-ranges v1.0.5
+   Compiling rayon-core v1.13.0
+   Compiling utf8parse v0.2.2
+   Compiling futures-task v0.3.34
+   Compiling futures-core v0.3.34
+   Compiling slab v0.4.12
+   Compiling serde_json v1.0.152
+   Compiling linux-raw-sys v0.12.1
+   Compiling bitflags v2.13.2
+   Compiling rustversion v1.0.23
+   Compiling anstyle-parse v1.0.0
+   Compiling itertools v0.14.0
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle v1.0.14
+   Compiling syn v3.0.7
+   Compiling murmurhash32 v0.3.1
+   Compiling allocator-api2 v0.2.21
+   Compiling typetag v0.2.23
+   Compiling foldhash v0.2.0
+   Compiling colorchoice v1.0.5
+   Compiling anstyle-query v1.1.5
+   Compiling minimal-lexical v0.2.1
+   Compiling itoa v1.0.18
+   Compiling equivalent v1.0.2
+   Compiling once_cell v1.21.4
+   Compiling thiserror v2.0.21
+   Compiling hashbrown v0.16.1
+   Compiling jobserver v0.1.35
+   Compiling nom v7.1.3
+   Compiling anstream v1.0.0
+   Compiling ordered-float v5.5.0
+   Compiling cc v1.7.0
+   Compiling log v0.4.34
+   Compiling downcast-rs v2.0.2
+   Compiling fastrand v2.5.0
+   Compiling fastdivide v0.4.2
+   Compiling clap_lex v1.1.1
+   Compiling heck v0.5.0
+   Compiling inventory v0.3.25
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling fnv v1.0.7
+   Compiling anyhow v1.0.104
+   Compiling miniz_oxide v0.9.1
+   Compiling lru v0.16.4
+   Compiling clap_builder v4.6.7
+   Compiling tantivy-fst v0.5.0
+   Compiling regex-automata v0.4.18
+   Compiling arc-swap v1.9.2
+   Compiling rayon v1.12.0
+   Compiling measure_time v0.9.0
+   Compiling deranged v0.5.8
+   Compiling tempfile v3.27.0
+   Compiling fs4 v0.13.1
+   Compiling uuid v1.28.0
+   Compiling memmap2 v0.9.11
+   Compiling aho-corasick v1.1.5
+   Compiling zstd-sys v2.1.1+zstd.1.5.7
+   Compiling crossbeam-channel v0.5.17
+   Compiling lz4_flex v0.13.1
+   Compiling smallvec v1.16.3
+   Compiling oneshot v0.1.13
+   Compiling base64 v0.22.1
+   Compiling htmlescape v0.3.1
+   Compiling time v0.3.55
+   Compiling levenshtein_automata v0.2.1
+   Compiling census v0.4.2
+   Compiling rustc-hash v2.1.3
+   Compiling datasketches v0.2.0
+   Compiling flate2 v1.1.10
+   Compiling regex v1.13.1
+   Compiling darling_core v0.24.1
+   Compiling serde_derive v1.0.229
+   Compiling async-trait v0.1.92
+   Compiling futures-macro v0.3.34
+   Compiling thiserror-impl v2.0.21
+   Compiling typetag-impl v0.2.23
+   Compiling clap_derive v4.6.7
+   Compiling futures-util v0.3.34
+   Compiling darling_macro v0.24.1
+   Compiling darling v0.24.1
+   Compiling bon-macros v3.10.2
+   Compiling clap v4.6.7
+   Compiling tantivy-common v0.11.0
+   Compiling tantivy-tokenizer-api v0.7.0
+   Compiling sketches-ddsketch v0.4.1
+   Compiling tantivy-stacker v0.7.0
+   Compiling tantivy-query-grammar v0.26.0
+   Compiling tantivy-bitpacker v0.10.0
+   Compiling rust-stemmers v1.2.0
+   Compiling bon v3.10.2
+   Compiling zstd v0.13.3
+   Compiling tantivy-sstable v0.7.0
+   Compiling tantivy-columnar v0.7.0
+   Compiling tantivy v0.26.2
+   Compiling index-builder v0.1.0 (<repo>/tools/index-builder)
+    Finished `release` profile [optimized] target(s) in 27.27s
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 5 (Rule: index_builder)
+6 of 11 steps (55%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:04 2026]
+localrule index:
+    input: <openalex-root>/works-v6, results/corpus_hash.txt, <repo>/tools/index-builder/target/release/index-builder, <repo>/tools/index-builder/Cargo.toml
+    output: results/index
+    jobid: 2
+    benchmark: results/benchmarks/index.tsv
+    reason: Missing output files: results/index; Input files updated by another job: <repo>/tools/index-builder/target/release/index-builder, results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+index: builder tantivy-0.26.2+builder-1, corpus 90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b
+index: hit
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 2 (Rule: index)
+7 of 11 steps (64%) done
+Select jobs to execute...
+Execute 4 jobs...
+
+[Wed Nov 18 17:54:04 2026]
+localrule resolve_ids:
+    input: <work>/dev207.yaml, results/prep/2018/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2018/dev207/resolved.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/resolve_ids/2018/dev207.tsv
+    reason: Input files updated by another job: results/prep/2018/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    wildcards: year=2018, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:04 2026]
+localrule resolve_ids:
+    input: <work>/dev207.yaml, results/prep/2012/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2012/dev207/resolved.jsonl
+    jobid: 7
+    benchmark: results/benchmarks/resolve_ids/2012/dev207.tsv
+    reason: Input files updated by another job: results/index, results/prep/2012/dev207/entries.jsonl, results/corpus_hash.txt
+    wildcards: year=2012, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:04 2026]
+localrule resolve_ids:
+    input: <work>/dev207.yaml, results/prep/2005/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2005/dev207/resolved.jsonl
+    jobid: 9
+    benchmark: results/benchmarks/resolve_ids/2005/dev207.tsv
+    reason: Input files updated by another job: results/prep/2005/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    wildcards: year=2005, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:04 2026]
+localrule resolve_ids:
+    input: <work>/dev207.yaml, results/prep/2022/dev207/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2022/dev207/resolved.jsonl
+    jobid: 0
+    benchmark: results/benchmarks/resolve_ids/2022/dev207.tsv
+    reason: Input files updated by another job: results/index, results/corpus_hash.txt, results/prep/2022/dev207/entries.jsonl
+    wildcards: year=2022, chunk=dev207
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 9 (Rule: resolve_ids)
+8 of 11 steps (73%) done
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 7 (Rule: resolve_ids)
+9 of 11 steps (82%) done
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 10 (Rule: resolve_ids)
+10 of 11 steps (91%) done
+[Wed Nov 18 17:54:04 2026]
+Finished jobid: 0 (Rule: resolve_ids)
+11 of 11 steps (100%) done
+Complete log(s): <work>/dev207/.snakemake/log/2026-11-18T175326.187174.snakemake.log
+Elapsed time: 0:00:38.741221

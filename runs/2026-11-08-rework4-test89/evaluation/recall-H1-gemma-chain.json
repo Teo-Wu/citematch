@@ -1,0 +1,624 @@
+{
+  "n_entries": 89,
+  "n_without_candidates": 10,
+  "recall": {
+    "1": {
+      "version_aware": {
+        "value": 0.8426966292134831,
+        "low": 0.7531121499312459,
+        "high": 0.9039219033337944
+      },
+      "strict": {
+        "value": 0.7752808988764045,
+        "low": 0.6782264081966249,
+        "high": 0.8495550444261124
+      }
+    },
+    "5": {
+      "version_aware": {
+        "value": 0.8651685393258427,
+        "low": 0.7789609654865195,
+        "high": 0.921157287992622
+      },
+      "strict": {
+        "value": 0.8314606741573034,
+        "low": 0.7403744938895832,
+        "high": 0.8951174592684067
+      }
+    },
+    "10": {
+      "version_aware": {
+        "value": 0.8651685393258427,
+        "low": 0.7789609654865195,
+        "high": 0.921157287992622
+      },
+      "strict": {
+        "value": 0.8314606741573034,
+        "low": 0.7403744938895832,
+        "high": 0.8951174592684067
+      }
+    },
+    "20": {
+      "version_aware": {
+        "value": 0.8651685393258427,
+        "low": 0.7789609654865195,
+        "high": 0.921157287992622
+      },
+      "strict": {
+        "value": 0.8314606741573034,
+        "low": 0.7403744938895832,
+        "high": 0.8951174592684067
+      }
+    },
+    "50": {
+      "version_aware": {
+        "value": 0.8651685393258427,
+        "low": 0.7789609654865195,
+        "high": 0.921157287992622
+      },
+      "strict": {
+        "value": 0.8314606741573034,
+        "low": 0.7403744938895832,
+        "high": 0.8951174592684067
+      }
+    },
+    "all": {
+      "version_aware": {
+        "value": 0.8651685393258427,
+        "low": 0.7789609654865195,
+        "high": 0.921157287992622
+      },
+      "strict": {
+        "value": 0.8314606741573034,
+        "low": 0.7403744938895832,
+        "high": 0.8951174592684067
+      }
+    }
+  },
+  "decision": {
+    "gold_retrieved": 77,
+    "correct_given_retrieved": 75,
+    "correct_without_retrieved": 0,
+    "accuracy_given_retrieved": {
+      "value": 0.974025974025974,
+      "low": 0.9101541722024686,
+      "high": 0.9928478401921068
+    }
+  },
+  "ranks": [
+    {
+      "entry_id": "quant-ph/0502106#b7653ccf221133ab77d48216dc25e1c14eb0d3e2",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "quant-ph/0502106#93ca47e3ad5e23d7a9c4479671eb7ce29a56f2c2",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "math/0502253#fc2613e14231e609c9087dab834e2e54b051a6d9",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "quant-ph/0503226#e1d3a89fee5ea5f6ede1117114449df0846a108e",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "quant-ph/0504198#11381a1dc17d18f50ea2a930e452374f4343fd51",
+      "n_candidates": 2,
+      "rank_strict": 2,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "quant-ph/0506201#20041dbbefb3eeed8345451ace3a551ca2c85dc8",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "quant-ph/0506147#2880f425fbddb931dd98d80992ea1fa34a7c91ed",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "quant-ph/0506133#11bba5f6e8fb3b4974cbbc4741abd66b917a7a2a",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "quant-ph/0507145#f0c84c00b72895f5f115bbedf8a313f77478b146",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "quant-ph/0508218#4a4b82e52834863ad87d8c72342c1772b43dcdc9",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "quant-ph/0510194#f92ca689522d092c14c39058dbcb8c10f4490feb",
+      "n_candidates": 1,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1201.2232#7a8844533e6aac1bf4035b94f433b3be9f1cb2f9",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1202.1568#ec781cc88634e718b37722cfcd0b669d1006a81f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1203.3775#c71a0ef0b1b6ddbd0f6ab32a4f6d4291a12714fb",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1203.6595#5efd6320ea3fc0b5f176b5b2023e1ce9e6556585",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1204.5299#c092a1c4790a45197e0dd066bdbe4e8238f65ab1",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1204.5611#d3db225c83b0c0a1db4c3618a496cf368e6a563c",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1204.6220#738d1f95e58c49f1c84ec7297306eb759d0a5ab8",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1205.3892#d2ada057d8e22a083d21ab71a498cefa59b3404d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1205.4147#f3f2963730eeb81636be9a58cdf95654d96f758c",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1206.5516#dca68377ffe4cb5a6f87a1d0acb812ed27793869",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1207.1713#08ee38337ac47cac7b46dde69497d17f43a4f0ec",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1208.1229#be7e8acd4b912e1f15003baa20b899ac8d58151a",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1208.1727#9018721606e9731c1d743d7b7b51cdf85b9a2ac4",
+      "n_candidates": 52,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1210.1055#e31e560203db8425b9118b63cec2a1508d42e53a",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1210.3570#4fd9e32bf7e3e4ddaed4cbc8a60a4e12d862ca12",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1210.8436#a4a8c8d0d2afb51e442f888d928c294696d2c978",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1211.3570#a4f9225030ef56b32929980828aa16c107240cf5",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1211.3941#1ff54ec1f02ded23000e776f5e7a6c09c59f4b9f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1211.3941#51ff6252ed27a36b75015709b08557b2aac1922f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1212.0135#f2129e628556c7703846a9868b54382ee554d682",
+      "n_candidates": 67,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1801.03542#ebaac65750eb88f2cfc1b354e59cbcdc049ba050",
+      "n_candidates": 3,
+      "rank_strict": 3,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1801.10142#6d21fdf110176fbc3e7ca88ceeef5688fb31e10b",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1802.00281#041e4f1791e916a85ae1d976389f81ab283b5d03",
+      "n_candidates": 50,
+      "rank_strict": 2,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1802.00736#084bccf1877b360941bcfd17ca1bee20fb6ebec8",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1803.06643#b1e0ff5c74c0f3d7c4a05dfbb141582fa983f821",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1803.07405#57c8f61d226b79b9a02f9099c91fc5f5e8bd6617",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1803.07829#d438ac6a6d2d2c215bb5ae8627a9ea32051dac30",
+      "n_candidates": 1,
+      "rank_strict": null,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1804.02042#39462ec3e335a1a7cc662f206f67904e1c84af18",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1804.11326#6f8e2c6d5bcc107a4e35f386adcbde9bbd37b8c5",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1805.06768#1e23f6ecd06275ce080011e9a2d54487a4ad8570",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1805.08241#bd3e24da4008cfdf406a78eaee648daf90343bf6",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1805.12518#ad0c19bac5df980feb8418259f442acaf7830b9f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1806.04345#22e1c26a666bb7cca706f37d7fb2359656b3588f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1806.04937#a2fc545a993ba052185d489fa505c84953bb4c93",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1807.02158#fa50c9db846625fd96505ca3c335a1a0f2d36830",
+      "n_candidates": 2,
+      "rank_strict": 2,
+      "rank_version": 2
+    },
+    {
+      "entry_id": "1807.04530#58746f8e9fe4dd58c7d363ac4d7554b50d7f81ca",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1807.09087#f6a823158901ef9a5d4ef52a00d10a43f603d7e5",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1807.11939#a07affdd6a89732ef29a80085342bc38bd8dd793",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1808.08583#37cf7696a245892e0fa440b0ed4bb15a48678b3d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1809.02790#ee95e0ec76d0ffa0f396a9e31c61f779b19482e5",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1809.08267#b33e4773ba9af2c3d0fb021a8d2c63935ae7bfde",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1810.02245#944927531a06dce4570b03d3ef5db7649aa288fd",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1811.01072#b50b4994cce403567dba79ab275b1cd4900d814b",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1811.03629#34589bb032b012f0f552ab57876ef9a7e8aa8593",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "1811.07683#60328ac73120a0b37eaba1641d13ee1b1fe92f38",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1812.01704#79e216bc1f4ffd261aaa3284d702fc8b5aa43f40",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1812.07108#a00bc769aa81065c93edd651e0857453308353b7",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "1812.07454#39b15309d4f603e3686c8f7a48c255aaef50b716",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2202.01114#cfab04725f43c9a61a26e96086040b3c9db7ec9f",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2202.03368#362c6e59a02c03725c1d90ed3ceff21f3e179df7",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2202.06397#eb4132a8f642922b451ccf72856380cfccea19a7",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2202.06991#25d709ed881e838bb5733eb226fb30bfa04086ca",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2202.12569#fd2b362cbd8fa7810a6d0ef4c370ffa6ea3ec399",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2203.11460#5e8319cdc1f505f5130e6c75e726c67657a2cc0d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2203.16068#b381cf0f4d1a62e1f6d396497933309c9f2980a5",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2204.02613#782e5fe8353c4de5a92cb4c3b6cce9aca3242a61",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2204.09849#21913e83566dde05fbf382c12fbd53d70b34d89b",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2204.12111#2f028acb2dd0ed43c44798a0f913a4efba6ef849",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2204.13021#4997fb6e281b6218b51cdc2febc649b17b2f2f76",
+      "n_candidates": 1,
+      "rank_strict": null,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2205.02550#3c2acf37e13a33b5bfaf77999c0dedb434f1c364",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2205.03910#89ada1870e468577fff0877ed99a59466d24082c",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2205.12110#764cbfd17c65cf03392423f3c866f71a7465b43d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2206.04960#fd5c6a5538cfeac7764f47236dcf3f25ec72c2f3",
+      "n_candidates": 2,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2208.04568#91eab5173960eb216d9736543f8da3e62dee497a",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2208.04519#58c33cda2949d7325ff662cef8e17ed73900e0da",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2208.04519#9f3f61ac78ea1c3ee7c9da854049754e2c64b2be",
+      "n_candidates": 1,
+      "rank_strict": null,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2209.05444#09e3a267448744f2c0b6630f7446b8ef5e62a807",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2209.11322#36db7c8fe74d2024814400b3b15cb3e237362378",
+      "n_candidates": 50,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2209.12733#aa0e138876daf7c8c29a6f9f40da14f1e41a0290",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2211.04317#5c2018ee1bd70cda13209f8a746be104f7fb97b3",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2211.05328#ff4e3bb75185b20783e448eca7749b3a388ff62d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2211.08737#a96d634cb4480622b49f65f9b120a31bf0492f9e",
+      "n_candidates": 0,
+      "rank_strict": null,
+      "rank_version": null
+    },
+    {
+      "entry_id": "2211.08970#6d68367c059d27e52c6f57c18b9154befd8c22ac",
+      "n_candidates": 3,
+      "rank_strict": 2,
+      "rank_version": 2
+    },
+    {
+      "entry_id": "2212.01476#ffa325b62972c25697981eb9516bb8e4608853fb",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2212.05389#212d047e65e120f12f03a609726774b52ad84102",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2212.06933#f7977cc8def9cdd977cc4713afdbaaf12ccd7083",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2212.09639#8f8fd637f2ced4205cc72fc53fdcc6922ce3571d",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    },
+    {
+      "entry_id": "2212.10190#37d0240481c0b487bda8b05839897269bd3d7b86",
+      "n_candidates": 1,
+      "rank_strict": 1,
+      "rank_version": 1
+    }
+  ]
+}

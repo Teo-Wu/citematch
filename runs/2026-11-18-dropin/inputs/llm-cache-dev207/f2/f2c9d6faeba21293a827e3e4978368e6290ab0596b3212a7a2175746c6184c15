@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"A c-lstm neural network for text classification\",\n  \"authors\": [\n    \"Chunting Zhou\",\n    \"Chonglin Sun\",\n    \"Zhiyuan Liu\",\n    \"Francis Lau\"\n  ],\n  \"venue\": \"ArXiv preprint, abs/1511.08630\",\n  \"year\": 2015\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.31.0-f0427dc5"}

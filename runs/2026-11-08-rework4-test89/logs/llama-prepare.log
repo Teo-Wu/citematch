@@ -1,0 +1,174 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-08 16:56:40
+  Workflow ID: 15b3af0d-61f2-4c79-9887-06e4a514f4d7
+  Platform: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 15 results/index results/prep/2005/test89/entries.jsonl results/resolve_ids/2005/test89/resolved.jsonl results/prep/2012/test89/entries.jsonl results/resolve_ids/2012/test89/resolved.jsonl results/prep/2018/test89/entries.jsonl results/resolve_ids/2018/test89/resolved.jsonl results/prep/2022/test89/entries.jsonl results/resolve_ids/2022/test89/resolved.jsonl -d <openalex-root>/run-rw4test-v88Ljw/llama --configfile runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <openalex-root>/run-rw4test-v88Ljw/llama
+  Config file(s): [PosixPath('<repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml')]
+  Config MD5: 05e2a666e90e17bdd7cb835dd14029ec
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+corpus_hash        1
+prep               4
+index              1
+resolve_ids        4
+total             10
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:40 2026]
+localrule corpus_hash:
+    input: <openalex-root>/works-v6
+    output: results/corpus_hash.txt
+    jobid: 4
+    benchmark: results/benchmarks/corpus_hash.tsv
+    reason: Missing output files: results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 4 (Rule: corpus_hash)
+1 of 10 steps (10%) done
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:51 2026]
+localrule index:
+    input: <openalex-root>/works-v6, results/corpus_hash.txt, <repo>/tools/index-builder/target/release/index-builder, <repo>/tools/index-builder/Cargo.toml
+    output: results/index
+    jobid: 2
+    benchmark: results/benchmarks/index.tsv
+    reason: Missing output files: results/index; Input files updated by another job: results/corpus_hash.txt
+    threads: 15
+    resources: tmpdir=/tmp
+index: builder tantivy-0.26.2+builder-1, corpus 90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b
+index: hit
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 2 (Rule: index)
+2 of 10 steps (20%) done
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sun Nov  8 16:56:51 2026]
+localrule prep:
+    input: <repo>/data/test89/in/2012/test89.jsonl
+    output: results/prep/2012/test89/entries.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/prep/2012/test89.tsv
+    reason: Missing output files: results/prep/2012/test89/entries.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+localrule prep:
+    input: <repo>/data/test89/in/2022/test89.jsonl
+    output: results/prep/2022/test89/entries.jsonl
+    jobid: 8
+    benchmark: results/benchmarks/prep/2022/test89.tsv
+    reason: Missing output files: results/prep/2022/test89/entries.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+localrule prep:
+    input: <repo>/data/test89/in/2018/test89.jsonl
+    output: results/prep/2018/test89/entries.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/prep/2018/test89.tsv
+    reason: Missing output files: results/prep/2018/test89/entries.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+localrule prep:
+    input: <repo>/data/test89/in/2005/test89.jsonl
+    output: results/prep/2005/test89/entries.jsonl
+    jobid: 7
+    benchmark: results/benchmarks/prep/2005/test89.tsv
+    reason: Missing output files: results/prep/2005/test89/entries.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 1 (Rule: prep)
+3 of 10 steps (30%) done
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 8 (Rule: prep)
+4 of 10 steps (40%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sun Nov  8 16:56:51 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2012/test89/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2012/test89/resolved.jsonl
+    jobid: 0
+    benchmark: results/benchmarks/resolve_ids/2012/test89.tsv
+    reason: Input files updated by another job: results/corpus_hash.txt, results/index, results/prep/2012/test89/entries.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2022/test89/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2022/test89/resolved.jsonl
+    jobid: 9
+    benchmark: results/benchmarks/resolve_ids/2022/test89.tsv
+    reason: Input files updated by another job: results/prep/2022/test89/entries.jsonl, results/corpus_hash.txt, results/index
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 10 (Rule: prep)
+5 of 10 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:51 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2018/test89/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2018/test89/resolved.jsonl
+    jobid: 11
+    benchmark: results/benchmarks/resolve_ids/2018/test89.tsv
+    reason: Input files updated by another job: results/index, results/corpus_hash.txt, results/prep/2018/test89/entries.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 7 (Rule: prep)
+6 of 10 steps (60%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sun Nov  8 16:56:51 2026]
+localrule resolve_ids:
+    input: <repo>/runs/2026-11-08-rework4-test89/config/llama-chain_exact_title+title_bm25+biblio.yaml, results/prep/2005/test89/entries.jsonl, results/index, results/corpus_hash.txt
+    output: results/resolve_ids/2005/test89/resolved.jsonl
+    jobid: 6
+    benchmark: results/benchmarks/resolve_ids/2005/test89.tsv
+    reason: Input files updated by another job: results/prep/2005/test89/entries.jsonl, results/corpus_hash.txt, results/index
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 0 (Rule: resolve_ids)
+7 of 10 steps (70%) done
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 9 (Rule: resolve_ids)
+8 of 10 steps (80%) done
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 11 (Rule: resolve_ids)
+9 of 10 steps (90%) done
+[Sun Nov  8 16:56:51 2026]
+Finished jobid: 6 (Rule: resolve_ids)
+10 of 10 steps (100%) done
+Complete log(s): <openalex-root>/run-rw4test-v88Ljw/llama/.snakemake/log/2026-11-08T165640.504991.snakemake.log
+Elapsed time: 0:00:10.841158

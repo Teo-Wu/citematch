@@ -1,0 +1,18 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">How to evaluate word embeddings? on importance of data efficiency and simple supervised tasks</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jastrzebski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Leśniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Czarnecki</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

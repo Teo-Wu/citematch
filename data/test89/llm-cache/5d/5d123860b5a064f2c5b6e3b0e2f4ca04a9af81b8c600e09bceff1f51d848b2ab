@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"A joint many-task model: Growing a neural network for multiple NLP tasks\",\n  \"authors\": [\n    \"K. Hashimoto\",\n    \"C. Xiong\",\n    \"Y. Tsuruoka\",\n    \"R. Socher\"\n  ],\n  \"venue\": \"CoRR\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-a2f15034"}

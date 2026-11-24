@@ -1,0 +1,21 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Select-additive learning: Improving generalization in multimodal sentiment analysis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Meghawat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L.-P</forename><surname>Morency</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Xing</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

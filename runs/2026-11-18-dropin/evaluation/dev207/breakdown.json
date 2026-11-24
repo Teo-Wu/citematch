@@ -1,0 +1,99 @@
+{
+  "n": 207,
+  "dropin_by_step": {
+    "resolve_ids": {
+      "correct": 174,
+      "wrong": 1,
+      "unlinked": 0
+    },
+    "exact_title": {
+      "correct": 23,
+      "wrong": 2,
+      "unlinked": 0
+    },
+    "title_bm25": {
+      "correct": 1,
+      "wrong": 0,
+      "unlinked": 0
+    },
+    "biblio": {
+      "correct": 2,
+      "wrong": 0,
+      "unlinked": 0
+    },
+    "undecided": {
+      "correct": 0,
+      "wrong": 0,
+      "unlinked": 4
+    },
+    "total": {
+      "correct": 200,
+      "wrong": 3,
+      "unlinked": 4
+    }
+  },
+  "masked_by_step": {
+    "resolve_ids": {
+      "correct": 0,
+      "wrong": 0,
+      "unlinked": 0
+    },
+    "exact_title": {
+      "correct": 145,
+      "wrong": 7,
+      "unlinked": 0
+    },
+    "title_bm25": {
+      "correct": 13,
+      "wrong": 1,
+      "unlinked": 0
+    },
+    "biblio": {
+      "correct": 6,
+      "wrong": 3,
+      "unlinked": 0
+    },
+    "undecided": {
+      "correct": 0,
+      "wrong": 0,
+      "unlinked": 32
+    },
+    "total": {
+      "correct": 164,
+      "wrong": 11,
+      "unlinked": 32
+    }
+  },
+  "paired_all": {
+    "both_correct": 163,
+    "only_dropin": 37,
+    "only_masked": 1,
+    "neither": 6
+  },
+  "not_resolve_ids": {
+    "n": 32,
+    "paired": {
+      "both_correct": 26,
+      "only_dropin": 0,
+      "only_masked": 0,
+      "neither": 6
+    },
+    "dropin_outcome_by_masked_outcome": {
+      "correct": {
+        "correct": 26,
+        "wrong": 0,
+        "unlinked": 0
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 2,
+        "unlinked": 0
+      },
+      "unlinked": {
+        "correct": 0,
+        "wrong": 0,
+        "unlinked": 4
+      }
+    }
+  }
+}

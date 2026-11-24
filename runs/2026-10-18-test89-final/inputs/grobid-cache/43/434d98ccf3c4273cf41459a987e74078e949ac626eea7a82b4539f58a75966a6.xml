@@ -1,0 +1,16 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Fundamentals of Quantum Information Theory</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Keyl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rep</title>
+		<imprint>
+			<biblScope unit="volume">369</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>

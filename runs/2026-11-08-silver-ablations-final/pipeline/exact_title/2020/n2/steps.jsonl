@@ -1,0 +1,24 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.09150190600121277, "entries_in": 23, "ok": 14, "no_match": 9, "error": 0}
+{"kind": "entry", "entry_id": "2001.04972#52f07ff72e9a29d893678bf5377e30d90ec48e6c", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2002.11314#f361c5a7fa3ac50e48c0e004eefe6b5b7a0dc1f0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2002.12885#2813316b656534d9b2a5628e84d1fc8100ffb71d", "decided_by": null}
+{"kind": "entry", "entry_id": "2003.03436#5bb6044c5ec9cbc0388884d438b42661808261ac", "decided_by": null}
+{"kind": "entry", "entry_id": "2003.03732#321dea282836e5d23824f6f8be5b0284513be06f", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2003.05131#f9f71c8f8cf661a28b9e196a52802bc31f715d96", "decided_by": null}
+{"kind": "entry", "entry_id": "2003.06408#36578bb135be7fe04ff26d3b5bfc119afcc7be39", "decided_by": null}
+{"kind": "entry", "entry_id": "2003.12194#a0b5f37f05c7861f8e0e3a57379b744265826d8e", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2003.13034#b48f008e03fc68fa707ec9b0197a8ec8d28f00a8", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2004.13112#636c78ef7cdc2fb490eb81a4ce270d0f974af227", "decided_by": null}
+{"kind": "entry", "entry_id": "2006.04717#49f8b0b2590c7fe4639b9c34d0db5b6760bd8e43", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2006.04717#e121137ee43d7c328d19a77eea09f140e7a97496", "decided_by": null}
+{"kind": "entry", "entry_id": "2006.05867#deb4b9b8d995b403af8f86ca3bc3064bb0f1570e", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2007.00452#b669bff77fc128c1241269656640f82a6efdf0fd", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2007.04613#ce22f84ff5e3b7b68044baf90eb580cd30c14ae1", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2008.07332#81374ed13d191e2e137b5569c9b89f73d2bf20c9", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2008.13051#c126bfa5e8187617f9b12b9df3029b1311e821e7", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2010.09606#8e6079c0e9691ae6ba3b5fd00b943fd710c90bdf", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2010.13158#d6463438120ae8610957ed0ba82309cb4b9cb0b2", "decided_by": null}
+{"kind": "entry", "entry_id": "2011.09942#65708500275fa60318e6317bb64bda264917f946", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2011.14312#1339fc112054a392ffe1b8f9528ff3c9e5ae771e", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2012.08504#5b86d4378f686b1b892344ea1c2508292d29d9c8", "decided_by": null}
+{"kind": "entry", "entry_id": "2012.08504#d07a8ffde4616d2b4bd84a315fa6a1f5a8e07a58", "decided_by": null}

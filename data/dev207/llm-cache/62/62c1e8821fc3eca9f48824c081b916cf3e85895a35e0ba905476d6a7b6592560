@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Incorporating BERT into Neural Machine Translation\", \"authors\": [\"Jinhua Zhu\", \"Yingce Xia\", \"Lijun Wu\", \"Di He\", \"Tao Qin\", \"Wengang Zhou\", \"Houqiang Li\", \"Tie-Yan Liu\"], \"venue\": \"arXiv preprint\", \"year\": 2020}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

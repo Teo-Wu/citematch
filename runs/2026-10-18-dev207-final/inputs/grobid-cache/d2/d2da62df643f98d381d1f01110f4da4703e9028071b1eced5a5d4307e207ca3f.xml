@@ -1,0 +1,24 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Dilip</forename><surname>Arumugam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Siddharth</forename><surname>Karamcheti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nakul</forename><surname>Gopalan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lawson Ls</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Stefanie</forename><surname>Tellex</surname></persName>
+		</author>
+		<title level="m">Accurately and efficiently interpreting human-robot instructions of varying granularities</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

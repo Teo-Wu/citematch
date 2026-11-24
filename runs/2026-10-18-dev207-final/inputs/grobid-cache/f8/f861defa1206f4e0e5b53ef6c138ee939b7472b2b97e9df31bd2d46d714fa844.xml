@@ -1,0 +1,23 @@
+<biblStruct >
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Kacprowicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Demkowicz-Dobrzanski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wasilewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Banaszek</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Walmsley</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>

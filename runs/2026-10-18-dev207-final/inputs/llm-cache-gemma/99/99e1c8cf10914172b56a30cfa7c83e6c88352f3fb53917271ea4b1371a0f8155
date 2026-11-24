@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"A model-driven parser generator, from abstract syntax trees to abstract syntax graphs\",\n  \"authors\": [\n    \"Luis Quesada\",\n    \"Fernando Berzal\",\n    \"Juan-Carlos Cubero\"\n  ],\n  \"venue\": \"ArXiv e-prints\",\n  \"year\": 2012\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

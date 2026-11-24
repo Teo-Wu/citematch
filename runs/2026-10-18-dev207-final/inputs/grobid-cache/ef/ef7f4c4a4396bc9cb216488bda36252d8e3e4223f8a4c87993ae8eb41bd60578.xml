@@ -1,0 +1,20 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Noisy channel coding via privacy amplification and information reconciliation</title>
+		<author>
+			<persName><forename type="first">Joseph</forename><forename type="middle">M</forename><surname>Renes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Renato</forename><surname>Renner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Transactions on Information Theory</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="7377" to="7385" />
+			<date type="published" when="2011-11">November 2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>

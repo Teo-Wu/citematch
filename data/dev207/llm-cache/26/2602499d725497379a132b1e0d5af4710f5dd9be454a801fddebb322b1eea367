@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"One billion word benchmark for measuring progress in statistical language modeling\", \"authors\": [\"C. Chelba\", \"T. Mikolov\", \"M. Schuster\", \"Q. Ge\", \"T. Brants\", \"P. Koehn\", \"T. Robinson\"], \"venue\": \"arXiv preprint\", \"year\": 2013}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

@@ -1,0 +1,38 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.07345691899536178, "entries_in": 35, "ok": 17, "no_match": 18, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 16.156969920994015, "entries_in": 18, "ok": 3, "no_match": 15, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 1.2524341859971173, "entries_in": 15, "ok": 1, "no_match": 14, "error": 0}
+{"kind": "entry", "entry_id": "2401.00333#b23fa6e71d11549d57472990e2f994975948c272", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2401.05162#15fae3574aaebf5dcae666d2c716cdf9612a20f3", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "2401.05162#760a35ef2526d378157e4ab1a0dc2ade6ced9e66", "decided_by": null}
+{"kind": "entry", "entry_id": "2401.11506#0d75fa6ae43fb5f4ee4d190167f4485057cc5b40", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2401.12340#1628d800980985736b21ed46f766496a7e571e1c", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2402.13992#589a45e1ef98b33c654aaf1d878e5f6862114bae", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2403.10128#a1fde43ef077a6b00bc0001e1ac1d55747230eff", "decided_by": null}
+{"kind": "entry", "entry_id": "2403.10128#f5b546bfe994ffc9506776984aa99b3c7593b7a1", "decided_by": null}
+{"kind": "entry", "entry_id": "2403.10695#c00b96143e5291b3f960497478c5cff117aaee27", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2403.16234#c62274751aa913c15edcbb0be7a343d86440b342", "decided_by": null}
+{"kind": "entry", "entry_id": "2403.16234#fb12460f85a2e84b3e74786507a8f2f2009fb6d4", "decided_by": null}
+{"kind": "entry", "entry_id": "2404.01700#d96f9ca4333063d92b2d666dab412a1808acb301", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2404.04600#e89f5a2a49a62015d08444ab0fb510fd3024ae96", "decided_by": null}
+{"kind": "entry", "entry_id": "2404.09646#0ed4bf7605cee29c181c268d07934bef4964b067", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2404.16406#3274c9fc2b752751b34526c57fab054c27d8fea0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2405.04339#243d8820c0cec9318bddca10559a708b849acc95", "decided_by": null}
+{"kind": "entry", "entry_id": "2405.14221#200cc8b0c74e146dd418036612bbecf538830719", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2405.14221#cc30f4437d134b77f04017115d1a336486bb33a2", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2406.01806#059c8c6039301a47f17724dd1487715217111941", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2406.12626#ed227625ad5d0495288e0fed86a384a4f998c780", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2407.10964#0b53db034002843f7cf870b321c346487137133b", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2407.15500#fd38277dfcbc32f9b73dae1f19e206c93b4d8ceb", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2407.17853#bfef1c4eb1ac9991d3ec6e5615d624010a54d88c", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2408.05975#1b9de1d70e5735fc009fd605090d23a0d39e7a04", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2408.05975#2f2e9841544b008ecacbfef0af906501e2005f7f", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2408.08928#d5b14ed59a96f2b136e62e38e1b1bc967270896f", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "2409.09551#9c8210af97401f022d86fabf37d3ef3050759646", "decided_by": null}
+{"kind": "entry", "entry_id": "2409.17561#66837bd45c6f4be31e01fc97e1611f910cf76354", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2412.05923#828ed5de29c2bca556b0bbed3b03c2a86d0066cd", "decided_by": null}
+{"kind": "entry", "entry_id": "2412.05923#b6f0d552df73222920c6209cf4df754a7dd84749", "decided_by": null}
+{"kind": "entry", "entry_id": "2412.05923#ca5ca894215ce30339316d22f0d9237f666fbdb2", "decided_by": null}
+{"kind": "entry", "entry_id": "2412.11194#15d5f1701d72c41cc80a1ead29f874cbfcdfbfcd", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "2412.14262#1ef96aa0349a4c18388c048661311301885f4a00", "decided_by": null}
+{"kind": "entry", "entry_id": "2412.14262#c5b88c1e3ee227e6d69e11d3959df9b4d6289a6d", "decided_by": null}
+{"kind": "entry", "entry_id": "2412.14262#f2fff53186e9afe0b5120fb3e716cc6835f7ef1d", "decided_by": null}

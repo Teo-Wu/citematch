@@ -1,0 +1,20 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">A novel metric for evaluating semantics preservation</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">CoRR</title>
+		<imprint>
+			<biblScope unit="volume">2021</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>

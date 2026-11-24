@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"A joint many-task model: Growing a neural network for multiple NLP tasks\", \"authors\": [\"K. Hashimoto\", \"C. Xiong\", \"Y. Tsuruoka\", \"R. Socher\"], \"venue\": \"CoRR\", \"year\": 2016}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

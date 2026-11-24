@@ -1,0 +1,29 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">MultiWOZ 2.1: Multi-domain dialogue state corrections and state tracking baselines</title>
+		<author>
+			<persName><forename type="first">Mihail</forename><surname>Eric</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rahul</forename><surname>Goel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Shachi</forename><surname>Paul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Abhishek</forename><surname>Sethi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sanchit</forename><surname>Agarwal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Shuyang</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dilek</forename><surname>Hakkani-Tür</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>

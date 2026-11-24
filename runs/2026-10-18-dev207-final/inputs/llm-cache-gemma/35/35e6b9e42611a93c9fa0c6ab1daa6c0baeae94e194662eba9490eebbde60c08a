@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Efficient estimation of word representations in vector space\",\n  \"authors\": [\n    \"Mikolov, T.\",\n    \"Chen, K.\",\n    \"Corrado, G.\",\n    \"Dean, J.\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2013\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

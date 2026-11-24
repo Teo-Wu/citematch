@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Microsoft COCO captions: Data collection and evaluation server\", \"authors\": [\"X. Chen\", \"H. Fang\", \"T.-Y. Lin\", \"R. Vedantam\", \"S. Gupta\", \"P. Dollár\", \"L. Zitnick\"], \"venue\": \"CoRR\", \"year\": 2015}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

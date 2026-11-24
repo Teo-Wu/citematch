@@ -1,0 +1,23 @@
+<biblStruct >
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><surname>Greb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kebekus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kovács</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Peternell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Differential forms on log canonical spaces</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>

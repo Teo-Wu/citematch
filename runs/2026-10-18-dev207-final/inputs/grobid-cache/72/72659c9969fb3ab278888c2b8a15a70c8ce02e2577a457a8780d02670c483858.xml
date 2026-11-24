@@ -1,0 +1,26 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Deformation theory from the point of view of fibered categories. The Handbook of Moduli</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Talpo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vistoli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Lect. in Math</title>
+		<editor>
+			<persName><forename type="first">G</forename><surname>Farkas</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">I</forename><surname>Morrison</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">III</biblScope>
+			<biblScope unit="page" from="281" to="397" />
+			<date type="published" when="2013">2013</date>
+			<publisher>Int. Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>

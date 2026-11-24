@@ -1,0 +1,15 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kresch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Yu</forename><surname>Tschinkel</surname></persName>
+		</author>
+		<title level="m">Equivariant Burnside groups and representation theory</title>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">preprint</note>
+</biblStruct>

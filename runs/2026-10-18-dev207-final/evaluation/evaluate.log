@@ -1,0 +1,169 @@
+from the index: 303 subset works replaced, 314 dropped
+subset 14450, candidates outside the subset 8619, other referenced works outside the subset 107, added 8620, not in the index 106
+not in the index: W2135987303
+not in the index: W2951091838
+not in the index: W4293431713
+not in the index: W2951714314
+not in the index: W2964308564
+not in the index: W2962875960
+not in the index: W3214762126
+not in the index: W2168216178
+not in the index: W3105487184
+not in the index: W1657054845
+not in the index: W2962772042
+not in the index: W2962735580
+not in the index: W2962838937
+not in the index: W4287273005
+not in the index: W3197998863
+not in the index: W4221142594
+not in the index: W3121608281
+not in the index: W3003787035
+not in the index: W6966782503
+not in the index: W6910619024
+not in the index: W6929492795
+not in the index: W6966900522
+not in the index: W6948154987
+not in the index: W6910804841
+not in the index: W6891851967
+not in the index: W6910884282
+not in the index: W2019528784
+not in the index: W6891907256
+not in the index: W6891902974
+not in the index: W6891905181
+not in the index: W6948265297
+not in the index: W6891872383
+not in the index: W6967130058
+not in the index: W6929660746
+not in the index: W2952495789
+not in the index: W2950181908
+not in the index: W6966969887
+not in the index: W6910670146
+not in the index: W6947704269
+not in the index: W6891679039
+not in the index: W2952115932
+not in the index: W6891950266
+not in the index: W6929172801
+not in the index: W6910417828
+not in the index: W4299300708
+not in the index: W6948123301
+not in the index: W6947876525
+not in the index: W6891845159
+not in the index: W6910363668
+not in the index: W6891834707
+not in the index: W1653745202
+not in the index: W6891938198
+not in the index: W6966731802
+not in the index: W6910362950
+not in the index: W6929278893
+not in the index: W4298418256
+not in the index: W6891996226
+not in the index: W4302341133
+not in the index: W4299124523
+not in the index: W6929413633
+not in the index: W6947716233
+not in the index: W6929213282
+not in the index: W2302004947
+not in the index: W3121506348
+not in the index: W2951745349
+not in the index: W6929207723
+not in the index: W2304113845
+not in the index: W6891793840
+not in the index: W6910501854
+not in the index: W6929427864
+not in the index: W6891750267
+not in the index: W6929285196
+not in the index: W4293763776
+not in the index: W2950326132
+not in the index: W2244912956
+not in the index: W6929813084
+not in the index: W2806098878
+not in the index: W2949604985
+not in the index: W6967140085
+not in the index: W2606845575
+not in the index: W6910495482
+not in the index: W6948107799
+not in the index: W2758471268
+not in the index: W4378077874
+not in the index: W4320869462
+not in the index: W4286909464
+not in the index: W4287634482
+not in the index: W6966808017
+not in the index: W2949131171
+not in the index: W6891719716
+not in the index: W6929435281
+not in the index: W4286901992
+not in the index: W6929207872
+not in the index: W6948311122
+not in the index: W4226165133
+not in the index: W4221150345
+not in the index: W4298157264
+not in the index: W6929713507
+not in the index: W6929629490
+not in the index: W4224920855
+not in the index: W4302305776
+not in the index: W4287668998
+not in the index: W4302012806
+not in the index: W4223635333
+not in the index: W4280540152
+not in the index: W2948384082
+buckets: 22888
+merged groups: 264
+largest group: 4
+merges via DOI: 29
+merges via arXiv: 248
+blocked links: 1
+  blocked arxiv 2009.05542: W3026598168 + W4287668998 (different_work: W3026598168 / W4287668998)
+entries 207, without candidates 55
+recall@1: version_aware 145 (70.0%)  strict 133 (64.3%)
+recall@5: version_aware 145 (70.0%)  strict 145 (70.0%)
+recall@10: version_aware 145 (70.0%)  strict 145 (70.0%)
+recall@20: version_aware 145 (70.0%)  strict 145 (70.0%)
+recall@50: version_aware 145 (70.0%)  strict 145 (70.0%)
+recall@all: version_aware 145 (70.0%)  strict 145 (70.0%)
+gold retrieved 145, correct among them 145, correct without it 0
+entries 207, without candidates 41
+recall@1: version_aware 158 (76.3%)  strict 144 (69.6%)
+recall@5: version_aware 161 (77.8%)  strict 161 (77.8%)
+recall@10: version_aware 161 (77.8%)  strict 161 (77.8%)
+recall@20: version_aware 162 (78.3%)  strict 161 (77.8%)
+recall@50: version_aware 163 (78.7%)  strict 163 (78.7%)
+recall@all: version_aware 163 (78.7%)  strict 163 (78.7%)
+gold retrieved 163, correct among them 158, correct without it 0
+entries 207, without candidates 179
+recall@1: version_aware 25 (12.1%)  strict 24 (11.6%)
+recall@5: version_aware 25 (12.1%)  strict 24 (11.6%)
+recall@10: version_aware 25 (12.1%)  strict 24 (11.6%)
+recall@20: version_aware 25 (12.1%)  strict 24 (11.6%)
+recall@50: version_aware 25 (12.1%)  strict 24 (11.6%)
+recall@all: version_aware 25 (12.1%)  strict 24 (11.6%)
+gold retrieved 25, correct among them 25, correct without it 0
+entries 207, without candidates 32
+recall@1: version_aware 164 (79.2%)  strict 150 (72.5%)
+recall@5: version_aware 164 (79.2%)  strict 164 (79.2%)
+recall@10: version_aware 164 (79.2%)  strict 164 (79.2%)
+recall@20: version_aware 164 (79.2%)  strict 164 (79.2%)
+recall@50: version_aware 164 (79.2%)  strict 164 (79.2%)
+recall@all: version_aware 164 (79.2%)  strict 164 (79.2%)
+gold retrieved 164, correct among them 164, correct without it 0
+entries 207, without candidates 30
+recall@1: version_aware 165 (79.7%)  strict 152 (73.4%)
+recall@5: version_aware 165 (79.7%)  strict 165 (79.7%)
+recall@10: version_aware 165 (79.7%)  strict 165 (79.7%)
+recall@20: version_aware 165 (79.7%)  strict 165 (79.7%)
+recall@50: version_aware 165 (79.7%)  strict 165 (79.7%)
+recall@all: version_aware 165 (79.7%)  strict 165 (79.7%)
+gold retrieved 165, correct among them 165, correct without it 0
+entries 207, without candidates 32
+recall@1: version_aware 159 (76.8%)  strict 147 (71.0%)
+recall@5: version_aware 160 (77.3%)  strict 160 (77.3%)
+recall@10: version_aware 160 (77.3%)  strict 160 (77.3%)
+recall@20: version_aware 160 (77.3%)  strict 160 (77.3%)
+recall@50: version_aware 160 (77.3%)  strict 160 (77.3%)
+recall@all: version_aware 160 (77.3%)  strict 160 (77.3%)
+gold retrieved 160, correct among them 159, correct without it 0
+| step | alone_resolved | alone_correct | alone_wrong | alone_not_linked | alone_error | alone_seconds | alone_ms_per_entry | chain_decided | chain_correct | chain_wrong | chain_error | chain_entries_in | chain_seconds | chain_ms_per_entry | chain_left |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| exact_title | 152 | 145 | 7 | 55 | 0 | 0.11 | 0.51 | 152 | 145 | 7 | 0 | 207 | 0.09 | 0.44 | 55 |
+| title_bm25 | 166 | 158 | 8 | 41 | 0 | 196.23 | 947.96 | 14 | 13 | 1 | 0 | 55 | 18.93 | 344.09 | 41 |
+| biblio | 28 | 25 | 3 | 179 | 0 | 1.63 | 7.85 | 9 | 6 | 3 | 0 | 41 | 0.50 | 12.13 | 32 |
+| chain | 175 | 164 | 11 | 32 | 0 | 19.51 | 94.27 | 175 | 164 | 11 | 0 | 207 | 19.51 | 94.27 | 32 |

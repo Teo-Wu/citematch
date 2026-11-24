@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": null,\n  \"authors\": [\n    \"Maletinsky P\",\n    \"Hong S\",\n    \"Grinolds M S\",\n    \"Hausmann B\",\n    \"Lukin M D\",\n    \"Walsworth R L\",\n    \"Loncar M\",\n    \"Yacoby A\"\n  ],\n  \"venue\": \"Nat. Nanotechnol.\",\n  \"year\": 2012\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-71a99770"}

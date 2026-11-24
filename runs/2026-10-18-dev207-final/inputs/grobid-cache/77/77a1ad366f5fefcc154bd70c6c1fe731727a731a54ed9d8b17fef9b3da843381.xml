@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Generalized continuity equation and modified normalization in {{formula:1c951c29-d652-4a45-9448-33487709fb12}} -symmetric quantum mechanics</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bagchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Quesne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Znojil</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mod. Phys. Lett. A</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">2047</biblScope>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>

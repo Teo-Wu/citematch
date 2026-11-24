@@ -1,0 +1,30 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Ask the right questions: Active question reformulation with reinforcement learning</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Buck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bulian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ciaramita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gesmundo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Houlsby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Gajewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wang</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>

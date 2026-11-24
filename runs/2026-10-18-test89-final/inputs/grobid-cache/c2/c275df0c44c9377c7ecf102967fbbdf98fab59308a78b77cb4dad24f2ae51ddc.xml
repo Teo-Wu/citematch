@@ -1,0 +1,16 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Theoretical methods for ultrastrong light-matter interactions</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Le</forename><surname>Boité</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Advanced Quantum Technologies</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">1900140</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,28 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Computing Riemann theta functions</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Deconinck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Heil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bobenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Hoeij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schmies</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Math. Comp</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="1417" to="1442" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>

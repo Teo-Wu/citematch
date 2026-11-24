@@ -1,0 +1,7 @@
+# Pipeline outputs and Snakemake state of local runs.
+results/
+.snakemake/
+__pycache__/
+
+# Rust build output of tools/index-builder.
+tools/index-builder/target/

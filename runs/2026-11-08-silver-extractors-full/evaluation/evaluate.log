@@ -1,0 +1,29 @@
+gemma kept 28432
+llama kept 28432
+grobid kept 28432
+from the index: 303 subset works replaced, 314 dropped
+subset 14450, candidates outside the subset 222513, other referenced works outside the subset 7892, added 230405, not in the index 0
+entries 28432, without candidates 7130
+recall@1: version_aware 19598 (68.9%)  strict 19499 (68.6%)
+recall@5: version_aware 20472 (72.0%)  strict 20426 (71.8%)
+recall@10: version_aware 20548 (72.3%)  strict 20502 (72.1%)
+recall@20: version_aware 20578 (72.4%)  strict 20531 (72.2%)
+recall@50: version_aware 20624 (72.5%)  strict 20578 (72.4%)
+recall@all: version_aware 20627 (72.5%)  strict 20581 (72.4%)
+gold retrieved 20627, correct among them 19462, correct without it 0
+entries 28432, without candidates 6527
+recall@1: version_aware 18436 (64.8%)  strict 18344 (64.5%)
+recall@5: version_aware 19309 (67.9%)  strict 19268 (67.8%)
+recall@10: version_aware 19395 (68.2%)  strict 19355 (68.1%)
+recall@20: version_aware 19434 (68.4%)  strict 19393 (68.2%)
+recall@50: version_aware 19485 (68.5%)  strict 19442 (68.4%)
+recall@all: version_aware 19488 (68.5%)  strict 19445 (68.4%)
+gold retrieved 19488, correct among them 18315, correct without it 0
+entries 28432, without candidates 7024
+recall@1: version_aware 19486 (68.5%)  strict 19376 (68.1%)
+recall@5: version_aware 20357 (71.6%)  strict 20299 (71.4%)
+recall@10: version_aware 20430 (71.9%)  strict 20372 (71.7%)
+recall@20: version_aware 20475 (72.0%)  strict 20416 (71.8%)
+recall@50: version_aware 20524 (72.2%)  strict 20466 (72.0%)
+recall@all: version_aware 20525 (72.2%)  strict 20467 (72.0%)
+gold retrieved 20525, correct among them 19313, correct without it 0

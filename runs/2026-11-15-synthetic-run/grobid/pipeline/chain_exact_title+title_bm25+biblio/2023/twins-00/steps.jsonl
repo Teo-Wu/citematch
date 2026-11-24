@@ -1,0 +1,23 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.14212460999988252, "entries_in": 20, "ok": 13, "no_match": 7, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 3.7099404799992044, "entries_in": 7, "ok": 3, "no_match": 4, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.09496304700041946, "entries_in": 4, "ok": 3, "no_match": 1, "error": 0}
+{"kind": "entry", "entry_id": "twin-0022#b0", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b1", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b2", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b3", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0022#b4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b5", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "twin-0022#b6", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b7", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b8", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0022#b9", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "twin-0024#b0", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b1", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b2", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b3", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b4", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b5", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b6", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b7", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "twin-0024#b8", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "twin-0024#b9", "decided_by": "exact_title"}

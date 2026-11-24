@@ -1,0 +1,20 @@
+# citematch config of the final test89 evaluation (H1, H3).
+# Frozen by the test-set protocol (amended 2026-10-12: Gemma extraction).
+# Values equal the dev207 full-OpenAlex run
+# (runs/2026-10-17-real-unarxive-fixture/inputs/cfg.yaml) except the extraction
+# model (Gemma, as in data/dev207/config.openalex-subset.gemma.yaml), the three
+# paths of the benchmark and the live extraction endpoint.
+in_dir: <repo>/data/test89/in
+out_dir: <repo>/data/test89/out/title_bm25   # override per mode: --config mode=bm25 out_dir=<...>
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it           # exact string, part of the cache key
+  cache_dir: <repo>/data/test89/llm-cache
+  endpoint: https://llm.scads.ai/v1          # live extraction, key from SCADS_API_KEY
+top_k: 50
+use_resolve_ids: false    # masked text, identifier path off, as on dev207
+max_error_ratio: 0.0      # any failed request stops the run
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15

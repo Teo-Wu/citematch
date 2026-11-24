@@ -1,0 +1,21 @@
+{"kind": "step", "step": "biblio", "seconds": 1.2268348380002863, "entries_in": 20, "ok": 9, "no_match": 11, "error": 0}
+{"kind": "entry", "entry_id": "twin-0022#b0", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0022#b1", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b2", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b3", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0022#b4", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0022#b5", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0022#b6", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b7", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b8", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0022#b9", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b0", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b1", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b2", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b3", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b4", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b5", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b6", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b7", "decided_by": null}
+{"kind": "entry", "entry_id": "twin-0024#b8", "decided_by": "biblio"}
+{"kind": "entry", "entry_id": "twin-0024#b9", "decided_by": null}

@@ -1,0 +1,203 @@
+{"entry_id": "1301.1403#7f0257f1c28d0ab62bf08612789dd3db6a001d7a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.1515#5b273b29e4b9834efb4ee3aeec0c2d1db38b3fed", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2145159448"}, "candidates": [], "candidate_summary": [{"work_id": "W2145159448", "score": 1.0}], "error": null}
+{"entry_id": "1301.1515#a73e35a8c5e134179c5187a6ea8edc88722ba048", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2057024808"}, "candidates": [], "candidate_summary": [{"work_id": "W2057024808", "score": 1.0}], "error": null}
+{"entry_id": "1301.1515#e0dea835a43de6c88c72727ce2c980e1c70193c1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2147657896"}, "candidates": [], "candidate_summary": [{"work_id": "W2147657896", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#0064055070e44bfd067dafc5d7c507facdce2230", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#03d162e8e90bfc20057e4770ccd7c96be37e60e1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#07e013153374eca2bfae40d861a8055da8bb4718", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2068134837"}, "candidates": [], "candidate_summary": [{"work_id": "W2068134837", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#0a3ae2a693ae6052503a551ca079632ad0bd0362", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#0ade0a9fe10b60ce321697aafab77c16932a2e48", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#0efe95961e58b72b6724643833e326b651b3a6f9", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2094969094"}, "candidates": [], "candidate_summary": [{"work_id": "W2094969094", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#16bd1437039f83ea3c5182cc2edeb0551511be8c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#23c6b76029cce0aa632403914aa661b65ed4054a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2164964640"}, "candidates": [], "candidate_summary": [{"work_id": "W2164964640", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#2806d67e9a9e035f297198a2c4b83c22b834088c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#2dc437b47c2c5012056d15a1ae97ed27b90219b2", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2170026714"}, "candidates": [], "candidate_summary": [{"work_id": "W2170026714", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#346f092dbb941cf50850ea0ce143768c5a357410", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2120680530"}, "candidates": [], "candidate_summary": [{"work_id": "W2120680530", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#37014206a1c9d1a353dbfe47fded98925ff87c62", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#398656aee882881b7a2d48536779579ccc3af6c7", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2071055221"}, "candidates": [], "candidate_summary": [{"work_id": "W2071055221", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#4b61456d5933f663859fd752536924639a6350f9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#4e9cd158910ffd8c565e80fad14551526db3b85e", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2086017299"}, "candidates": [], "candidate_summary": [{"work_id": "W2086017299", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#50dc98c575f5b81dc1e4262482356526eb318c2f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#53348483f428a29add07cff2fdcd272e89eedd2b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#5648d1ab7e6d1f7b40eaf89c96e5afda5400f70c", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2089635695"}, "candidates": [], "candidate_summary": [{"work_id": "W2089635695", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#572bd76fb432788b2d51306dbd039ca31c88e437", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#60dc67ad88e310adc8fddca1327e718f7d22ada6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#674342927839c83c9ae118d3d6213a44ffb3a24e", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#6d7da50273b13c0dde875da486c12b04f537e4df", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#747f6452ea3a792740534ea2c9ff0034e899a001", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#78025933725cadf2294b3d3692a4e724e28cb4f0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#7d417acc1bcfc2ab9cb5430521c748dc9138aa75", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#7f244211c493a7da85f1aea6c6380c9d98a19717", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#80a694e2d8ad28f3d435138aa7a23e709e07256c", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2012983027"}, "candidates": [], "candidate_summary": [{"work_id": "W2012983027", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#868ad483b20097cf43d3c5770edae29ad18c80b7", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2088091727"}, "candidates": [], "candidate_summary": [{"work_id": "W2088091727", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#87ee8e27207027b0482341fab35429ad9bcb5380", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#89d930e2112b6f1459444311d898af9162783da2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#8da6785e14d05f75756d87267685416effd13a8f", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2164104843"}, "candidates": [], "candidate_summary": [{"work_id": "W2164104843", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#923ea6d29d2c6695640215c3fa2315076d823200", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#9cbd7d5e971f2c669e71cb7f1c6eed715e186702", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#9ddc0fdf5b070193d2d111908e7b02585b3b2390", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#a1f4ecda07f8f4a3f4cf885e029c3b20361e4418", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#a51a17497ff44cf509d2de4f88b47e8b53ef7b1a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#aa327ea0025844e32cf3b5da460870773140550c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#ad69dc2a9c414050777927ad2ffabd6a4cf538a7", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2964253865"}, "candidates": [], "candidate_summary": [{"work_id": "W2964253865", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#b1a07d2a883ef8b316ae664c82ddb8d6f5786ec3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1654344384"}, "candidates": [], "candidate_summary": [{"work_id": "W1654344384", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#b29ea120455826d26260df1d0a8ed2e4368dc030", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#b40e0650b6be760872f33aa483906139c2ced9fd", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#bd66b07164decc5f97158192d3df2da6f6d71638", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2126652215"}, "candidates": [], "candidate_summary": [{"work_id": "W2126652215", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#c26f691144dc52c2b318063bc08179ac43859b0d", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#c6bdaf725501860ef804de3ac48ca505cbe290da", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#d3efea3dc228cd57648cfac7f9e28f0530f7db20", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#daa4b80d56c58be40e93d22ce0a7cb9f001b3464", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2055677761"}, "candidates": [], "candidate_summary": [{"work_id": "W2055677761", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#dc6b5ed2ca1131680babcb71688721ab90a01cb3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#e2ad033ee8b80324ebd2582fb5c6b90d53fd16d0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1906499388"}, "candidates": [], "candidate_summary": [{"work_id": "W1906499388", "score": 1.0}], "error": null}
+{"entry_id": "1301.2235#ee9f3f0eac27317a43d7dcd13880876144fc647c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#f421b20be9e7517dacdf4c8c711b88cc12fa1191", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1301.2235#f97f0e8db3bfdf536ba9a9b4eb6911e452505947", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2009892521"}, "candidates": [], "candidate_summary": [{"work_id": "W2009892521", "score": 1.0}], "error": null}
+{"entry_id": "1302.4342#715920077e1ef38f87d4889b13132949bdc76ed8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1302.4342#ef10c62445eeaa1faeff61c77fce532299df8d94", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#0cb9238a3c5df7f5263e924fbf27d770a7a791a1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#244cddc1b1f73a869cd5b9d9beb36c602de860e9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#3cb28627291d754681e8512b5b680947d6ce2bbf", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1496089933"}, "candidates": [], "candidate_summary": [{"work_id": "W1496089933", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#4dd374659f134204b67de5c6021bba84ffaa8819", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2144888038"}, "candidates": [], "candidate_summary": [{"work_id": "W2144888038", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#59e1841f2295b1eb9e80590015ef8db467f4ce74", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2100880655"}, "candidates": [], "candidate_summary": [{"work_id": "W2100880655", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#629a9c15e269dd6c15e720debe0bb0f88dd81954", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2033600193"}, "candidates": [], "candidate_summary": [{"work_id": "W2033600193", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#6e2aa6d1bdffdf141866956bb6704a7334bee9f6", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1977361764"}, "candidates": [], "candidate_summary": [{"work_id": "W1977361764", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#73c6aba9b0f71c9f7bea9467718ee9d9b8942918", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2137393586"}, "candidates": [], "candidate_summary": [{"work_id": "W2137393586", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#78df9bb70becae878657eb5c2ec8215d8720b7c3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2058377194"}, "candidates": [], "candidate_summary": [{"work_id": "W2058377194", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#859d2da746f97cafb4baba9c3b5cf5062d3d4b8b", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2088556439"}, "candidates": [], "candidate_summary": [{"work_id": "W2088556439", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#8f234d547f4d03d7d41ce7cd675e62e382bf2979", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2120923477"}, "candidates": [], "candidate_summary": [{"work_id": "W2120923477", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#9026409bcdc2b4e8198053fb68f0a98fca924852", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2092503545"}, "candidates": [], "candidate_summary": [{"work_id": "W2092503545", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#90392033bc4156b7c99c0fd6fa9ea059d6508904", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2064478437"}, "candidates": [], "candidate_summary": [{"work_id": "W2064478437", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#9e3f610cec074ca7d5559915979f1ad44765cd25", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2150762409"}, "candidates": [], "candidate_summary": [{"work_id": "W2150762409", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#a2b8968f62726cde27309e104f039e5db42c78ea", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#ab45acf9913e61d3c42d8b2c9c2afd9f0d83c679", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2049300938"}, "candidates": [], "candidate_summary": [{"work_id": "W2049300938", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#b106988e4806916a261ffc0b8e5ee5a39b1935fb", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1996972936"}, "candidates": [], "candidate_summary": [{"work_id": "W1996972936", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#bbc0e7c165e4f9ef520daaf522200cb02ca6b9e6", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2049397965"}, "candidates": [], "candidate_summary": [{"work_id": "W2049397965", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#c0fb14fc5a942d24b0d9815ce3034d0af8a8d79a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2156017642"}, "candidates": [], "candidate_summary": [{"work_id": "W2156017642", "score": 1.0}], "error": null}
+{"entry_id": "1305.1416#c89d4c1416324bdea1b6b8cb1552bb3efadf4f9f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#cb3aa7f80578c43b0d5cc7469a44d360d4c77c4f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#d47bc99903de0c03b084cdc13c9fe7c482b2bd3e", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1416#d5a334797522d5f9ba27fd0439b223faf3bfdc5c", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2003772024"}, "candidates": [], "candidate_summary": [{"work_id": "W2003772024", "score": 1.0}], "error": null}
+{"entry_id": "1305.1855#23f68ce93982807befb63bc3915d5f4fe30825a8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1855#5b5fce3f8923cf2acf4bc6c980dd45cd1ee39af1", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1855#61aa3460f0f5083be20967d24ad594707a246e71", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1855#6ba4bedca5117d84648aaa8721e183b7cf799c1c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1855#7639879e3cc0a4be55938fd32b40e7397114c993", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1964601828"}, "candidates": [], "candidate_summary": [{"work_id": "W1964601828", "score": 1.0}], "error": null}
+{"entry_id": "1305.1855#8a44920d4cbbddfcea83b8f5bad1207c46cc256e", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2008153061"}, "candidates": [], "candidate_summary": [{"work_id": "W2008153061", "score": 1.0}], "error": null}
+{"entry_id": "1305.1855#c4b49af503ed59022f92cea5000e4be0d9804f84", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [{"work_id": "W2001391718", "score": 1.0}, {"work_id": "W4229536164", "score": 1.0}], "error": null}
+{"entry_id": "1305.1855#c70c13f7dc89c0c41cad939e295b8425d3b9c93b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.1855#e39019a7ab444bb98563177d8b587eacc96ed3c6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.2063#937028f5cfddcafd7853063e054be617d4a72bc2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1305.2259#23fb769e72951cad4db0654433e20036725f0472", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#044d349b01a6205bcaa0546a2744b26c5bc41bac", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4254107503"}, "candidates": [], "candidate_summary": [{"work_id": "W4254107503", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#0c3d97f8274662a6815cfd1caf330e43004295c2", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2122658693"}, "candidates": [], "candidate_summary": [{"work_id": "W2122658693", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#122aede66ab629ceb0aaf0b7bdf8b9adbbe78b78", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2090287137"}, "candidates": [], "candidate_summary": [{"work_id": "W2090287137", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#1f88a7ebfd9b975ccd89250957873352b96b9889", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2100749208"}, "candidates": [], "candidate_summary": [{"work_id": "W2100749208", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#2e82ef1854cca68894546bfc9271168e38d46fac", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#31204574af022da3fdb59d04ad5e04f310d201b0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2087364146"}, "candidates": [], "candidate_summary": [{"work_id": "W2087364146", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#34c8b4a950878f1aeeea68dd7a9f639e6e82b0ec", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#4308c781e60a00712264c0c9a2aeed3a6429999d", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#56f521e0f53d6eee3032ca341683ba5ba9542ca3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2053268008"}, "candidates": [], "candidate_summary": [{"work_id": "W2053268008", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#5ec4363914c09bdada231aebc02b34b35153ffa8", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#76a7f08fc699ca7e60e364ea4869868c6e4c5cb6", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2010728298"}, "candidates": [], "candidate_summary": [{"work_id": "W2010728298", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#792e0a9c77ee8727125a460a562dc98e8db6f04a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4289256573"}, "candidates": [], "candidate_summary": [{"work_id": "W4289256573", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#81e2450a2fabcfa40c70f61a600121ab373ee76a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#88799421e1a12b168c9a115680201bbb9b46fa96", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#88a1d1571fd2566715f908768d9f9b21806e1d39", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2190641241"}, "candidates": [], "candidate_summary": [{"work_id": "W2190641241", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#8a29838fef80b53dc48ad439b2bc871da4d38836", "status": "ok", "work_id": {"scheme": "openalex", "value": "W3189912875"}, "candidates": [], "candidate_summary": [{"work_id": "W3189912875", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#9ec094d61f758f5da2c63014ac381986d9fd885d", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2013286202"}, "candidates": [], "candidate_summary": [{"work_id": "W2013286202", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#a2b58722f0b3dd506adbaa3626a78b92a652cf2b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1354#a5f810452539cca2c6aec1e627bfdff5cf27151d", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1998162090"}, "candidates": [], "candidate_summary": [{"work_id": "W1998162090", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#a78ba92ff0228d740f0a5b822ebfd83226f7203b", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2145487037"}, "candidates": [], "candidate_summary": [{"work_id": "W2145487037", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#af6540a4a95331d447bd55e52ea65b9f37a74b1c", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2154187524"}, "candidates": [], "candidate_summary": [{"work_id": "W2154187524", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#f1b7edf44322b1607f270c46732efbb0859f842a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1999532403"}, "candidates": [], "candidate_summary": [{"work_id": "W1999532403", "score": 1.0}], "error": null}
+{"entry_id": "1306.1354#ff9a5587b9bac3d5be026eeff7d1272172f93856", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2061486709"}, "candidates": [], "candidate_summary": [{"work_id": "W2061486709", "score": 1.0}], "error": null}
+{"entry_id": "1306.1910#14f16153870e96a9e3ba6a0be6c6a60c6137075f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#150166d8a53a7d294273234c8da0aa79594bdae4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#1bb3ba4b3457ab034f36c3059ba16e6b6963096a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#22d20600349c3106e78218d829dcd2eab687b40a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#2bbefbae1bd8fa1532723134b41d75dbeafe0267", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#33d61fcd8fa336a85fd009b9d55afd5202dd6612", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#3d3c9f0ed51fc1dde0f918e24ea62da5b4d0837d", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#4535b73476aa34fced554ffaaecf9cdde381ed5b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#491147a9ea6f2c59209833b37519967ab181b45f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#4e2c2b9109b2cae86bcdc00d100909052df5c75a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#5b54400a26123f68704efabdbe6c561f608b6236", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#60bd462f76fc96da2f81bfdbb49490389401cc0f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#865ad9a88163769b8ec7840173f4f2f45dc122bf", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#877a752e3003dd6e3fc92d2f2dfbe4f29ea0e03f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#8b6500ace045dbfa588a1766cac947dc22d1c366", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#96475cedbd610b19beebd9ba5c8914af4831def9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#9e8a35ce5e16ee41a1bdb83b1405e2e282806284", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#c486600c1a0a33af096512c3bf6eb675c7715273", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#ceda7a8899f537ef50f538c965009c690a762b63", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#d51044ff85400acbbdc9590df30e864415538d6f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#d74c651bdd7bedba7bd9faaf004bb090d1fa4438", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1306.1910#efb69f275f6405080aa5b06b4acb30d2b9aa7433", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2167813214"}, "candidates": [], "candidate_summary": [{"work_id": "W2167813214", "score": 1.0}], "error": null}
+{"entry_id": "1306.1910#f896c2e5d28334b2da55243b952e36a53593c5fa", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.0294#04148c4d723cd4c02237b569c6dfb3a57825a83c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.0294#db49fdd93088d7c7a9331aebcd920e0c4cbb4cba", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#0cfef0dee4260027c0ed06daf487e8a72e1f3881", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#13ee2bcd37b2ee6028fa089f9582a6a2691136bd", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#173ce2ed45f33e95351c09b6896a4230333931b1", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2003453220"}, "candidates": [], "candidate_summary": [{"work_id": "W2003453220", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#2c1c1b2093fcdad76b7b440776e765198aa62eb5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2046821560"}, "candidates": [], "candidate_summary": [{"work_id": "W2046821560", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#37020b7b5ab1622367e334570ea67da813406f87", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2147264052"}, "candidates": [], "candidate_summary": [{"work_id": "W2147264052", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#3df7d86cd55ec599da807743cb1b64110271cbed", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#45b934d0a7b56346de4af610a97ccf350e5a28aa", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2142397325"}, "candidates": [], "candidate_summary": [{"work_id": "W2142397325", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#4c20da0e943cc2654f40b8bc4e99d64de8e4d614", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2012712647"}, "candidates": [], "candidate_summary": [{"work_id": "W2012712647", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#4fe5de0bae4e5d8135d87dfb4e7e3f49fb29f0d5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W4233397662"}, "candidates": [], "candidate_summary": [{"work_id": "W4233397662", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#63c1551e8c1acc12774daf27d989d37ffa413fb7", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#6e997e4d86c340e557fe898edd3d6646fbfc3900", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#8cc0e30dd2a5933fa7278b6e5f823cc59eb2263c", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#a2bbce40d1cdf51ac3edeef92c8304c64410f0e3", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2257133510"}, "candidates": [], "candidate_summary": [{"work_id": "W2257133510", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#b6f437703fea5fb4ef73072aaef673e42b0c1efb", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1307.4195#d8965d439c2fc232b0397158497b03c5e1c07d70", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2040334145"}, "candidates": [], "candidate_summary": [{"work_id": "W2040334145", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#f0cde04d4398070c82be79307e58f68202fd3a42", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2142595523"}, "candidates": [], "candidate_summary": [{"work_id": "W2142595523", "score": 1.0}], "error": null}
+{"entry_id": "1307.4195#fdb20fde8e02a97692976e3008f062fa1a77cb88", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2089039291"}, "candidates": [], "candidate_summary": [{"work_id": "W2089039291", "score": 1.0}], "error": null}
+{"entry_id": "1308.6348#d132533cfa78e14d37407365629a2f7b199095a2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1309.4445#2e43c5d4279c2b0f5d76e81e1e344037e5dc3118", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1309.4445#2e81faebdb4e2cb449d0ea431704f0db7fe69de0", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2041155314"}, "candidates": [], "candidate_summary": [{"work_id": "W2041155314", "score": 1.0}], "error": null}
+{"entry_id": "1309.4445#6087d4442b3f2bb7b30e6062360da09f8a4b378a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [{"work_id": "W2125359103", "score": 1.0}, {"work_id": "W3143008356", "score": 1.0}], "error": null}
+{"entry_id": "1309.4445#889c52db638f15914629a4bd3ef111bd36441c3d", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1309.4445#890aff5a006e1c5d3287b9c11ab20fbb7a94c838", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1981244875"}, "candidates": [], "candidate_summary": [{"work_id": "W1981244875", "score": 1.0}], "error": null}
+{"entry_id": "1309.4445#96e1e5774b596806dc83d1e501b344236e39f3c2", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1309.4445#c3f733dca591d0e4a78fa4699158114a88eb9865", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2015809705"}, "candidates": [], "candidate_summary": [{"work_id": "W2015809705", "score": 1.0}], "error": null}
+{"entry_id": "1309.4445#cb8baed719f221feb97126072695e0372108224a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2128227889"}, "candidates": [], "candidate_summary": [{"work_id": "W2128227889", "score": 1.0}], "error": null}
+{"entry_id": "1309.4445#f3ee89a40c05f6b4db15dfc47098341100884367", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1309.6368#2b64f156137ec4fefda66ecf588d019ab819acf3", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#126a6e2ef2481b362e84cd0ab98393376e386c1b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#1a4668d44e4d4370f76c1de3b107ffacbe520066", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#245510bc7f1e479010a75ca06dba87cc1c17a9fd", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#331e8dc2f03dd59ecfc127a3d91699f4e4764f1a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1989589910"}, "candidates": [], "candidate_summary": [{"work_id": "W1989589910", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#39f3f65f04db7402fb47ff29e082b70b7df8fa27", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#418c348db82a70affeed810be68822f262b9d710", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2950803185"}, "candidates": [], "candidate_summary": [{"work_id": "W2950803185", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#4d8a73d36ed81bc78e981c82edee2800a9ca04cc", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#545384efb66a04ad4aebcb3e14dff10cde3dc7de", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2004493956"}, "candidates": [], "candidate_summary": [{"work_id": "W2004493956", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#606227a99c702fd626de3167faad8a9249858c19", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#6f2d18a53816e9da1ba75ab70b75b9a176d45a61", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#70403322f2b633ec1d5a86c74c57656ffe18d600", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#7944c572fe52c0d630fc240821ee4b052a18ffe4", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#7c11821577d37417b5267b718c4ff7f144e8f3d6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#7eb5fa158d31014b9b028c77b8de5ebdfb10635a", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2110833434"}, "candidates": [], "candidate_summary": [{"work_id": "W2110833434", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#84a03996da9404bd484c3ae0ee16b31e17978050", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#8fa86cc0b2bbc66426fd5351486239acfe20a5ea", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#adbddd366415ec29fbde5ead75337e2495bb6863", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#b00a521fc6eeb4e380d0797ac340b8f2baf132b9", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1968519690"}, "candidates": [], "candidate_summary": [{"work_id": "W1968519690", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#b57e7f618d2cc85c2316784b82976b0d3f1db15e", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1988140722"}, "candidates": [], "candidate_summary": [{"work_id": "W1988140722", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#bf73ce811dd6ff7068741e3c9befbd01b254df2a", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#cb7446768abdcc7d441e09520867b3eedf147575", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#d0c1d047b770742d966d19f58710b3521903f0a6", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#dd99312ca919aeaa28be3e3cdf034955f5bdc277", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2123076672"}, "candidates": [], "candidate_summary": [{"work_id": "W2123076672", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#fdff2b25fb85e32e497ea21681144210655b211b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.3189#fe537eecb44e4ea4a874853e8f7e8069ddead489", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2142249983"}, "candidates": [], "candidate_summary": [{"work_id": "W2142249983", "score": 1.0}], "error": null}
+{"entry_id": "1311.3189#feddf609c44d0e203181aec2ec55ee94d4d5c5ac", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#1dcf5ee0aa9ed3834d5a224cccd6c6c190821afd", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#2c2a3efb86b98525590aef7d445f69b1ec00fcb9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#44a5f648e7b01070adc563e6c45696202e18122b", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#76c0c8c96e91b3e9cf151896e5b11f75cef2dba9", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#b33724692b1b9b065ec32b58234b122d7d5a321f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#d5c0c11843690bf73a7b9a6ed4fd6fc47ce63960", "status": "ok", "work_id": {"scheme": "openalex", "value": "W2056179277"}, "candidates": [], "candidate_summary": [{"work_id": "W2056179277", "score": 1.0}], "error": null}
+{"entry_id": "1311.4324#eed1f1807dd44d921b792fa0cd5611512ec54c8f", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#f1665aef857744e5bfd00527834105f01d6c2d87", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#f3a6ef2feee89bbe30792df54e18222235aa2da0", "status": "no_match", "work_id": null, "candidates": [], "candidate_summary": [], "error": null}
+{"entry_id": "1311.4324#f5aeffdfcd46b0725be9cb9f596077e98235b4a5", "status": "ok", "work_id": {"scheme": "openalex", "value": "W1985459475"}, "candidates": [], "candidate_summary": [{"work_id": "W1985459475", "score": 1.0}], "error": null}

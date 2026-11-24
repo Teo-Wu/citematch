@@ -1,0 +1,13 @@
+# Cache-only extraction of dev207 with Llama-3.3-70B: no endpoint, so a cache
+# miss cannot be answered and stops the run (max_error_ratio 0.0).
+in_dir: data/dev207/in
+out_dir: unused
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: meta-llama/Llama-3.3-70B-Instruct
+  cache_dir: data/dev207/llm-cache
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.0
+log_level: info

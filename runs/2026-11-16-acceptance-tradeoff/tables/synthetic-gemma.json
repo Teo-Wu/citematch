@@ -1,0 +1,1071 @@
+{
+ "name": "synthetic-gemma",
+ "fallback": "metadata step alone",
+ "groups": {
+  "present": {
+   "n_links": 59,
+   "n_correct": 46,
+   "n_wrong": 13,
+   "rules": [
+    {
+     "name": "R1_score",
+     "parameter": 0.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 5.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 10.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 15.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 20.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 25.0,
+     "n_links": 59,
+     "correct_kept": 45,
+     "correct_lost": 1,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {
+      "correct>unlinked": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 30.0,
+     "n_links": 59,
+     "correct_kept": 42,
+     "correct_lost": 4,
+     "wrong_kept": 12,
+     "wrong_removed": 1,
+     "rejected": {
+      "correct>unlinked": 4,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 35.0,
+     "n_links": 59,
+     "correct_kept": 40,
+     "correct_lost": 6,
+     "wrong_kept": 10,
+     "wrong_removed": 3,
+     "rejected": {
+      "wrong>unlinked": 2,
+      "correct>unlinked": 6,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 40.0,
+     "n_links": 59,
+     "correct_kept": 39,
+     "correct_lost": 7,
+     "wrong_kept": 10,
+     "wrong_removed": 3,
+     "rejected": {
+      "wrong>unlinked": 2,
+      "correct>unlinked": 6,
+      "correct>correct": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 45.0,
+     "n_links": 59,
+     "correct_kept": 36,
+     "correct_lost": 10,
+     "wrong_kept": 10,
+     "wrong_removed": 3,
+     "rejected": {
+      "correct>unlinked": 8,
+      "wrong>unlinked": 2,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 50.0,
+     "n_links": 59,
+     "correct_kept": 32,
+     "correct_lost": 14,
+     "wrong_kept": 9,
+     "wrong_removed": 4,
+     "rejected": {
+      "correct>unlinked": 12,
+      "wrong>unlinked": 3,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 55.0,
+     "n_links": 59,
+     "correct_kept": 29,
+     "correct_lost": 17,
+     "wrong_kept": 4,
+     "wrong_removed": 9,
+     "rejected": {
+      "correct>unlinked": 15,
+      "wrong>unlinked": 8,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 60.0,
+     "n_links": 59,
+     "correct_kept": 26,
+     "correct_lost": 20,
+     "wrong_kept": 4,
+     "wrong_removed": 9,
+     "rejected": {
+      "correct>unlinked": 18,
+      "wrong>unlinked": 8,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 65.0,
+     "n_links": 59,
+     "correct_kept": 22,
+     "correct_lost": 24,
+     "wrong_kept": 2,
+     "wrong_removed": 11,
+     "rejected": {
+      "correct>unlinked": 22,
+      "wrong>unlinked": 9,
+      "wrong>wrong": 1,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 70.0,
+     "n_links": 59,
+     "correct_kept": 14,
+     "correct_lost": 32,
+     "wrong_kept": 2,
+     "wrong_removed": 11,
+     "rejected": {
+      "correct>unlinked": 28,
+      "wrong>unlinked": 9,
+      "wrong>wrong": 1,
+      "correct>correct": 4,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 75.0,
+     "n_links": 59,
+     "correct_kept": 9,
+     "correct_lost": 37,
+     "wrong_kept": 2,
+     "wrong_removed": 11,
+     "rejected": {
+      "correct>unlinked": 32,
+      "wrong>unlinked": 9,
+      "wrong>wrong": 1,
+      "correct>correct": 5,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 80.0,
+     "n_links": 59,
+     "correct_kept": 8,
+     "correct_lost": 38,
+     "wrong_kept": 1,
+     "wrong_removed": 12,
+     "rejected": {
+      "correct>unlinked": 33,
+      "wrong>unlinked": 10,
+      "wrong>wrong": 1,
+      "correct>correct": 5,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 85.0,
+     "n_links": 59,
+     "correct_kept": 6,
+     "correct_lost": 40,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 34,
+      "wrong>unlinked": 11,
+      "wrong>wrong": 1,
+      "correct>correct": 6,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 90.0,
+     "n_links": 59,
+     "correct_kept": 4,
+     "correct_lost": 42,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 36,
+      "wrong>unlinked": 11,
+      "wrong>wrong": 1,
+      "correct>correct": 6,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 95.0,
+     "n_links": 59,
+     "correct_kept": 3,
+     "correct_lost": 43,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 37,
+      "wrong>unlinked": 11,
+      "wrong>wrong": 1,
+      "correct>correct": 6,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 100.0,
+     "n_links": 59,
+     "correct_kept": 3,
+     "correct_lost": 43,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 37,
+      "wrong>unlinked": 11,
+      "wrong>wrong": 1,
+      "correct>correct": 6,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 105.0,
+     "n_links": 59,
+     "correct_kept": 1,
+     "correct_lost": 45,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 38,
+      "wrong>unlinked": 11,
+      "correct>correct": 7,
+      "wrong>wrong": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 110.0,
+     "n_links": 59,
+     "correct_kept": 1,
+     "correct_lost": 45,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 38,
+      "wrong>unlinked": 11,
+      "correct>correct": 7,
+      "wrong>wrong": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 115.0,
+     "n_links": 59,
+     "correct_kept": 0,
+     "correct_lost": 46,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 39,
+      "wrong>unlinked": 11,
+      "correct>correct": 7,
+      "wrong>wrong": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 120.0,
+     "n_links": 59,
+     "correct_kept": 0,
+     "correct_lost": 46,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 39,
+      "wrong>unlinked": 11,
+      "correct>correct": 7,
+      "wrong>wrong": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.0,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.1,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.2,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 13,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.3,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 12,
+     "wrong_removed": 1,
+     "rejected": {
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.4,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 12,
+     "wrong_removed": 1,
+     "rejected": {
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.5,
+     "n_links": 59,
+     "correct_kept": 44,
+     "correct_lost": 2,
+     "wrong_kept": 12,
+     "wrong_removed": 1,
+     "rejected": {
+      "correct>unlinked": 1,
+      "correct>correct": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.6,
+     "n_links": 59,
+     "correct_kept": 38,
+     "correct_lost": 8,
+     "wrong_kept": 11,
+     "wrong_removed": 2,
+     "rejected": {
+      "wrong>unlinked": 1,
+      "correct>unlinked": 6,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.7,
+     "n_links": 59,
+     "correct_kept": 34,
+     "correct_lost": 12,
+     "wrong_kept": 9,
+     "wrong_removed": 4,
+     "rejected": {
+      "wrong>unlinked": 3,
+      "correct>unlinked": 10,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.8,
+     "n_links": 59,
+     "correct_kept": 23,
+     "correct_lost": 23,
+     "wrong_kept": 6,
+     "wrong_removed": 7,
+     "rejected": {
+      "wrong>unlinked": 5,
+      "correct>unlinked": 21,
+      "wrong>wrong": 1,
+      "correct>correct": 2,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.9,
+     "n_links": 59,
+     "correct_kept": 16,
+     "correct_lost": 30,
+     "wrong_kept": 1,
+     "wrong_removed": 12,
+     "rejected": {
+      "correct>unlinked": 27,
+      "wrong>unlinked": 10,
+      "wrong>wrong": 1,
+      "correct>correct": 3,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 1.0,
+     "n_links": 59,
+     "correct_kept": 4,
+     "correct_lost": 42,
+     "wrong_kept": 0,
+     "wrong_removed": 13,
+     "rejected": {
+      "correct>unlinked": 35,
+      "wrong>unlinked": 11,
+      "correct>correct": 7,
+      "wrong>wrong": 1,
+      "wrong>correct": 1
+     }
+    },
+    {
+     "name": "R3_author",
+     "parameter": null,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 11,
+     "wrong_removed": 2,
+     "rejected": {
+      "wrong>correct": 1,
+      "wrong>unlinked": 1
+     }
+    },
+    {
+     "name": "R4_year",
+     "parameter": null,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 11,
+     "wrong_removed": 2,
+     "rejected": {
+      "wrong>correct": 1,
+      "wrong>unlinked": 1
+     }
+    },
+    {
+     "name": "R3_or_R4",
+     "parameter": null,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 11,
+     "wrong_removed": 2,
+     "rejected": {
+      "wrong>correct": 1,
+      "wrong>unlinked": 1
+     }
+    },
+    {
+     "name": "R3_and_R4",
+     "parameter": null,
+     "n_links": 59,
+     "correct_kept": 46,
+     "correct_lost": 0,
+     "wrong_kept": 11,
+     "wrong_removed": 2,
+     "rejected": {
+      "wrong>correct": 1,
+      "wrong>unlinked": 1
+     }
+    }
+   ]
+  },
+  "absent": {
+   "n_links": 745,
+   "n_correct": 0,
+   "n_wrong": 745,
+   "rules": [
+    {
+     "name": "R1_score",
+     "parameter": 0.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 745,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 5.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 745,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 10.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 745,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 15.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 745,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R1_score",
+     "parameter": 20.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 739,
+     "wrong_removed": 6,
+     "rejected": {
+      "wrong>unlinked": 6
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 25.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 695,
+     "wrong_removed": 50,
+     "rejected": {
+      "wrong>unlinked": 50
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 30.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 628,
+     "wrong_removed": 117,
+     "rejected": {
+      "wrong>unlinked": 117
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 35.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 532,
+     "wrong_removed": 213,
+     "rejected": {
+      "wrong>unlinked": 213
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 40.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 411,
+     "wrong_removed": 334,
+     "rejected": {
+      "wrong>unlinked": 334
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 45.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 276,
+     "wrong_removed": 469,
+     "rejected": {
+      "wrong>unlinked": 468,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 50.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 160,
+     "wrong_removed": 585,
+     "rejected": {
+      "wrong>unlinked": 584,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 55.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 81,
+     "wrong_removed": 664,
+     "rejected": {
+      "wrong>unlinked": 663,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 60.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 40,
+     "wrong_removed": 705,
+     "rejected": {
+      "wrong>unlinked": 704,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 65.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 20,
+     "wrong_removed": 725,
+     "rejected": {
+      "wrong>unlinked": 724,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 70.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 8,
+     "wrong_removed": 737,
+     "rejected": {
+      "wrong>unlinked": 736,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 75.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 6,
+     "wrong_removed": 739,
+     "rejected": {
+      "wrong>unlinked": 738,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 80.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 3,
+     "wrong_removed": 742,
+     "rejected": {
+      "wrong>unlinked": 741,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 85.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 1,
+     "wrong_removed": 744,
+     "rejected": {
+      "wrong>unlinked": 743,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 90.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 95.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 100.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 105.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 110.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 115.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R1_score",
+     "parameter": 120.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 745,
+     "wrong_removed": 0,
+     "rejected": {}
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.1,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 742,
+     "wrong_removed": 3,
+     "rejected": {
+      "wrong>unlinked": 3
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.2,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 708,
+     "wrong_removed": 37,
+     "rejected": {
+      "wrong>unlinked": 37
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.3,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 632,
+     "wrong_removed": 113,
+     "rejected": {
+      "wrong>unlinked": 113
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.4,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 473,
+     "wrong_removed": 272,
+     "rejected": {
+      "wrong>unlinked": 271,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.5,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 307,
+     "wrong_removed": 438,
+     "rejected": {
+      "wrong>unlinked": 437,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.6,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 100,
+     "wrong_removed": 645,
+     "rejected": {
+      "wrong>unlinked": 644,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.7,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 25,
+     "wrong_removed": 720,
+     "rejected": {
+      "wrong>unlinked": 719,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.8,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 0.9,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R2_title_similarity",
+     "parameter": 1.0,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 0,
+     "wrong_removed": 745,
+     "rejected": {
+      "wrong>unlinked": 744,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R3_author",
+     "parameter": null,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 25,
+     "wrong_removed": 720,
+     "rejected": {
+      "wrong>unlinked": 719,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R4_year",
+     "parameter": null,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 139,
+     "wrong_removed": 606,
+     "rejected": {
+      "wrong>unlinked": 605,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R3_or_R4",
+     "parameter": null,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 158,
+     "wrong_removed": 587,
+     "rejected": {
+      "wrong>unlinked": 586,
+      "wrong>wrong": 1
+     }
+    },
+    {
+     "name": "R3_and_R4",
+     "parameter": null,
+     "n_links": 745,
+     "correct_kept": 0,
+     "correct_lost": 0,
+     "wrong_kept": 6,
+     "wrong_removed": 739,
+     "rejected": {
+      "wrong>unlinked": 738,
+      "wrong>wrong": 1
+     }
+    }
+   ]
+  }
+ }
+}

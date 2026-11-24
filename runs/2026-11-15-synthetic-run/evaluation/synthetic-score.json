@@ -1,0 +1,3070 @@
+{
+  "arms": {
+    "gemma": {
+      "present": {
+        "overall": {
+          "all": {
+            "n": 1006,
+            "correct": 787,
+            "correct_strict": 787,
+            "wrong": 62,
+            "unlinked": 157,
+            "error": 0,
+            "accuracy_pct": 78.2,
+            "accuracy_strict_pct": 78.2,
+            "resolution_rate_pct": 84.4,
+            "precision_pct": 92.7
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 45,
+            "correct": 41,
+            "correct_strict": 41,
+            "wrong": 4,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 91.1,
+            "accuracy_strict_pct": 91.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 91.1
+          },
+          "arxiv_preprint|B1": {
+            "n": 45,
+            "correct": 36,
+            "correct_strict": 36,
+            "wrong": 6,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 80.0,
+            "accuracy_strict_pct": 80.0,
+            "resolution_rate_pct": 93.3,
+            "precision_pct": 85.7
+          },
+          "book_chapter|B0": {
+            "n": 38,
+            "correct": 34,
+            "correct_strict": 34,
+            "wrong": 3,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 89.5,
+            "accuracy_strict_pct": 89.5,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 91.9
+          },
+          "book_chapter|B1": {
+            "n": 38,
+            "correct": 30,
+            "correct_strict": 30,
+            "wrong": 4,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 78.9,
+            "accuracy_strict_pct": 78.9,
+            "resolution_rate_pct": 89.5,
+            "precision_pct": 88.2
+          },
+          "conference|B0": {
+            "n": 45,
+            "correct": 39,
+            "correct_strict": 39,
+            "wrong": 4,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 86.7,
+            "accuracy_strict_pct": 86.7,
+            "resolution_rate_pct": 95.6,
+            "precision_pct": 90.7
+          },
+          "conference|B1": {
+            "n": 45,
+            "correct": 38,
+            "correct_strict": 38,
+            "wrong": 5,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 84.4,
+            "accuracy_strict_pct": 84.4,
+            "resolution_rate_pct": 95.6,
+            "precision_pct": 88.4
+          },
+          "journal|B0": {
+            "n": 261,
+            "correct": 195,
+            "correct_strict": 195,
+            "wrong": 2,
+            "unlinked": 64,
+            "error": 0,
+            "accuracy_pct": 74.7,
+            "accuracy_strict_pct": 74.7,
+            "resolution_rate_pct": 75.5,
+            "precision_pct": 99.0
+          },
+          "journal|B1": {
+            "n": 261,
+            "correct": 183,
+            "correct_strict": 183,
+            "wrong": 9,
+            "unlinked": 69,
+            "error": 0,
+            "accuracy_pct": 70.1,
+            "accuracy_strict_pct": 70.1,
+            "resolution_rate_pct": 73.6,
+            "precision_pct": 95.3
+          },
+          "report|B0": {
+            "n": 38,
+            "correct": 28,
+            "correct_strict": 28,
+            "wrong": 7,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 73.7,
+            "accuracy_strict_pct": 73.7,
+            "resolution_rate_pct": 92.1,
+            "precision_pct": 80.0
+          },
+          "report|B1": {
+            "n": 38,
+            "correct": 30,
+            "correct_strict": 30,
+            "wrong": 2,
+            "unlinked": 6,
+            "error": 0,
+            "accuracy_pct": 78.9,
+            "accuracy_strict_pct": 78.9,
+            "resolution_rate_pct": 84.2,
+            "precision_pct": 93.8
+          },
+          "software_data_web|B0": {
+            "n": 38,
+            "correct": 29,
+            "correct_strict": 29,
+            "wrong": 7,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 76.3,
+            "accuracy_strict_pct": 76.3,
+            "resolution_rate_pct": 94.7,
+            "precision_pct": 80.6
+          },
+          "software_data_web|B1": {
+            "n": 38,
+            "correct": 29,
+            "correct_strict": 29,
+            "wrong": 9,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 76.3,
+            "accuracy_strict_pct": 76.3,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 76.3
+          },
+          "thesis|B0": {
+            "n": 38,
+            "correct": 37,
+            "correct_strict": 37,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 97.4,
+            "accuracy_strict_pct": 97.4,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 100.0
+          },
+          "thesis|B1": {
+            "n": 38,
+            "correct": 38,
+            "correct_strict": 38,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 99,
+            "correct": 99,
+            "correct_strict": 99,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title": {
+            "n": 691,
+            "correct": 642,
+            "correct_strict": 642,
+            "wrong": 49,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 92.9,
+            "accuracy_strict_pct": 92.9,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 92.9
+          },
+          "none": {
+            "n": 157,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 157,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25": {
+            "n": 59,
+            "correct": 46,
+            "correct_strict": 46,
+            "wrong": 13,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 78.0,
+            "accuracy_strict_pct": 78.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 78.0
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 256,
+            "correct": 99,
+            "correct_strict": 99,
+            "wrong": 0,
+            "unlinked": 157,
+            "error": 0,
+            "accuracy_pct": 38.7,
+            "accuracy_strict_pct": 38.7,
+            "resolution_rate_pct": 38.7,
+            "precision_pct": 100.0
+          },
+          "title": {
+            "n": 750,
+            "correct": 688,
+            "correct_strict": 688,
+            "wrong": 62,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 91.7,
+            "accuracy_strict_pct": 91.7,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 91.7
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 99,
+            "correct": 99,
+            "correct_strict": 99,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 691,
+            "correct": 642,
+            "correct_strict": 642,
+            "wrong": 49,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 92.9,
+            "accuracy_strict_pct": 92.9,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 92.9
+          },
+          "none|no_title": {
+            "n": 157,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 157,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25|title": {
+            "n": 59,
+            "correct": 46,
+            "correct_strict": 46,
+            "wrong": 13,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 78.0,
+            "accuracy_strict_pct": 78.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 78.0
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 3,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "arxiv_preprint|title": {
+            "n": 87,
+            "correct": 77,
+            "correct_strict": 77,
+            "wrong": 10,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 88.5,
+            "accuracy_strict_pct": 88.5,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 88.5
+          },
+          "book_chapter|no_title": {
+            "n": 5,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 5,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "book_chapter|title": {
+            "n": 71,
+            "correct": 64,
+            "correct_strict": 64,
+            "wrong": 7,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 90.1,
+            "accuracy_strict_pct": 90.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 90.1
+          },
+          "conference|no_title": {
+            "n": 5,
+            "correct": 1,
+            "correct_strict": 1,
+            "wrong": 0,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 20.0,
+            "accuracy_strict_pct": 20.0,
+            "resolution_rate_pct": 20.0,
+            "precision_pct": 100.0
+          },
+          "conference|title": {
+            "n": 85,
+            "correct": 76,
+            "correct_strict": 76,
+            "wrong": 9,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 89.4,
+            "accuracy_strict_pct": 89.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 89.4
+          },
+          "journal|no_title": {
+            "n": 231,
+            "correct": 98,
+            "correct_strict": 98,
+            "wrong": 0,
+            "unlinked": 133,
+            "error": 0,
+            "accuracy_pct": 42.4,
+            "accuracy_strict_pct": 42.4,
+            "resolution_rate_pct": 42.4,
+            "precision_pct": 100.0
+          },
+          "journal|title": {
+            "n": 291,
+            "correct": 280,
+            "correct_strict": 280,
+            "wrong": 11,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 96.2,
+            "accuracy_strict_pct": 96.2,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 96.2
+          },
+          "report|no_title": {
+            "n": 9,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 9,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "report|title": {
+            "n": 67,
+            "correct": 58,
+            "correct_strict": 58,
+            "wrong": 9,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 86.6,
+            "accuracy_strict_pct": 86.6,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 86.6
+          },
+          "software_data_web|no_title": {
+            "n": 2,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "software_data_web|title": {
+            "n": 74,
+            "correct": 58,
+            "correct_strict": 58,
+            "wrong": 16,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 78.4,
+            "accuracy_strict_pct": 78.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 78.4
+          },
+          "thesis|no_title": {
+            "n": 1,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "thesis|title": {
+            "n": 75,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        }
+      },
+      "absent": {
+        "overall": {
+          "all": {
+            "n": 994,
+            "links": 749,
+            "unlinked": 245,
+            "error": 0,
+            "link_rate_pct": 75.4
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 44,
+            "links": 41,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.2
+          },
+          "arxiv_preprint|B1": {
+            "n": 44,
+            "links": 40,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 90.9
+          },
+          "book_chapter|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "book_chapter|B1": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "conference|B0": {
+            "n": 45,
+            "links": 44,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 97.8
+          },
+          "conference|B1": {
+            "n": 45,
+            "links": 42,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.3
+          },
+          "journal|B0": {
+            "n": 260,
+            "links": 151,
+            "unlinked": 109,
+            "error": 0,
+            "link_rate_pct": 58.1
+          },
+          "journal|B1": {
+            "n": 260,
+            "links": 154,
+            "unlinked": 106,
+            "error": 0,
+            "link_rate_pct": 59.2
+          },
+          "report|B0": {
+            "n": 37,
+            "links": 34,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 91.9
+          },
+          "report|B1": {
+            "n": 37,
+            "links": 30,
+            "unlinked": 7,
+            "error": 0,
+            "link_rate_pct": 81.1
+          },
+          "software_data_web|B0": {
+            "n": 37,
+            "links": 36,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 97.3
+          },
+          "software_data_web|B1": {
+            "n": 37,
+            "links": 37,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "thesis|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "thesis|B1": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title": {
+            "n": 3,
+            "links": 3,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none": {
+            "n": 245,
+            "links": 0,
+            "unlinked": 245,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25": {
+            "n": 745,
+            "links": 745,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 245,
+            "links": 1,
+            "unlinked": 244,
+            "error": 0,
+            "link_rate_pct": 0.4
+          },
+          "title": {
+            "n": 749,
+            "links": 748,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 99.9
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 3,
+            "links": 3,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none|no_title": {
+            "n": 244,
+            "links": 0,
+            "unlinked": 244,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "none|title": {
+            "n": 1,
+            "links": 0,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25|title": {
+            "n": 745,
+            "links": 745,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 7,
+            "links": 0,
+            "unlinked": 7,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "arxiv_preprint|title": {
+            "n": 81,
+            "links": 81,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "book_chapter|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "book_chapter|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "conference|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "conference|title": {
+            "n": 86,
+            "links": 86,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "journal|no_title": {
+            "n": 216,
+            "links": 1,
+            "unlinked": 215,
+            "error": 0,
+            "link_rate_pct": 0.5
+          },
+          "journal|title": {
+            "n": 304,
+            "links": 304,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "report|no_title": {
+            "n": 10,
+            "links": 0,
+            "unlinked": 10,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "report|title": {
+            "n": 64,
+            "links": 64,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "software_data_web|title": {
+            "n": 74,
+            "links": 73,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 98.6
+          },
+          "thesis|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "thesis|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        }
+      },
+      "precision": {
+        "all_entries": {
+          "n": 2000,
+          "links": 1598,
+          "correct": 787,
+          "precision_pct": 49.2
+        },
+        "present_only": {
+          "n": 1006,
+          "links": 849,
+          "correct": 787,
+          "precision_pct": 92.7
+        }
+      },
+      "twins": {
+        "version": {
+          "overall": {
+            "n": 296,
+            "both": 196,
+            "only_first": 51,
+            "only_second": 27,
+            "neither": 22,
+            "twin_accuracy_pct": 83.4,
+            "real_accuracy_pct": 75.3
+          },
+          "by_class": {
+            "arxiv_preprint": {
+              "n": 27,
+              "both": 18,
+              "only_first": 4,
+              "only_second": 1,
+              "neither": 4,
+              "twin_accuracy_pct": 81.5,
+              "real_accuracy_pct": 70.4
+            },
+            "book_chapter": {
+              "n": 21,
+              "both": 12,
+              "only_first": 4,
+              "only_second": 2,
+              "neither": 3,
+              "twin_accuracy_pct": 76.2,
+              "real_accuracy_pct": 66.7
+            },
+            "conference": {
+              "n": 27,
+              "both": 25,
+              "only_first": 1,
+              "only_second": 1,
+              "neither": 0,
+              "twin_accuracy_pct": 96.3,
+              "real_accuracy_pct": 96.3
+            },
+            "journal": {
+              "n": 154,
+              "both": 83,
+              "only_first": 39,
+              "only_second": 20,
+              "neither": 12,
+              "twin_accuracy_pct": 79.2,
+              "real_accuracy_pct": 66.9
+            },
+            "report": {
+              "n": 23,
+              "both": 19,
+              "only_first": 1,
+              "only_second": 1,
+              "neither": 2,
+              "twin_accuracy_pct": 87.0,
+              "real_accuracy_pct": 87.0
+            },
+            "software_data_web": {
+              "n": 22,
+              "both": 21,
+              "only_first": 1,
+              "only_second": 0,
+              "neither": 0,
+              "twin_accuracy_pct": 100.0,
+              "real_accuracy_pct": 95.5
+            },
+            "thesis": {
+              "n": 22,
+              "both": 18,
+              "only_first": 1,
+              "only_second": 2,
+              "neither": 1,
+              "twin_accuracy_pct": 86.4,
+              "real_accuracy_pct": 90.9
+            }
+          }
+        },
+        "strict": {
+          "overall": {
+            "n": 296,
+            "both": 195,
+            "only_first": 51,
+            "only_second": 26,
+            "neither": 24,
+            "twin_accuracy_pct": 83.1,
+            "real_accuracy_pct": 74.7
+          },
+          "by_class": {
+            "arxiv_preprint": {
+              "n": 27,
+              "both": 17,
+              "only_first": 4,
+              "only_second": 1,
+              "neither": 5,
+              "twin_accuracy_pct": 77.8,
+              "real_accuracy_pct": 66.7
+            },
+            "book_chapter": {
+              "n": 21,
+              "both": 12,
+              "only_first": 4,
+              "only_second": 2,
+              "neither": 3,
+              "twin_accuracy_pct": 76.2,
+              "real_accuracy_pct": 66.7
+            },
+            "conference": {
+              "n": 27,
+              "both": 25,
+              "only_first": 1,
+              "only_second": 1,
+              "neither": 0,
+              "twin_accuracy_pct": 96.3,
+              "real_accuracy_pct": 96.3
+            },
+            "journal": {
+              "n": 154,
+              "both": 83,
+              "only_first": 39,
+              "only_second": 19,
+              "neither": 13,
+              "twin_accuracy_pct": 79.2,
+              "real_accuracy_pct": 66.2
+            },
+            "report": {
+              "n": 23,
+              "both": 19,
+              "only_first": 1,
+              "only_second": 1,
+              "neither": 2,
+              "twin_accuracy_pct": 87.0,
+              "real_accuracy_pct": 87.0
+            },
+            "software_data_web": {
+              "n": 22,
+              "both": 21,
+              "only_first": 1,
+              "only_second": 0,
+              "neither": 0,
+              "twin_accuracy_pct": 100.0,
+              "real_accuracy_pct": 95.5
+            },
+            "thesis": {
+              "n": 22,
+              "both": 18,
+              "only_first": 1,
+              "only_second": 2,
+              "neither": 1,
+              "twin_accuracy_pct": 86.4,
+              "real_accuracy_pct": 90.9
+            }
+          }
+        },
+        "excluded_pairs": {
+          "n": 4,
+          "entry_ids": [
+            "twin-0000#b0 / 2407.19742#d741fcfdf42c4e062b21df13db2986aed60836fe",
+            "twin-0006#b6 / 2207.12205#bb67fd9fea4990d1db42a66405b2fc572801ef9e",
+            "twin-0019#b7 / 2207.12205#ef4855121413d0b8f995a1d46c04e461a77f1653",
+            "twin-0028#b8 / 2112.04343#cb7b358121e7b47881b2998d65afed1b060d5461"
+          ]
+        }
+      }
+    },
+    "llama": {
+      "present": {
+        "overall": {
+          "all": {
+            "n": 1006,
+            "correct": 758,
+            "correct_strict": 758,
+            "wrong": 94,
+            "unlinked": 154,
+            "error": 0,
+            "accuracy_pct": 75.3,
+            "accuracy_strict_pct": 75.3,
+            "resolution_rate_pct": 84.7,
+            "precision_pct": 89.0
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 45,
+            "correct": 41,
+            "correct_strict": 41,
+            "wrong": 4,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 91.1,
+            "accuracy_strict_pct": 91.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 91.1
+          },
+          "arxiv_preprint|B1": {
+            "n": 45,
+            "correct": 35,
+            "correct_strict": 35,
+            "wrong": 7,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 77.8,
+            "accuracy_strict_pct": 77.8,
+            "resolution_rate_pct": 93.3,
+            "precision_pct": 83.3
+          },
+          "book_chapter|B0": {
+            "n": 38,
+            "correct": 34,
+            "correct_strict": 34,
+            "wrong": 3,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 89.5,
+            "accuracy_strict_pct": 89.5,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 91.9
+          },
+          "book_chapter|B1": {
+            "n": 38,
+            "correct": 30,
+            "correct_strict": 30,
+            "wrong": 4,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 78.9,
+            "accuracy_strict_pct": 78.9,
+            "resolution_rate_pct": 89.5,
+            "precision_pct": 88.2
+          },
+          "conference|B0": {
+            "n": 45,
+            "correct": 39,
+            "correct_strict": 39,
+            "wrong": 4,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 86.7,
+            "accuracy_strict_pct": 86.7,
+            "resolution_rate_pct": 95.6,
+            "precision_pct": 90.7
+          },
+          "conference|B1": {
+            "n": 45,
+            "correct": 38,
+            "correct_strict": 38,
+            "wrong": 5,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 84.4,
+            "accuracy_strict_pct": 84.4,
+            "resolution_rate_pct": 95.6,
+            "precision_pct": 88.4
+          },
+          "journal|B0": {
+            "n": 261,
+            "correct": 181,
+            "correct_strict": 181,
+            "wrong": 15,
+            "unlinked": 65,
+            "error": 0,
+            "accuracy_pct": 69.3,
+            "accuracy_strict_pct": 69.3,
+            "resolution_rate_pct": 75.1,
+            "precision_pct": 92.3
+          },
+          "journal|B1": {
+            "n": 261,
+            "correct": 171,
+            "correct_strict": 171,
+            "wrong": 24,
+            "unlinked": 66,
+            "error": 0,
+            "accuracy_pct": 65.5,
+            "accuracy_strict_pct": 65.5,
+            "resolution_rate_pct": 74.7,
+            "precision_pct": 87.7
+          },
+          "report|B0": {
+            "n": 38,
+            "correct": 28,
+            "correct_strict": 28,
+            "wrong": 7,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 73.7,
+            "accuracy_strict_pct": 73.7,
+            "resolution_rate_pct": 92.1,
+            "precision_pct": 80.0
+          },
+          "report|B1": {
+            "n": 38,
+            "correct": 30,
+            "correct_strict": 30,
+            "wrong": 4,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 78.9,
+            "accuracy_strict_pct": 78.9,
+            "resolution_rate_pct": 89.5,
+            "precision_pct": 88.2
+          },
+          "software_data_web|B0": {
+            "n": 38,
+            "correct": 29,
+            "correct_strict": 29,
+            "wrong": 7,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 76.3,
+            "accuracy_strict_pct": 76.3,
+            "resolution_rate_pct": 94.7,
+            "precision_pct": 80.6
+          },
+          "software_data_web|B1": {
+            "n": 38,
+            "correct": 27,
+            "correct_strict": 27,
+            "wrong": 10,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 71.1,
+            "accuracy_strict_pct": 71.1,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 73.0
+          },
+          "thesis|B0": {
+            "n": 38,
+            "correct": 37,
+            "correct_strict": 37,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 97.4,
+            "accuracy_strict_pct": 97.4,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 100.0
+          },
+          "thesis|B1": {
+            "n": 38,
+            "correct": 38,
+            "correct_strict": 38,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 75,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title": {
+            "n": 706,
+            "correct": 638,
+            "correct_strict": 638,
+            "wrong": 68,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 90.4,
+            "accuracy_strict_pct": 90.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 90.4
+          },
+          "none": {
+            "n": 154,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 154,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25": {
+            "n": 71,
+            "correct": 45,
+            "correct_strict": 45,
+            "wrong": 26,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 63.4,
+            "accuracy_strict_pct": 63.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 63.4
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 229,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 154,
+            "error": 0,
+            "accuracy_pct": 32.8,
+            "accuracy_strict_pct": 32.8,
+            "resolution_rate_pct": 32.8,
+            "precision_pct": 100.0
+          },
+          "title": {
+            "n": 777,
+            "correct": 683,
+            "correct_strict": 683,
+            "wrong": 94,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 87.9,
+            "accuracy_strict_pct": 87.9,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 87.9
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 75,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 706,
+            "correct": 638,
+            "correct_strict": 638,
+            "wrong": 68,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 90.4,
+            "accuracy_strict_pct": 90.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 90.4
+          },
+          "none|no_title": {
+            "n": 154,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 154,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25|title": {
+            "n": 71,
+            "correct": 45,
+            "correct_strict": 45,
+            "wrong": 26,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 63.4,
+            "accuracy_strict_pct": 63.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 63.4
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 3,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "arxiv_preprint|title": {
+            "n": 87,
+            "correct": 76,
+            "correct_strict": 76,
+            "wrong": 11,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 87.4,
+            "accuracy_strict_pct": 87.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 87.4
+          },
+          "book_chapter|no_title": {
+            "n": 5,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 5,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "book_chapter|title": {
+            "n": 71,
+            "correct": 64,
+            "correct_strict": 64,
+            "wrong": 7,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 90.1,
+            "accuracy_strict_pct": 90.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 90.1
+          },
+          "conference|no_title": {
+            "n": 5,
+            "correct": 1,
+            "correct_strict": 1,
+            "wrong": 0,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 20.0,
+            "accuracy_strict_pct": 20.0,
+            "resolution_rate_pct": 20.0,
+            "precision_pct": 100.0
+          },
+          "conference|title": {
+            "n": 85,
+            "correct": 76,
+            "correct_strict": 76,
+            "wrong": 9,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 89.4,
+            "accuracy_strict_pct": 89.4,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 89.4
+          },
+          "journal|no_title": {
+            "n": 205,
+            "correct": 74,
+            "correct_strict": 74,
+            "wrong": 0,
+            "unlinked": 131,
+            "error": 0,
+            "accuracy_pct": 36.1,
+            "accuracy_strict_pct": 36.1,
+            "resolution_rate_pct": 36.1,
+            "precision_pct": 100.0
+          },
+          "journal|title": {
+            "n": 317,
+            "correct": 278,
+            "correct_strict": 278,
+            "wrong": 39,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 87.7,
+            "accuracy_strict_pct": 87.7,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 87.7
+          },
+          "report|no_title": {
+            "n": 7,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 7,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "report|title": {
+            "n": 69,
+            "correct": 58,
+            "correct_strict": 58,
+            "wrong": 11,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 84.1,
+            "accuracy_strict_pct": 84.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 84.1
+          },
+          "software_data_web|no_title": {
+            "n": 3,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "software_data_web|title": {
+            "n": 73,
+            "correct": 56,
+            "correct_strict": 56,
+            "wrong": 17,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 76.7,
+            "accuracy_strict_pct": 76.7,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 76.7
+          },
+          "thesis|no_title": {
+            "n": 1,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "thesis|title": {
+            "n": 75,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        }
+      },
+      "absent": {
+        "overall": {
+          "all": {
+            "n": 994,
+            "links": 777,
+            "unlinked": 217,
+            "error": 0,
+            "link_rate_pct": 78.2
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 44,
+            "links": 41,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.2
+          },
+          "arxiv_preprint|B1": {
+            "n": 44,
+            "links": 40,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 90.9
+          },
+          "book_chapter|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "book_chapter|B1": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "conference|B0": {
+            "n": 45,
+            "links": 44,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 97.8
+          },
+          "conference|B1": {
+            "n": 45,
+            "links": 42,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.3
+          },
+          "journal|B0": {
+            "n": 260,
+            "links": 165,
+            "unlinked": 95,
+            "error": 0,
+            "link_rate_pct": 63.5
+          },
+          "journal|B1": {
+            "n": 260,
+            "links": 169,
+            "unlinked": 91,
+            "error": 0,
+            "link_rate_pct": 65.0
+          },
+          "report|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "report|B1": {
+            "n": 37,
+            "links": 29,
+            "unlinked": 8,
+            "error": 0,
+            "link_rate_pct": 78.4
+          },
+          "software_data_web|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "software_data_web|B1": {
+            "n": 37,
+            "links": 37,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "thesis|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "thesis|B1": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title": {
+            "n": 18,
+            "links": 18,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none": {
+            "n": 217,
+            "links": 0,
+            "unlinked": 217,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25": {
+            "n": 758,
+            "links": 758,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 215,
+            "links": 1,
+            "unlinked": 214,
+            "error": 0,
+            "link_rate_pct": 0.5
+          },
+          "title": {
+            "n": 779,
+            "links": 776,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 99.6
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 18,
+            "links": 18,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none|no_title": {
+            "n": 214,
+            "links": 0,
+            "unlinked": 214,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "none|title": {
+            "n": 3,
+            "links": 0,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25|title": {
+            "n": 758,
+            "links": 758,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 7,
+            "links": 0,
+            "unlinked": 7,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "arxiv_preprint|title": {
+            "n": 81,
+            "links": 81,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "book_chapter|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "book_chapter|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "conference|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "conference|title": {
+            "n": 86,
+            "links": 86,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "journal|no_title": {
+            "n": 186,
+            "links": 1,
+            "unlinked": 185,
+            "error": 0,
+            "link_rate_pct": 0.5
+          },
+          "journal|title": {
+            "n": 334,
+            "links": 333,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 99.7
+          },
+          "report|no_title": {
+            "n": 10,
+            "links": 0,
+            "unlinked": 10,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "report|title": {
+            "n": 64,
+            "links": 64,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "software_data_web|title": {
+            "n": 74,
+            "links": 72,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 97.3
+          },
+          "thesis|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "thesis|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        }
+      },
+      "precision": {
+        "all_entries": {
+          "n": 2000,
+          "links": 1629,
+          "correct": 758,
+          "precision_pct": 46.5
+        },
+        "present_only": {
+          "n": 1006,
+          "links": 852,
+          "correct": 758,
+          "precision_pct": 89.0
+        }
+      }
+    },
+    "grobid": {
+      "present": {
+        "overall": {
+          "all": {
+            "n": 1006,
+            "correct": 767,
+            "correct_strict": 767,
+            "wrong": 69,
+            "unlinked": 170,
+            "error": 0,
+            "accuracy_pct": 76.2,
+            "accuracy_strict_pct": 76.2,
+            "resolution_rate_pct": 83.1,
+            "precision_pct": 91.7
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 45,
+            "correct": 41,
+            "correct_strict": 41,
+            "wrong": 3,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 91.1,
+            "accuracy_strict_pct": 91.1,
+            "resolution_rate_pct": 97.8,
+            "precision_pct": 93.2
+          },
+          "arxiv_preprint|B1": {
+            "n": 45,
+            "correct": 34,
+            "correct_strict": 34,
+            "wrong": 7,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 75.6,
+            "accuracy_strict_pct": 75.6,
+            "resolution_rate_pct": 91.1,
+            "precision_pct": 82.9
+          },
+          "book_chapter|B0": {
+            "n": 38,
+            "correct": 33,
+            "correct_strict": 33,
+            "wrong": 3,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 86.8,
+            "accuracy_strict_pct": 86.8,
+            "resolution_rate_pct": 94.7,
+            "precision_pct": 91.7
+          },
+          "book_chapter|B1": {
+            "n": 38,
+            "correct": 27,
+            "correct_strict": 27,
+            "wrong": 5,
+            "unlinked": 6,
+            "error": 0,
+            "accuracy_pct": 71.1,
+            "accuracy_strict_pct": 71.1,
+            "resolution_rate_pct": 84.2,
+            "precision_pct": 84.4
+          },
+          "conference|B0": {
+            "n": 45,
+            "correct": 39,
+            "correct_strict": 39,
+            "wrong": 4,
+            "unlinked": 2,
+            "error": 0,
+            "accuracy_pct": 86.7,
+            "accuracy_strict_pct": 86.7,
+            "resolution_rate_pct": 95.6,
+            "precision_pct": 90.7
+          },
+          "conference|B1": {
+            "n": 45,
+            "correct": 37,
+            "correct_strict": 37,
+            "wrong": 7,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 82.2,
+            "accuracy_strict_pct": 82.2,
+            "resolution_rate_pct": 97.8,
+            "precision_pct": 84.1
+          },
+          "journal|B0": {
+            "n": 261,
+            "correct": 193,
+            "correct_strict": 193,
+            "wrong": 2,
+            "unlinked": 66,
+            "error": 0,
+            "accuracy_pct": 73.9,
+            "accuracy_strict_pct": 73.9,
+            "resolution_rate_pct": 74.7,
+            "precision_pct": 99.0
+          },
+          "journal|B1": {
+            "n": 261,
+            "correct": 179,
+            "correct_strict": 179,
+            "wrong": 13,
+            "unlinked": 69,
+            "error": 0,
+            "accuracy_pct": 68.6,
+            "accuracy_strict_pct": 68.6,
+            "resolution_rate_pct": 73.6,
+            "precision_pct": 93.2
+          },
+          "report|B0": {
+            "n": 38,
+            "correct": 26,
+            "correct_strict": 26,
+            "wrong": 7,
+            "unlinked": 5,
+            "error": 0,
+            "accuracy_pct": 68.4,
+            "accuracy_strict_pct": 68.4,
+            "resolution_rate_pct": 86.8,
+            "precision_pct": 78.8
+          },
+          "report|B1": {
+            "n": 38,
+            "correct": 28,
+            "correct_strict": 28,
+            "wrong": 4,
+            "unlinked": 6,
+            "error": 0,
+            "accuracy_pct": 73.7,
+            "accuracy_strict_pct": 73.7,
+            "resolution_rate_pct": 84.2,
+            "precision_pct": 87.5
+          },
+          "software_data_web|B0": {
+            "n": 38,
+            "correct": 28,
+            "correct_strict": 28,
+            "wrong": 6,
+            "unlinked": 4,
+            "error": 0,
+            "accuracy_pct": 73.7,
+            "accuracy_strict_pct": 73.7,
+            "resolution_rate_pct": 89.5,
+            "precision_pct": 82.4
+          },
+          "software_data_web|B1": {
+            "n": 38,
+            "correct": 27,
+            "correct_strict": 27,
+            "wrong": 8,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 71.1,
+            "accuracy_strict_pct": 71.1,
+            "resolution_rate_pct": 92.1,
+            "precision_pct": 77.1
+          },
+          "thesis|B0": {
+            "n": 38,
+            "correct": 37,
+            "correct_strict": 37,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 97.4,
+            "accuracy_strict_pct": 97.4,
+            "resolution_rate_pct": 97.4,
+            "precision_pct": 100.0
+          },
+          "thesis|B1": {
+            "n": 38,
+            "correct": 38,
+            "correct_strict": 38,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 101,
+            "correct": 101,
+            "correct_strict": 101,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title": {
+            "n": 628,
+            "correct": 583,
+            "correct_strict": 583,
+            "wrong": 45,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 92.8,
+            "accuracy_strict_pct": 92.8,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 92.8
+          },
+          "none": {
+            "n": 170,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 170,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25": {
+            "n": 107,
+            "correct": 83,
+            "correct_strict": 83,
+            "wrong": 24,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 77.6,
+            "accuracy_strict_pct": 77.6,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 77.6
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 271,
+            "correct": 101,
+            "correct_strict": 101,
+            "wrong": 0,
+            "unlinked": 170,
+            "error": 0,
+            "accuracy_pct": 37.3,
+            "accuracy_strict_pct": 37.3,
+            "resolution_rate_pct": 37.3,
+            "precision_pct": 100.0
+          },
+          "title": {
+            "n": 735,
+            "correct": 666,
+            "correct_strict": 666,
+            "wrong": 69,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 90.6,
+            "accuracy_strict_pct": 90.6,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 90.6
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 101,
+            "correct": 101,
+            "correct_strict": 101,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 628,
+            "correct": 583,
+            "correct_strict": 583,
+            "wrong": 45,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 92.8,
+            "accuracy_strict_pct": 92.8,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 92.8
+          },
+          "none|no_title": {
+            "n": 170,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 170,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "title_bm25|title": {
+            "n": 107,
+            "correct": 83,
+            "correct_strict": 83,
+            "wrong": 24,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 77.6,
+            "accuracy_strict_pct": 77.6,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 77.6
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 5,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 5,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "arxiv_preprint|title": {
+            "n": 85,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 10,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 88.2,
+            "accuracy_strict_pct": 88.2,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 88.2
+          },
+          "book_chapter|no_title": {
+            "n": 8,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 8,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "book_chapter|title": {
+            "n": 68,
+            "correct": 60,
+            "correct_strict": 60,
+            "wrong": 8,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 88.2,
+            "accuracy_strict_pct": 88.2,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 88.2
+          },
+          "conference|no_title": {
+            "n": 4,
+            "correct": 1,
+            "correct_strict": 1,
+            "wrong": 0,
+            "unlinked": 3,
+            "error": 0,
+            "accuracy_pct": 25.0,
+            "accuracy_strict_pct": 25.0,
+            "resolution_rate_pct": 25.0,
+            "precision_pct": 100.0
+          },
+          "conference|title": {
+            "n": 86,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 11,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 87.2,
+            "accuracy_strict_pct": 87.2,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 87.2
+          },
+          "journal|no_title": {
+            "n": 235,
+            "correct": 100,
+            "correct_strict": 100,
+            "wrong": 0,
+            "unlinked": 135,
+            "error": 0,
+            "accuracy_pct": 42.6,
+            "accuracy_strict_pct": 42.6,
+            "resolution_rate_pct": 42.6,
+            "precision_pct": 100.0
+          },
+          "journal|title": {
+            "n": 287,
+            "correct": 272,
+            "correct_strict": 272,
+            "wrong": 15,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 94.8,
+            "accuracy_strict_pct": 94.8,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 94.8
+          },
+          "report|no_title": {
+            "n": 11,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 11,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "report|title": {
+            "n": 65,
+            "correct": 54,
+            "correct_strict": 54,
+            "wrong": 11,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 83.1,
+            "accuracy_strict_pct": 83.1,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 83.1
+          },
+          "software_data_web|no_title": {
+            "n": 7,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 7,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "software_data_web|title": {
+            "n": 69,
+            "correct": 55,
+            "correct_strict": 55,
+            "wrong": 14,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 79.7,
+            "accuracy_strict_pct": 79.7,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 79.7
+          },
+          "thesis|no_title": {
+            "n": 1,
+            "correct": 0,
+            "correct_strict": 0,
+            "wrong": 0,
+            "unlinked": 1,
+            "error": 0,
+            "accuracy_pct": 0.0,
+            "accuracy_strict_pct": 0.0,
+            "resolution_rate_pct": 0.0,
+            "precision_pct": null
+          },
+          "thesis|title": {
+            "n": 75,
+            "correct": 75,
+            "correct_strict": 75,
+            "wrong": 0,
+            "unlinked": 0,
+            "error": 0,
+            "accuracy_pct": 100.0,
+            "accuracy_strict_pct": 100.0,
+            "resolution_rate_pct": 100.0,
+            "precision_pct": 100.0
+          }
+        }
+      },
+      "absent": {
+        "overall": {
+          "all": {
+            "n": 994,
+            "links": 742,
+            "unlinked": 252,
+            "error": 0,
+            "link_rate_pct": 74.6
+          }
+        },
+        "type_bin": {
+          "arxiv_preprint|B0": {
+            "n": 44,
+            "links": 41,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.2
+          },
+          "arxiv_preprint|B1": {
+            "n": 44,
+            "links": 40,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 90.9
+          },
+          "book_chapter|B0": {
+            "n": 37,
+            "links": 34,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 91.9
+          },
+          "book_chapter|B1": {
+            "n": 37,
+            "links": 33,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 89.2
+          },
+          "conference|B0": {
+            "n": 45,
+            "links": 44,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 97.8
+          },
+          "conference|B1": {
+            "n": 45,
+            "links": 42,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 93.3
+          },
+          "journal|B0": {
+            "n": 260,
+            "links": 150,
+            "unlinked": 110,
+            "error": 0,
+            "link_rate_pct": 57.7
+          },
+          "journal|B1": {
+            "n": 260,
+            "links": 156,
+            "unlinked": 104,
+            "error": 0,
+            "link_rate_pct": 60.0
+          },
+          "report|B0": {
+            "n": 37,
+            "links": 34,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 91.9
+          },
+          "report|B1": {
+            "n": 37,
+            "links": 28,
+            "unlinked": 9,
+            "error": 0,
+            "link_rate_pct": 75.7
+          },
+          "software_data_web|B0": {
+            "n": 37,
+            "links": 34,
+            "unlinked": 3,
+            "error": 0,
+            "link_rate_pct": 91.9
+          },
+          "software_data_web|B1": {
+            "n": 37,
+            "links": 36,
+            "unlinked": 1,
+            "error": 0,
+            "link_rate_pct": 97.3
+          },
+          "thesis|B0": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          },
+          "thesis|B1": {
+            "n": 37,
+            "links": 35,
+            "unlinked": 2,
+            "error": 0,
+            "link_rate_pct": 94.6
+          }
+        },
+        "step": {
+          "biblio": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title": {
+            "n": 3,
+            "links": 3,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none": {
+            "n": 252,
+            "links": 0,
+            "unlinked": 252,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25": {
+            "n": 738,
+            "links": 738,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "title": {
+          "no_title": {
+            "n": 253,
+            "links": 1,
+            "unlinked": 252,
+            "error": 0,
+            "link_rate_pct": 0.4
+          },
+          "title": {
+            "n": 741,
+            "links": 741,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "step_title": {
+          "biblio|no_title": {
+            "n": 1,
+            "links": 1,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "exact_title|title": {
+            "n": 3,
+            "links": 3,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "none|no_title": {
+            "n": 252,
+            "links": 0,
+            "unlinked": 252,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "title_bm25|title": {
+            "n": 738,
+            "links": 738,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        },
+        "type_title": {
+          "arxiv_preprint|no_title": {
+            "n": 7,
+            "links": 0,
+            "unlinked": 7,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "arxiv_preprint|title": {
+            "n": 81,
+            "links": 81,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "book_chapter|no_title": {
+            "n": 7,
+            "links": 0,
+            "unlinked": 7,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "book_chapter|title": {
+            "n": 67,
+            "links": 67,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "conference|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "conference|title": {
+            "n": 86,
+            "links": 86,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "journal|no_title": {
+            "n": 215,
+            "links": 1,
+            "unlinked": 214,
+            "error": 0,
+            "link_rate_pct": 0.5
+          },
+          "journal|title": {
+            "n": 305,
+            "links": 305,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "report|no_title": {
+            "n": 12,
+            "links": 0,
+            "unlinked": 12,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "report|title": {
+            "n": 62,
+            "links": 62,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "software_data_web|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "software_data_web|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          },
+          "thesis|no_title": {
+            "n": 4,
+            "links": 0,
+            "unlinked": 4,
+            "error": 0,
+            "link_rate_pct": 0.0
+          },
+          "thesis|title": {
+            "n": 70,
+            "links": 70,
+            "unlinked": 0,
+            "error": 0,
+            "link_rate_pct": 100.0
+          }
+        }
+      },
+      "precision": {
+        "all_entries": {
+          "n": 2000,
+          "links": 1578,
+          "correct": 767,
+          "precision_pct": 48.6
+        },
+        "present_only": {
+          "n": 1006,
+          "links": 836,
+          "correct": 767,
+          "precision_pct": 91.7
+        }
+      }
+    }
+  },
+  "pairs": {
+    "gemma vs llama": {
+      "present_version": {
+        "overall": {
+          "n": 1006,
+          "both": 755,
+          "only_first": 32,
+          "only_second": 3,
+          "neither": 216
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 76,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 64,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 77,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 13
+          },
+          "journal": {
+            "n": 522,
+            "both": 351,
+            "only_first": 27,
+            "only_second": 1,
+            "neither": 143
+          },
+          "report": {
+            "n": 76,
+            "both": 58,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 2,
+            "neither": 16
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "present_strict": {
+        "overall": {
+          "n": 1006,
+          "both": 755,
+          "only_first": 32,
+          "only_second": 3,
+          "neither": 216
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 76,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 64,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 77,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 13
+          },
+          "journal": {
+            "n": 522,
+            "both": 351,
+            "only_first": 27,
+            "only_second": 1,
+            "neither": 143
+          },
+          "report": {
+            "n": 76,
+            "both": 58,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 2,
+            "neither": 16
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "absent_links": {
+        "overall": {
+          "n": 994,
+          "both": 746,
+          "only_first": 3,
+          "only_second": 31,
+          "neither": 214
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 88,
+            "both": 81,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 7
+          },
+          "book_chapter": {
+            "n": 74,
+            "both": 70,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          },
+          "conference": {
+            "n": 90,
+            "both": 86,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          },
+          "journal": {
+            "n": 520,
+            "both": 305,
+            "only_first": 0,
+            "only_second": 29,
+            "neither": 186
+          },
+          "report": {
+            "n": 74,
+            "both": 62,
+            "only_first": 2,
+            "only_second": 2,
+            "neither": 8
+          },
+          "software_data_web": {
+            "n": 74,
+            "both": 72,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 1
+          },
+          "thesis": {
+            "n": 74,
+            "both": 70,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          }
+        }
+      }
+    },
+    "gemma vs grobid": {
+      "present_version": {
+        "overall": {
+          "n": 1006,
+          "both": 761,
+          "only_first": 26,
+          "only_second": 6,
+          "neither": 213
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 60,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 12
+          },
+          "journal": {
+            "n": 522,
+            "both": 370,
+            "only_first": 8,
+            "only_second": 2,
+            "neither": 142
+          },
+          "report": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 52,
+            "only_first": 6,
+            "only_second": 3,
+            "neither": 15
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "present_strict": {
+        "overall": {
+          "n": 1006,
+          "both": 761,
+          "only_first": 26,
+          "only_second": 6,
+          "neither": 213
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 60,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 12
+          },
+          "journal": {
+            "n": 522,
+            "both": 370,
+            "only_first": 8,
+            "only_second": 2,
+            "neither": 142
+          },
+          "report": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 52,
+            "only_first": 6,
+            "only_second": 3,
+            "neither": 15
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "absent_links": {
+        "overall": {
+          "n": 994,
+          "both": 738,
+          "only_first": 11,
+          "only_second": 4,
+          "neither": 241
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 88,
+            "both": 81,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 7
+          },
+          "book_chapter": {
+            "n": 74,
+            "both": 67,
+            "only_first": 3,
+            "only_second": 0,
+            "neither": 4
+          },
+          "conference": {
+            "n": 90,
+            "both": 86,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          },
+          "journal": {
+            "n": 520,
+            "both": 302,
+            "only_first": 3,
+            "only_second": 4,
+            "neither": 211
+          },
+          "report": {
+            "n": 74,
+            "both": 62,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 10
+          },
+          "software_data_web": {
+            "n": 74,
+            "both": 70,
+            "only_first": 3,
+            "only_second": 0,
+            "neither": 1
+          },
+          "thesis": {
+            "n": 74,
+            "both": 70,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          }
+        }
+      }
+    },
+    "llama vs grobid": {
+      "present_version": {
+        "overall": {
+          "n": 1006,
+          "both": 736,
+          "only_first": 22,
+          "only_second": 31,
+          "neither": 217
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 74,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 60,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 12
+          },
+          "journal": {
+            "n": 522,
+            "both": 347,
+            "only_first": 5,
+            "only_second": 25,
+            "neither": 145
+          },
+          "report": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 51,
+            "only_first": 5,
+            "only_second": 4,
+            "neither": 16
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "present_strict": {
+        "overall": {
+          "n": 1006,
+          "both": 736,
+          "only_first": 22,
+          "only_second": 31,
+          "neither": 217
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 90,
+            "both": 74,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 13
+          },
+          "book_chapter": {
+            "n": 76,
+            "both": 60,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 12
+          },
+          "conference": {
+            "n": 90,
+            "both": 75,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 12
+          },
+          "journal": {
+            "n": 522,
+            "both": 347,
+            "only_first": 5,
+            "only_second": 25,
+            "neither": 145
+          },
+          "report": {
+            "n": 76,
+            "both": 54,
+            "only_first": 4,
+            "only_second": 0,
+            "neither": 18
+          },
+          "software_data_web": {
+            "n": 76,
+            "both": 51,
+            "only_first": 5,
+            "only_second": 4,
+            "neither": 16
+          },
+          "thesis": {
+            "n": 76,
+            "both": 75,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 1
+          }
+        }
+      },
+      "absent_links": {
+        "overall": {
+          "n": 994,
+          "both": 738,
+          "only_first": 39,
+          "only_second": 4,
+          "neither": 213
+        },
+        "by_type": {
+          "arxiv_preprint": {
+            "n": 88,
+            "both": 81,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 7
+          },
+          "book_chapter": {
+            "n": 74,
+            "both": 67,
+            "only_first": 3,
+            "only_second": 0,
+            "neither": 4
+          },
+          "conference": {
+            "n": 90,
+            "both": 86,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          },
+          "journal": {
+            "n": 520,
+            "both": 303,
+            "only_first": 31,
+            "only_second": 3,
+            "neither": 183
+          },
+          "report": {
+            "n": 74,
+            "both": 62,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 10
+          },
+          "software_data_web": {
+            "n": 74,
+            "both": 69,
+            "only_first": 3,
+            "only_second": 1,
+            "neither": 1
+          },
+          "thesis": {
+            "n": 74,
+            "both": 70,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 4
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-16 01:01:01
+  Workflow ID: 87ffb33e-3fc3-40dd-bd0d-acd72143b913
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile --rerun-triggers mtime -c 2 results/index -d <workroot>/run-synth-llama-extract-1P54k5 --configfile <workroot>/run-synth-llama-extract-1P54k5/config.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <workroot>/run-synth-llama-extract-1P54k5
+  Config file(s): [PosixPath('<workroot>/run-synth-llama-extract-1P54k5/config.yaml')]
+  Config MD5: d28ed10b17ae34a62017181940877668
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job            count
+-----------  -------
+corpus_hash        1
+index              1
+total              2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:01 2026]
+localrule corpus_hash:
+    input: <openalex-root>
+    output: results/corpus_hash.txt
+    jobid: 2
+    benchmark: results/benchmarks/corpus_hash.tsv
+    reason: Missing output files: results/corpus_hash.txt
+    threads: 2
+    resources: tmpdir=/tmp
+[Mon Nov 16 01:01:24 2026]
+Finished jobid: 2 (Rule: corpus_hash)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 16 01:01:24 2026]
+localrule index:
+    input: <openalex-root>, results/corpus_hash.txt, <repo>/tools/index-builder/target/release/index-builder, <repo>/tools/index-builder/Cargo.toml
+    output: results/index
+    jobid: 0
+    benchmark: results/benchmarks/index.tsv
+    reason: Missing output files: results/index; Input files updated by another job: results/corpus_hash.txt
+    threads: 2
+    resources: tmpdir=/tmp
+index: builder tantivy-0.26.2+builder-1, corpus 90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b
+index: hit
+[Mon Nov 16 01:01:25 2026]
+Finished jobid: 0 (Rule: index)
+2 of 2 steps (100%) done
+Complete log(s): <workroot>/run-synth-llama-extract-1P54k5/.snakemake/log/2026-11-16T010101.453528.snakemake.log
+Elapsed time: 0:00:23.618526

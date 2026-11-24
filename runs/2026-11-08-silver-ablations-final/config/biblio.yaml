@@ -1,0 +1,19 @@
+# gemma, step biblio alone, on the HPC silver test split, cache-only:
+# no endpoint, answers from a copy of the RW4-M store llm-cache-test.
+in_dir: <repo>/runs/2026-11-04-silver-hpc/chain-test/input/in
+out_dir: <openalex-root>/run-silverabl-final-JoS43X/out/biblio/run
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: <openalex-root>/run-silverabl-final-JoS43X/llm-cache
+  cache_store: sqlite
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.0
+keep_top_k: true
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15
+steps:
+  - retrieval: biblio

@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Gamow-Hartree-Fock-Bogoliubov method: Representation of quasiparticles with Berggren sets of wave functions</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Michel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Matsuyanagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Stoitsov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. C</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="44319" to="44320" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>

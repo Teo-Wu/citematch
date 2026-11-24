@@ -1,0 +1,46 @@
+{
+  "label": "test89, release 2024, layer unarxive2024_falcon",
+  "scores": {
+    "all": {
+      "n": 89,
+      "released": {
+        "correct": 0,
+        "wrong": 0,
+        "unlinked": 89,
+        "strict_correct": 0,
+        "accuracy": {
+          "value": 0.0,
+          "low": 3.469446951953614e-18,
+          "high": 0.04137654523625252
+        }
+      },
+      "citematch": {
+        "correct": 75,
+        "wrong": 4,
+        "unlinked": 10,
+        "strict_correct": 68,
+        "accuracy": {
+          "value": 0.8426966292134831,
+          "low": 0.7531121499312459,
+          "high": 0.9039219033337944
+        }
+      },
+      "paired": {
+        "both_correct": 0,
+        "only_citematch": 75,
+        "only_released": 0,
+        "neither": 14
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 89,
+      "joined": 89,
+      "joined_share": 1.0,
+      "status": {
+        "found": 89
+      }
+    }
+  }
+}

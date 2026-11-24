@@ -1,0 +1,21 @@
+{
+  "commit": "3587bd6b72e77dc57a19ad4c1cb0c30b743dc863",
+  "seed": 42,
+  "corpus_hash": "90d2e3510ac62985e8db95296922f4b701139374e7e6a7e91e6d6728a660494b",
+  "inputs": {
+    "targets.jsonl": "ccbd1d151c032deba4cec814954c41f7ef6f2e07c5a2cab6cf5e69de346dde1b",
+    "profiles.jsonl": "4afcc2457896ebf5f2cf99e9dd9e498583c8e04f0617e0090754860c18a02e34"
+  },
+  "outputs": {
+    "in/2023/synth.jsonl": "049e0f31cc6d84790f5a5611d5d9465c0b31f02ec806d643c1784c37b54a19ef",
+    "in/2024/synth.jsonl": "72705854611b75bab5f805532a002ff6ac4e0e19a111ced3eb6a806d500f9d8e",
+    "gold/labels.jsonl": "2b97e3ef7444b75ebd2ce132ce8da8dd4bacf82024e5c0e76e02a2bf914ae64c",
+    "gold/expected.jsonl": "133d45a0ba15ebd39c8065562aae46f2deaece83eea50b66c58a3c9e69ffb425",
+    "strata.jsonl": "0a144cc030f1490ef4f38f5a8ab22c3700d61d2e9c81c02bf6613e1aa8a3ca0b",
+    "records.jsonl": "2f61771a60f8b26c20168e2e503342c754762b2671395fdc2c6ef59cfb7f6582",
+    "counts.json": "f1c35e88fbc88e0847ae181678e32acc67641a66396e2f73332ae0d764641b29",
+    "sources.jsonl": "e29c96803b7c42120a1504f3273f9ffad7a11523bde6b570d4db36d004a2e7cc",
+    "silver_entries.txt": "7fdca4505859c967183ae7bc04bd29078bbd19139e1b4407ffd750e9b6923778"
+  },
+  "entries": 300
+}

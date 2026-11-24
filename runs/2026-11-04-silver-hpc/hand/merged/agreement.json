@@ -1,0 +1,72 @@
+{
+  "judges": [
+    "judgeA",
+    "judgeB",
+    "judgeC"
+  ],
+  "items": 288,
+  "unanimous": 252,
+  "unanimous_share": 0.875,
+  "kept_positive": 164,
+  "kept_negative": 84,
+  "unanimous_unsure": 4,
+  "disagreements": 36,
+  "pairwise_agreement": {
+    "judgeA|judgeB": 0.90625,
+    "judgeA|judgeC": 0.9340277777777778,
+    "judgeB|judgeC": 0.8958333333333334
+  },
+  "version_aware": true,
+  "fleiss_kappa": 0.9006433728960258,
+  "fleiss_kappa_categories": 0.8280148703887508,
+  "by_flag": {
+    "old_style": {
+      "items": 100,
+      "kept": 82,
+      "disagreed": 18,
+      "agree_judgeA|judgeB": 84,
+      "agree_judgeA|judgeC": 94,
+      "agree_judgeB|judgeC": 86
+    },
+    "negative_cue": {
+      "items": 59,
+      "kept": 56,
+      "disagreed": 3,
+      "agree_judgeA|judgeB": 56,
+      "agree_judgeA|judgeC": 57,
+      "agree_judgeB|judgeC": 57
+    },
+    "book_chapter": {
+      "items": 50,
+      "kept": 37,
+      "disagreed": 10,
+      "agree_judgeA|judgeB": 45,
+      "agree_judgeA|judgeC": 42,
+      "agree_judgeB|judgeC": 41
+    },
+    "web": {
+      "items": 20,
+      "kept": 20,
+      "disagreed": 0,
+      "agree_judgeA|judgeB": 20,
+      "agree_judgeA|judgeC": 20,
+      "agree_judgeB|judgeC": 20
+    },
+    "report": {
+      "items": 29,
+      "kept": 24,
+      "disagreed": 4,
+      "agree_judgeA|judgeB": 26,
+      "agree_judgeA|judgeC": 27,
+      "agree_judgeB|judgeC": 25
+    },
+    "thesis": {
+      "items": 30,
+      "kept": 29,
+      "disagreed": 1,
+      "agree_judgeA|judgeB": 30,
+      "agree_judgeA|judgeC": 29,
+      "agree_judgeB|judgeC": 29
+    }
+  }
+}

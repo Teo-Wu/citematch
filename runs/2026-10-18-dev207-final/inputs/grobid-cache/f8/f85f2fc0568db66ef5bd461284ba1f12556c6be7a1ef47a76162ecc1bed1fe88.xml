@@ -1,0 +1,22 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">A note on the local Lipschitz triviality of values of complex polynomial functions</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fernandes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Grandjean</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Soares</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Math. Z</title>
+		<imprint>
+			<biblScope unit="volume">296</biblScope>
+			<biblScope unit="page" from="861" to="874" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>

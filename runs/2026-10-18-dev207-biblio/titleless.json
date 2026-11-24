@@ -1,0 +1,460 @@
+{
+ "llama": {
+  "n_titleless": 38,
+  "n_searched": 13,
+  "n_found": 8,
+  "n_gold_in_candidates": 6,
+  "linked": 8,
+  "correct": 6,
+  "strict": 6,
+  "wrong": 2,
+  "records": [
+   {
+    "entry_id": "quant-ph/0509049#6c3fc8a8738bc777e62f9bf1aa2682e14b10e851",
+    "cited": [
+     [
+      "A. Anfossi",
+      "P. Giorda",
+      "A. Montorsi",
+      "F. Traversa"
+     ],
+     2005
+    ],
+    "found": [
+     [
+      [
+       "Alberto Anfossi",
+       "Paolo Giorda",
+       "Arianna Montorsi",
+       "Fabio L. Traversa"
+      ],
+      2005,
+      "Two-Point Versus Multipartite Entanglement in Quantum Phase Transitions"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "1202.2639#2990f5033b9d2df9f2f37fb83dc7ac4dd2023988",
+    "cited": [
+     [
+      "R. Raussendorf",
+      "J. Harrington",
+      "K. Goyal"
+     ],
+     2007
+    ],
+    "found": [
+     [
+      [
+       "Robert Raussendorf",
+       "J Harrington",
+       "Kumar Goyal"
+      ],
+      2007,
+      "Topological fault-tolerance in cluster state quantum computation"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1204.6271#a1eb94176f5c7614f5544fdb5cea2140c40ad69e",
+    "cited": [
+     [
+      "M. M. Wilde",
+      "P. Hayden",
+      "S. Guha"
+     ],
+     2012
+    ],
+    "found": [
+     [
+      [
+       "Mark M. Wilde",
+       "Patrick M. Hayden",
+       "Saikat Guha"
+      ],
+      2012,
+      "Information Trade-Offs for Optical Quantum Communication"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1209.0119#5dd8d4fb3e6413fe595d9876c2f877dbc739701b",
+    "cited": [
+     [
+      "D. Gottesman"
+     ],
+     1996
+    ],
+    "found": [
+     [
+      [
+       "Daniel Gottesman"
+      ],
+      1996,
+      "Class of quantum error-correcting codes saturating the quantum Hamming bound"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "1210.5681#273208810e3a3ba094015671581493a3c1a582a8",
+    "cited": [
+     [
+      "H. Halvorson"
+     ],
+     2004
+    ],
+    "found": [
+     [
+      [
+       "Hans Halvorson"
+      ],
+      2004,
+      "Remote preparation of arbitrary ensembles and quantum bit commitment"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1805.00586#0641fa1b6a1950f06fdb5f14751d1a7a59afb823",
+    "cited": [
+     [
+      "A. Mostafazadeh"
+     ],
+     2002
+    ],
+    "found": [
+     [
+      [
+       "Ali Mostafazadeh"
+      ],
+      2002,
+      "Pseudo-Hermiticity versus PT symmetry: The necessary condition for the reality of the spectrum of a non-Hermitian Hamiltonian"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1811.03988#fd9b84a78ba780c75e4cf876ae436a2cd464d9f3",
+    "cited": [
+     [
+      "Osterloh A",
+      "Amico L",
+      "Falci G",
+      "Fazio R"
+     ],
+     2002
+    ],
+    "found": [
+     [
+      [
+       "Andreas Osterloh",
+       "Luigi Amico A",
+       "G. Falci",
+       "G. Falci"
+      ],
+      2002,
+      "Scaling of entanglement close to a quantum phase transition"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1811.03988#d2d538e115ec0eeb385a339127d037ab936eca41",
+    "cited": [
+     [
+      "Maletinsky P",
+      "Hong S",
+      "Grinolds M S",
+      "Hausmann B",
+      "Lukin M D",
+      "Walsworth R L",
+      "Loncar M",
+      "Yacoby A"
+     ],
+     2012
+    ],
+    "found": [
+     [
+      [
+       "Patrick Maletinsky",
+       "Sungkun Hong",
+       "M. S. Grinolds",
+       "Birgit Hausmann",
+       "Mikhail D. Lukin",
+       "Ronald Lee Walsworth",
+       "Marco Loncar",
+       "Amir Yacoby"
+      ],
+      2012,
+      "A robust scanning diamond sensor for nanoscale imaging with single nitrogen-vacancy centres"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   }
+  ]
+ },
+ "gemma": {
+  "n_titleless": 41,
+  "n_searched": 14,
+  "n_found": 10,
+  "n_gold_in_candidates": 6,
+  "linked": 10,
+  "correct": 6,
+  "strict": 6,
+  "wrong": 4,
+  "records": [
+   {
+    "entry_id": "quant-ph/0505175#dbea85717536a1897999cc685d9102bb65500aa7",
+    "cited": [
+     [
+      "G.J.Milburn"
+     ],
+     1991
+    ],
+    "found": [
+     [
+      [
+       "Gerard J Milburn"
+      ],
+      1991,
+      "Intrinsic decoherence in quantum mechanics"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "quant-ph/0506170#f2359c647937f9593c7c12ccb5ff986de9dc04ec",
+    "cited": [
+     [
+      "P. Badzia̧g",
+      "M. Horodecki",
+      "A. Sen",
+      "U. Sen"
+     ],
+     2003
+    ],
+    "found": [
+     [
+      [
+       "Piotr Badziąg",
+       "Michał Horodecki",
+       "Aditi Sen",
+       "Ujjwal Sen"
+      ],
+      2003,
+      "Locally Accessible Information: How Much Can the Parties Gain by Cooperating?"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "quant-ph/0509049#6c3fc8a8738bc777e62f9bf1aa2682e14b10e851",
+    "cited": [
+     [
+      "A. Anfossi",
+      "P. Giorda",
+      "A. Montorsi",
+      "F. Traversa"
+     ],
+     2005
+    ],
+    "found": [
+     [
+      [
+       "Alberto Anfossi",
+       "Paolo Giorda",
+       "Arianna Montorsi",
+       "Fabio L. Traversa"
+      ],
+      2005,
+      "Two-Point Versus Multipartite Entanglement in Quantum Phase Transitions"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "1202.2639#2990f5033b9d2df9f2f37fb83dc7ac4dd2023988",
+    "cited": [
+     [
+      "R. Raussendorf",
+      "J. Harrington",
+      "K. Goyal"
+     ],
+     2007
+    ],
+    "found": [
+     [
+      [
+       "Robert Raussendorf",
+       "J Harrington",
+       "Kumar Goyal"
+      ],
+      2007,
+      "Topological fault-tolerance in cluster state quantum computation"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1204.6271#a1eb94176f5c7614f5544fdb5cea2140c40ad69e",
+    "cited": [
+     [
+      "M. M. Wilde",
+      "P. Hayden",
+      "S. Guha"
+     ],
+     2012
+    ],
+    "found": [
+     [
+      [
+       "Mark M. Wilde",
+       "Patrick M. Hayden",
+       "Saikat Guha"
+      ],
+      2012,
+      "Information Trade-Offs for Optical Quantum Communication"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1209.0119#5dd8d4fb3e6413fe595d9876c2f877dbc739701b",
+    "cited": [
+     [
+      "D. Gottesman"
+     ],
+     1996
+    ],
+    "found": [
+     [
+      [
+       "Daniel Gottesman"
+      ],
+      1996,
+      "Class of quantum error-correcting codes saturating the quantum Hamming bound"
+     ]
+    ],
+    "linked": true,
+    "correct": false
+   },
+   {
+    "entry_id": "1210.5681#273208810e3a3ba094015671581493a3c1a582a8",
+    "cited": [
+     [
+      "H. Halvorson"
+     ],
+     2004
+    ],
+    "found": [
+     [
+      [
+       "Hans Halvorson"
+      ],
+      2004,
+      "Remote preparation of arbitrary ensembles and quantum bit commitment"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1805.00586#0641fa1b6a1950f06fdb5f14751d1a7a59afb823",
+    "cited": [
+     [
+      "A. Mostafazadeh"
+     ],
+     2002
+    ],
+    "found": [
+     [
+      [
+       "Ali Mostafazadeh"
+      ],
+      2002,
+      "Pseudo-Hermiticity versus PT symmetry: The necessary condition for the reality of the spectrum of a non-Hermitian Hamiltonian"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1811.03988#fd9b84a78ba780c75e4cf876ae436a2cd464d9f3",
+    "cited": [
+     [
+      "Osterloh A",
+      "Amico L",
+      "Falci G",
+      "Fazio R"
+     ],
+     2002
+    ],
+    "found": [
+     [
+      [
+       "Andreas Osterloh",
+       "Luigi Amico A",
+       "G. Falci",
+       "G. Falci"
+      ],
+      2002,
+      "Scaling of entanglement close to a quantum phase transition"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   },
+   {
+    "entry_id": "1811.03988#d2d538e115ec0eeb385a339127d037ab936eca41",
+    "cited": [
+     [
+      "Maletinsky P",
+      "Hong S",
+      "Grinolds M S",
+      "Hausmann B",
+      "Lukin M D",
+      "Walsworth R L",
+      "Loncar M",
+      "Yacoby A"
+     ],
+     2012
+    ],
+    "found": [
+     [
+      [
+       "Patrick Maletinsky",
+       "Sungkun Hong",
+       "M. S. Grinolds",
+       "Birgit Hausmann",
+       "Mikhail D. Lukin",
+       "Ronald Lee Walsworth",
+       "Marco Loncar",
+       "Amir Yacoby"
+      ],
+      2012,
+      "A robust scanning diamond sensor for nanoscale imaging with single nitrogen-vacancy centres"
+     ]
+    ],
+    "linked": true,
+    "correct": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Nonlinear quantum optimization algorithms via efficient ising model encodings</title>
+		<author>
+			<persName><forename type="first">Taylor</forename><forename type="middle">L</forename><surname>Patti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jean</forename><surname>Kossaifi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Anima</forename><surname>Anandkumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Susanne</forename><forename type="middle">F</forename><surname>Yelin</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>

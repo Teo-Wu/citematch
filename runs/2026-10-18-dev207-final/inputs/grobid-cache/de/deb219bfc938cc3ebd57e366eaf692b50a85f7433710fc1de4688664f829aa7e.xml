@@ -1,0 +1,13 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">G</forename><surname>La Guardia</surname></persName>
+		</author>
+		<title level="m">Quantum Error Correction: Symmetric, Asymmetric, Synchronizable, and Convolutional Codes</title>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer International Publishing</publisher>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>

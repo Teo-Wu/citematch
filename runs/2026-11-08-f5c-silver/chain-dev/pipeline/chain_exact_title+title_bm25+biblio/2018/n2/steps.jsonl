@@ -1,0 +1,20 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.16640058300254168, "entries_in": 17, "ok": 3, "no_match": 14, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 35.489086407000286, "entries_in": 14, "ok": 7, "no_match": 7, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.0002690740002435632, "entries_in": 7, "ok": 0, "no_match": 7, "error": 0}
+{"kind": "entry", "entry_id": "1801.04019#149c044a960251227fbde99406a824b46fa3870a", "decided_by": null}
+{"kind": "entry", "entry_id": "1802.06820#5f2d0e28590b0f7f92777ac153e5c518981c5cec", "decided_by": null}
+{"kind": "entry", "entry_id": "1802.06820#aac8ef3b76bf5dcfa43765ed1a0eb23d1c8be108", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1802.10070#9fd4c4d11820bd5cec96f0de65a2f7ad2ccc4f07", "decided_by": null}
+{"kind": "entry", "entry_id": "1803.10638#1b2d0b876fef82646ed5445079a4ec443ee1ac4c", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1803.10638#83bfef20d06042bc28ec4ff15089ce361ef886ac", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1803.10638#c8e5f7ae7c3df928d419d5929a49b2c28ac69bb2", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1803.10638#d54aa5b60ccb9fb4af4c9739d49b5caa254b1b93", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1804.07994#ed1571ec4f71362edccc57e0c1d9a9e47f1ebdeb", "decided_by": null}
+{"kind": "entry", "entry_id": "1805.01746#a4c89b4b816aff6b115ba2e7e1e8b2ab8612567a", "decided_by": null}
+{"kind": "entry", "entry_id": "1806.01879#0029cb2ab014b020792fc8f16866e9e7eaf6d0bf", "decided_by": null}
+{"kind": "entry", "entry_id": "1807.06701#90bd6359381cba6de596a9d91780f9f2a8b0f65c", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1807.07677#1f5549700f4f2052a6ec16e0cf3f086558c93705", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1807.07677#2145f567b13e48d30f8e706139360c784946d7b6", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1807.07677#8eb95b5f69da3b09d02169a1f48121d7eb352702", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1807.07677#d3c9530f51f0327893e90ae899caeaaf9baba014", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1808.04697#87a146ef20b2bded5cdeb3993db5ba7c25efea6a", "decided_by": null}

@@ -1,0 +1,17 @@
+# gemma, steps: biblio. No endpoint: only stored answers.
+in_dir: <repo>/data/test89/in
+out_dir: <openalex-root>/run-test89final-s2mdn4/gemma/out/biblio/run
+openalex: <openalex-root>/works-v6
+extract:
+  prompt_version: 1
+  model: google/gemma-4-26B-A4B-it
+  cache_dir: <repo>/data/test89/llm-cache
+top_k: 50
+use_resolve_ids: false
+max_error_ratio: 0.0
+keep_top_k: true
+log_level: info
+index_cache_dir: <openalex-root>/index-cache
+index_threads: 15
+steps:
+  - retrieval: biblio

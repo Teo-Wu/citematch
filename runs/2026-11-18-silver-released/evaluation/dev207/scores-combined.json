@@ -1,0 +1,46 @@
+{
+  "label": "dev207, release 2024, layer combined",
+  "scores": {
+    "all": {
+      "n": 207,
+      "released": {
+        "correct": 164,
+        "wrong": 4,
+        "unlinked": 39,
+        "strict_correct": 141,
+        "accuracy": {
+          "value": 0.7922705314009661,
+          "low": 0.7319281045562942,
+          "high": 0.8419628212454571
+        }
+      },
+      "citematch": {
+        "correct": 164,
+        "wrong": 11,
+        "unlinked": 32,
+        "strict_correct": 147,
+        "accuracy": {
+          "value": 0.7922705314009661,
+          "low": 0.7319281045562942,
+          "high": 0.8419628212454571
+        }
+      },
+      "paired": {
+        "both_correct": 132,
+        "only_citematch": 32,
+        "only_released": 32,
+        "neither": 11
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 207,
+      "joined": 207,
+      "joined_share": 1.0,
+      "status": {
+        "found": 207
+      }
+    }
+  }
+}

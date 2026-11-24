@@ -1,0 +1,1 @@
+{"text": "{\"title\": \"Microsoft dialogue challenge: Building end-to-end task-completion dialogue systems\", \"authors\": [\"Li, X.\", \"Panda, S.\", \"Liu, J.\", \"Gao, J.\"], \"venue\": \"arXiv preprint\", \"year\": 2018}", "model": "meta-llama/Llama-3.3-70B-Instruct", "system_fingerprint": "vllm-0.27.1-d3a3902c"}

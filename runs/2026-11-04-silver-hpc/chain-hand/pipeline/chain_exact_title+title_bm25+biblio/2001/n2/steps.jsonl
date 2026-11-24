@@ -1,0 +1,6 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.0001538680080557242, "entries_in": 3, "ok": 0, "no_match": 3, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 5.9161000535823405e-05, "entries_in": 3, "ok": 0, "no_match": 3, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.00033467699540778995, "entries_in": 3, "ok": 0, "no_match": 3, "error": 0}
+{"kind": "entry", "entry_id": "astro-ph/0106200#712c030b28889bd41e183b9ac8ab66f7350123f3", "decided_by": null}
+{"kind": "entry", "entry_id": "physics/0104033#e75d2bfe68398b39495dcc281541c574732b7581", "decided_by": null}
+{"kind": "entry", "entry_id": "physics/0104033#ef1a87ae98de616d51909af4b64ea1ab96e4df43", "decided_by": null}

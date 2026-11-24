@@ -1,0 +1,1 @@
+{"text": "{\n  \"title\": \"Tying word vectors and word classifiers: A loss framework for language modeling\",\n  \"authors\": [\n    \"Hakan Inan\",\n    \"Khashayar Khosravi\",\n    \"Richard Socher\"\n  ],\n  \"venue\": \"arXiv preprint\",\n  \"year\": 2016\n}", "model": "google/gemma-4-26B-A4B-it", "system_fingerprint": "vllm-0.28.0-a2f15034"}

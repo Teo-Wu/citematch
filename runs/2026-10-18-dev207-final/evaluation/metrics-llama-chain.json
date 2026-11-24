@@ -1,0 +1,36 @@
+{
+  "n": 207,
+  "n_ok": 177,
+  "n_no_match": 30,
+  "n_error": 0,
+  "n_missing": 0,
+  "accuracy_version_aware": {
+    "value": 0.7971014492753623,
+    "low": 0.7371358221725307,
+    "high": 0.8462409040556959
+  },
+  "accuracy_strict": {
+    "value": 0.7198067632850241,
+    "low": 0.655051079020784,
+    "high": 0.7765528403838389
+  },
+  "n_entries": 207,
+  "labels_sha256": "6f2fe1f4e784b97dcd489d32bb196e27738737a0d4a5302164da42ea43c39a7a",
+  "classes_sha256": "974cbbea5ff1b73c7c8e8d5b5277347106a7ab2548a3190e52ebf6ca0318e3cc",
+  "buckets_sha256": "d4316f54b1e56292f7b190b67bd5e29866e52b270c8e743a91771094d172aaa3",
+  "entries_sha256": {
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2005/dev207/entries.jsonl": "21f784e2a01b8a642d4a84492389ad1d6292f01419cd7c01a42bae2ef2d3c828",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2012/dev207/entries.jsonl": "fc941753a8f0bc0dc4d094d7da5c5c3dc4ba36f552a48fc87503d1f889ab23d2",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2018/dev207/entries.jsonl": "23abe8fb363b1572dcc8fd113853ad7f24262175bb75c490fbcadf3c1414231f",
+    "runs/2026-10-18-dev207-final/pipeline/gemma/prep/2022/dev207/entries.jsonl": "6f763cd55729533e026c52f156114746690c3e7d369d8c6ff0093b095c5fca51"
+  },
+  "decisions_sha256": {
+    "runs/2026-10-18-dev207-final/pipeline/llama/chain_exact_title+title_bm25+biblio/2005/dev207/decisions.jsonl": "e2581cbc0cbe121ee568639a39fa874b85c91355c6f9a34799c700a9f3f0d730",
+    "runs/2026-10-18-dev207-final/pipeline/llama/chain_exact_title+title_bm25+biblio/2012/dev207/decisions.jsonl": "a0856050d580aea8e2536e307409240a72551ae60e53b74ebfd07e864793be9e",
+    "runs/2026-10-18-dev207-final/pipeline/llama/chain_exact_title+title_bm25+biblio/2018/dev207/decisions.jsonl": "655fa01fbca7582c81f57fb4431595577dc6e57c4d0fd70857e5c9f3d17b2062",
+    "runs/2026-10-18-dev207-final/pipeline/llama/chain_exact_title+title_bm25+biblio/2022/dev207/decisions.jsonl": "51cfb0b9b55700ef4e793fb56780e750cd885ce62949f82bb9f63c98c78a8df0"
+  },
+  "alias_map_sha256": "81507b41effb7d168a3453b54b2050b17a3fce6fe8e5198a267b1289501b934d",
+  "n_gold_entries_mapped": 94,
+  "n_gold_ids_mapped": 93
+}

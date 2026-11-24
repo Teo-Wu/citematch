@@ -1,0 +1,46 @@
+{
+  "label": "test89, release 2024, layer unarxive2022",
+  "scores": {
+    "all": {
+      "n": 89,
+      "released": {
+        "correct": 55,
+        "wrong": 1,
+        "unlinked": 33,
+        "strict_correct": 48,
+        "accuracy": {
+          "value": 0.6179775280898876,
+          "low": 0.5141411986237105,
+          "high": 0.7120508525003197
+        }
+      },
+      "citematch": {
+        "correct": 75,
+        "wrong": 4,
+        "unlinked": 10,
+        "strict_correct": 68,
+        "accuracy": {
+          "value": 0.8426966292134831,
+          "low": 0.7531121499312459,
+          "high": 0.9039219033337944
+        }
+      },
+      "paired": {
+        "both_correct": 51,
+        "only_citematch": 24,
+        "only_released": 4,
+        "neither": 10
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "requested": 89,
+      "joined": 89,
+      "joined_share": 1.0,
+      "status": {
+        "found": 89
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<biblStruct >
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ramsauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schäfl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lehner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Seidl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Widrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Adler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gruber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Holzleitner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pavlović</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Sandve</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>Hopfield networks is all you need. arXiv preprint</note>
+</biblStruct>

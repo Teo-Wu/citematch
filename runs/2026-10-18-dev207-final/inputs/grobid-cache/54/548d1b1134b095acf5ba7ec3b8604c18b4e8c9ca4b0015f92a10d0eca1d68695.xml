@@ -1,0 +1,19 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">The Algebraic Bethe Ansatz for rational braid-monoid lattice models</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Martins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">B</forename><surname>Ramos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucl. Phys. B</title>
+		<imprint>
+			<biblScope unit="volume">500</biblScope>
+			<biblScope unit="page" from="579" to="620" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>

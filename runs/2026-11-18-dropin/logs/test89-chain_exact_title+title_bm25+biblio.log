@@ -1,0 +1,227 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-18 17:54:33
+  Workflow ID: ea425498-a4e7-4ad4-b5ec-ad5efd667a73
+  Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+  Host: <host>
+  User: <user>
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 (main, Sep  1 2026, 14:18:09) [Clang 22.1.3 ]
+  Command: .venv/bin/snakemake -s Snakefile -c 15 all -d <work>/test89 --configfile <work>/test89.yaml
+  Snakefile: <repo>/Snakefile
+  Base directory: <repo>
+  Run directory: <repo>
+  Working directory: <work>/test89
+  Config file(s): [PosixPath('<work>/test89.yaml')]
+  Config MD5: 560d2cc86d9655c0dc96d45c1482dc7d
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 15
+Rules claiming more threads will be scaled down.
+Job stats:
+job         count
+--------  -------
+extract         4
+retrieve        4
+export          4
+all             1
+total          13
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Wed Nov 18 17:54:33 2026]
+localrule extract:
+    input: <work>/test89.yaml, results/prep/2018/test89/entries.jsonl, results/resolve_ids/2018/test89/resolved.jsonl
+    output: results/extract/2018/test89/extractions.jsonl
+    jobid: 18
+    benchmark: results/benchmarks/extract/2018/test89.tsv
+    reason: Missing output files: results/extract/2018/test89/extractions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:33 2026]
+localrule extract:
+    input: <work>/test89.yaml, results/prep/2005/test89/entries.jsonl, results/resolve_ids/2005/test89/resolved.jsonl
+    output: results/extract/2005/test89/extractions.jsonl
+    jobid: 23
+    benchmark: results/benchmarks/extract/2005/test89.tsv
+    reason: Missing output files: results/extract/2005/test89/extractions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:33 2026]
+localrule extract:
+    input: <work>/test89.yaml, results/prep/2022/test89/entries.jsonl, results/resolve_ids/2022/test89/resolved.jsonl
+    output: results/extract/2022/test89/extractions.jsonl
+    jobid: 13
+    benchmark: results/benchmarks/extract/2022/test89.tsv
+    reason: Missing output files: results/extract/2022/test89/extractions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:33 2026]
+localrule extract:
+    input: <work>/test89.yaml, results/prep/2012/test89/entries.jsonl, results/resolve_ids/2012/test89/resolved.jsonl
+    output: results/extract/2012/test89/extractions.jsonl
+    jobid: 4
+    benchmark: results/benchmarks/extract/2012/test89.tsv
+    reason: Missing output files: results/extract/2012/test89/extractions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+model service 429, retry 1 of 8 in 60.0 s
+[Wed Nov 18 17:54:34 2026]
+Finished jobid: 23 (Rule: extract)
+1 of 13 steps (8%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:34 2026]
+localrule retrieve:
+    input: <work>/test89.yaml, results/prep/2005/test89/entries.jsonl, results/extract/2005/test89/extractions.jsonl, results/resolve_ids/2005/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/test89/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2005/test89/retrievals.jsonl
+    jobid: 22
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2005/test89.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl; Input files updated by another job: results/extract/2005/test89/extractions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:35 2026]
+Finished jobid: 22 (Rule: retrieve)
+2 of 13 steps (15%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:54:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/test89/in/2005/test89.jsonl, results/prep/2005/test89/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2005/test89.jsonl
+    jobid: 20
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2005/test89.tsv
+    reason: Missing output files: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2005/test89.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl
+    wildcards: year=2005, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:54:35 2026]
+Finished jobid: 20 (Rule: export)
+3 of 13 steps (23%) done
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 4 (Rule: extract)
+4 of 13 steps (31%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:35 2026]
+localrule retrieve:
+    input: <work>/test89.yaml, results/prep/2012/test89/entries.jsonl, results/extract/2012/test89/extractions.jsonl, results/resolve_ids/2012/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2012/test89/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2012/test89/retrievals.jsonl
+    jobid: 3
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2012/test89.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl; Input files updated by another job: results/extract/2012/test89/extractions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+model service 429, retry 2 of 8 in 5.0 s
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 3 (Rule: retrieve)
+5 of 13 steps (38%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/test89/in/2012/test89.jsonl, results/prep/2012/test89/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2012/test89.jsonl
+    jobid: 1
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2012/test89.tsv
+    reason: Missing output files: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2012/test89.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl
+    wildcards: year=2012, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 1 (Rule: export)
+6 of 13 steps (46%) done
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 18 (Rule: extract)
+7 of 13 steps (54%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:35 2026]
+localrule retrieve:
+    input: <work>/test89.yaml, results/prep/2018/test89/entries.jsonl, results/extract/2018/test89/extractions.jsonl, results/resolve_ids/2018/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/test89/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2018/test89/retrievals.jsonl
+    jobid: 17
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2018/test89.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl; Input files updated by another job: results/extract/2018/test89/extractions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 17 (Rule: retrieve)
+8 of 13 steps (62%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:35 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/test89/in/2018/test89.jsonl, results/prep/2018/test89/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2018/test89.jsonl
+    jobid: 15
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2018/test89.tsv
+    reason: Missing output files: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2018/test89.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl
+    wildcards: year=2018, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:35 2026]
+Finished jobid: 15 (Rule: export)
+9 of 13 steps (69%) done
+[Wed Nov 18 17:55:41 2026]
+Finished jobid: 13 (Rule: extract)
+10 of 13 steps (77%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:41 2026]
+localrule retrieve:
+    input: <work>/test89.yaml, results/prep/2022/test89/entries.jsonl, results/extract/2022/test89/extractions.jsonl, results/resolve_ids/2022/test89/resolved.jsonl, results/index, results/corpus_hash.txt
+    output: results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/test89/steps.jsonl, results/chain_exact_title+title_bm25+biblio/2022/test89/retrievals.jsonl
+    jobid: 12
+    benchmark: results/benchmarks/retrieve/chain_exact_title+title_bm25+biblio/2022/test89.tsv
+    reason: Missing output files: results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl; Input files updated by another job: results/extract/2022/test89/extractions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:42 2026]
+Finished jobid: 12 (Rule: retrieve)
+11 of 13 steps (85%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:42 2026]
+localrule export:
+    input: <repo>/runs/2026-11-18-dropin/inputs/test89/in/2022/test89.jsonl, results/prep/2022/test89/entries.jsonl, results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl, results/index, results/corpus_hash.txt
+    output: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2022/test89.jsonl
+    jobid: 10
+    benchmark: results/benchmarks/export/chain_exact_title+title_bm25+biblio/2022/test89.tsv
+    reason: Missing output files: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2022/test89.jsonl; Input files updated by another job: results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl
+    wildcards: year=2022, chunk=test89
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:42 2026]
+Finished jobid: 10 (Rule: export)
+12 of 13 steps (92%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Wed Nov 18 17:55:42 2026]
+localrule all:
+    input: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2012/test89.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2022/test89.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2018/test89.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2005/test89.jsonl, results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl
+    jobid: 0
+    reason: Input files updated by another job: <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2022/test89.jsonl, results/chain_exact_title+title_bm25+biblio/2018/test89/decisions.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2012/test89.jsonl, results/chain_exact_title+title_bm25+biblio/2022/test89/decisions.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2005/test89.jsonl, <work>/test89/out/chain_exact_title+title_bm25+biblio/run/2018/test89.jsonl, results/chain_exact_title+title_bm25+biblio/2012/test89/decisions.jsonl, results/chain_exact_title+title_bm25+biblio/2005/test89/decisions.jsonl
+    resources: tmpdir=/tmp
+[Wed Nov 18 17:55:42 2026]
+Finished jobid: 0 (Rule: all)
+13 of 13 steps (100%) done
+Complete log(s): <work>/test89/.snakemake/log/2026-11-18T175433.894733.snakemake.log
+Elapsed time: 0:01:08.508349

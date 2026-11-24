@@ -1,0 +1,18 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">Lev</forename><surname>Borisov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Andrei</forename><surname>Căldăraru</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alexander</forename><surname>Perry</surname></persName>
+		</author>
+		<title level="m">Intersections of two Grassmannians in {{formula:0170b025-e9d5-4a83-9bd</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Arxiv preprint</note>
+</biblStruct>

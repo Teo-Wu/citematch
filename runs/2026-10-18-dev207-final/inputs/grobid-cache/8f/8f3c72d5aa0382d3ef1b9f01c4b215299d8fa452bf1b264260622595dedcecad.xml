@@ -1,0 +1,14 @@
+<biblStruct >
+	<monogr>
+		<title level="m" type="main">Precomputed real-time texture synthesis with Markovian generative adversarial networks</title>
+		<author>
+			<persName><forename type="first">Chuan</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Michael</forename><surname>Wand</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>

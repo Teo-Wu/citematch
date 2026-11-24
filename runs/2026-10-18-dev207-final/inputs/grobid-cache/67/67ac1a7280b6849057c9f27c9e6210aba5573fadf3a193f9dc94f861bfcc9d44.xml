@@ -1,0 +1,24 @@
+<biblStruct >
+	<analytic>
+		<title level="a" type="main">Advancing the software systems of environmental knowledge infrastructures</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Stocker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Terrestrial Ecosystem Research Infrastructures: Challenges and Opportunities</title>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Chabbi</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Loescher</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Boca Raton, FL</addrLine></address></meeting>
+		<imprint>
+			<publisher>CRC Press</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="399" to="423" />
+		</imprint>
+	</monogr>
+</biblStruct>

@@ -1,0 +1,27 @@
+Correct links, version-aware and strict: synthetic set, present references
+
+variant                      type                       n   version-aware          strict
+gemma                        all                    1,006     787  78.23 %     787  78.23 %
+gemma                        arxiv_preprint            90      77  85.56 %      77  85.56 %
+gemma                        book_chapter              76      64  84.21 %      64  84.21 %
+gemma                        conference                90      77  85.56 %      77  85.56 %
+gemma                        journal                  522     378  72.41 %     378  72.41 %
+gemma                        report                    76      58  76.32 %      58  76.32 %
+gemma                        software_data_web         76      58  76.32 %      58  76.32 %
+gemma                        thesis                    76      75  98.68 %      75  98.68 %
+llama                        all                    1,006     758  75.35 %     758  75.35 %
+llama                        arxiv_preprint            90      76  84.44 %      76  84.44 %
+llama                        book_chapter              76      64  84.21 %      64  84.21 %
+llama                        conference                90      77  85.56 %      77  85.56 %
+llama                        journal                  522     352  67.43 %     352  67.43 %
+llama                        report                    76      58  76.32 %      58  76.32 %
+llama                        software_data_web         76      56  73.68 %      56  73.68 %
+llama                        thesis                    76      75  98.68 %      75  98.68 %
+grobid                       all                    1,006     767  76.24 %     767  76.24 %
+grobid                       arxiv_preprint            90      75  83.33 %      75  83.33 %
+grobid                       book_chapter              76      60  78.95 %      60  78.95 %
+grobid                       conference                90      76  84.44 %      76  84.44 %
+grobid                       journal                  522     372  71.26 %     372  71.26 %
+grobid                       report                    76      54  71.05 %      54  71.05 %
+grobid                       software_data_web         76      55  72.37 %      55  72.37 %
+grobid                       thesis                    76      75  98.68 %      75  98.68 %

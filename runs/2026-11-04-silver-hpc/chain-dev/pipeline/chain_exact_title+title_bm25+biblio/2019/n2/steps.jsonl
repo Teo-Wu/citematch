@@ -1,0 +1,20 @@
+{"kind": "step", "step": "exact_title", "seconds": 0.3366645200003404, "entries_in": 17, "ok": 6, "no_match": 11, "error": 0}
+{"kind": "step", "step": "title_bm25", "seconds": 44.01660555700073, "entries_in": 11, "ok": 5, "no_match": 6, "error": 0}
+{"kind": "step", "step": "biblio", "seconds": 0.000569555995753035, "entries_in": 6, "ok": 0, "no_match": 6, "error": 0}
+{"kind": "entry", "entry_id": "1901.00138#553bd54f606478dc968d1c8163225c391db56a9a", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1901.00685#4d1b86146ef49871da51e1961de8594c8b2e0a9f", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1901.01002#86fd0bb1b98b5d8562db2ffdd1b986a9f55fc2d7", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1904.05197#b545a84968d86da0c6a1c638d5d1902ea7cd05ad", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1904.05197#bbcf32dc07ddfd7a991fac3d0a00c5984bda22fb", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1905.10075#b17e5720f292b69f24bc6bf6d089369c1a3682f3", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1905.10075#d4d64dcb39207bc38acf5908c1ec97aaea2dd172", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1905.10075#f3fe23549ecd768a557c159a81e45bd29bc3d457", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1910.06862#ae08e3bbdcc94651bde1aaacb5f3c259ac4a64f5", "decided_by": null}
+{"kind": "entry", "entry_id": "1911.10649#40d2457667d3ca0c9887dd9dff4ae8c41eb078d9", "decided_by": "exact_title"}
+{"kind": "entry", "entry_id": "1911.10649#7b71933a6424aa1a6eadecf6881134423b43ecf3", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1912.06140#4ebdf33a6a08a15a7eeb3bfecf3070659d768479", "decided_by": null}
+{"kind": "entry", "entry_id": "1912.06140#67f6681af63eb4bcbc25c07f327fbd950ec2c944", "decided_by": null}
+{"kind": "entry", "entry_id": "1912.06140#6c18642ee07cd2143615af528ac387606e1b1463", "decided_by": "title_bm25"}
+{"kind": "entry", "entry_id": "1912.06140#92678296f303dfb6a1613bd5196e821d29eb43a1", "decided_by": null}
+{"kind": "entry", "entry_id": "1912.06140#be6e2ad3cb5872a97d02b02b534cdcda786955c2", "decided_by": null}
+{"kind": "entry", "entry_id": "1912.06140#e7312ffb84c820b17283d856d6aeff6d946ad5cf", "decided_by": null}

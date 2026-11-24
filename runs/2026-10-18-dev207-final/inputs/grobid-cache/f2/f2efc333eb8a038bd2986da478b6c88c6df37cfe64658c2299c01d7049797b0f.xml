@@ -1,0 +1,18 @@
+<biblStruct >
+	<monogr>
+		<author>
+			<persName><forename type="first">T</forename><surname>Pavel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Malykh</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Wikimulti</surname></persName>
+		</author>
+		<title level="m">Corpus for Cross-Lingual Summarization</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
