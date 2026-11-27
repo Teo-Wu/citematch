@@ -253,8 +253,8 @@ def draw_acceptance_tradeoff(tables_dir: Path, out: Path) -> None:
         fig, (ax_l, ax_r) = plt.subplots(
             1,
             2,
-            figsize=(6.4, 2.75),
-            gridspec_kw={"width_ratios": [1.15, 1.0], "wspace": 0.62},
+            figsize=(6.6, 3.15),
+            gridspec_kw={"width_ratios": [1.45, 0.95], "wspace": 0.55},
         )
 
         # Left panel: Silver dev trade-off
@@ -280,21 +280,43 @@ def draw_acceptance_tradeoff(tables_dir: Path, out: Path) -> None:
                     markeredgewidth=0.5,
                     zorder=3,
                 )
-                offset = (5, -9) if threshold != 50.0 else (5, -8)
+                bm25_pos = {
+                    30.0: (11, 7),
+                    40.0: (19, 31),
+                    50.0: (39, 52),
+                }
+                label_txt = f"{int(threshold)}: ({x:.1f}%, {y:.1f}%)"
                 ax_l.annotate(
-                    f"{int(threshold)}",
-                    (x, y),
-                    xytext=offset,
-                    textcoords="offset points",
-                    fontsize=NUM_FONT_SIZE - 0.5,
-                    color="0.25",
+                    label_txt,
+                    xy=(x, y),
+                    xytext=bm25_pos[threshold],
+                    textcoords="data",
+                    ha="left",
+                    va="center",
+                    fontsize=NUM_FONT_SIZE - 1.3,
+                    color="0.2",
+                    zorder=5,
+                    bbox=dict(
+                        boxstyle="round,pad=0.12",
+                        facecolor="white",
+                        edgecolor="0.75",
+                        linewidth=0.5,
+                        alpha=0.95,
+                    ),
+                    arrowprops=dict(
+                        arrowstyle="->",
+                        color="0.45",
+                        linewidth=0.6,
+                        shrinkA=2,
+                        shrinkB=3,
+                    ),
                 )
 
         meta_specs = [
-            ("R3_and_R4", "author and year", "v", (14, 103)),
-            ("R3_author", "first-author", "D", (14, 94)),
-            ("R4_year", "year (\u00b11)", "s", (14, 85)),
-            ("R3_or_R4", "author or year", "^", (14, 76)),
+            ("R3_and_R4", "author and year", "v", (18, 108)),
+            ("R3_author", "first-author", "D", (18, 96)),
+            ("R4_year", "year (\u00b11)", "s", (18, 84)),
+            ("R3_or_R4", "author or year", "^", (18, 72)),
         ]
         for key, label, marker, text_xy in meta_specs:
             x, y = meta_points[key]
@@ -319,12 +341,20 @@ def draw_acceptance_tradeoff(tables_dir: Path, out: Path) -> None:
                 va="center",
                 fontsize=NUM_FONT_SIZE - 1.0,
                 color="black",
+                zorder=5,
+                bbox=dict(
+                    boxstyle="round,pad=0.14",
+                    facecolor="white",
+                    edgecolor="0.75",
+                    linewidth=0.5,
+                    alpha=0.95,
+                ),
                 arrowprops=dict(
-                    arrowstyle="-",
-                    color="0.55",
-                    linewidth=0.55,
-                    shrinkA=1,
-                    shrinkB=3,
+                    arrowstyle="->",
+                    color="0.35",
+                    linewidth=0.6,
+                    shrinkA=2,
+                    shrinkB=4,
                 ),
             )
 
@@ -332,7 +362,7 @@ def draw_acceptance_tradeoff(tables_dir: Path, out: Path) -> None:
         ax_l.set_xlabel("correct lost (%)")
         ax_l.set_ylabel("wrong removed (%)")
         ax_l.set_xlim(-6, 105)
-        ax_l.set_ylim(-5, 111)
+        ax_l.set_ylim(-5, 119)
         ax_l.set_xticks([0, 25, 50, 75, 100])
         ax_l.set_yticks([0, 25, 50, 75, 100])
         ax_l.grid(linewidth=0.4, color="0.85")
@@ -343,10 +373,10 @@ def draw_acceptance_tradeoff(tables_dir: Path, out: Path) -> None:
             facecolor="white",
             framealpha=0.95,
             edgecolor="0.85",
-            fontsize=NUM_FONT_SIZE - 1.0,
-            handlelength=1.4,
-            borderpad=0.4,
-            labelspacing=0.3,
+            fontsize=NUM_FONT_SIZE - 1.5,
+            handlelength=1.2,
+            borderpad=0.35,
+            labelspacing=0.25,
         )
 
         # Right panel: Invented works horizontal bar chart
